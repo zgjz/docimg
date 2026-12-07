@@ -1,0 +1,4879 @@
+{
+  "version": 1,
+  "generated_at": "2026-12-07T02:41:51.124Z",
+  "shard": "docimg",
+  "domain": "docimg.zgjz.org",
+  "base_url": "https://docimg.zgjz.org",
+  "total_assets": 58,
+  "total_files": 290,
+  "total_bytes": 31948099,
+  "rights_note": "每张图片的许可与署名见 assets[].license / attribution_text；使用前请保留署名。",
+  "assets": [
+    {
+      "asset_id": "american-three-houses",
+      "home_shard": "docimg",
+      "domain": "docimg.zgjz.org",
+      "base_url": "https://docimg.zgjz.org",
+      "path": "photos/american-three-houses-1280.jpg",
+      "url": "https://docimg.zgjz.org/photos/american-three-houses-1280.jpg",
+      "shard_dir": "photos",
+      "widths": [
+        640,
+        1280
+      ],
+      "formats": [
+        "avif",
+        "jpg",
+        "webp"
+      ],
+      "default_width": 1280,
+      "default_format": "jpg",
+      "files": [
+        {
+          "name": "american-three-houses-640.avif",
+          "width": 640,
+          "format": "avif",
+          "bytes": 27596,
+          "sha256": "9c1ac6144310f3ba331bc1378a89ee80218f3c6d9fbff3bbbfa1c740e2285968",
+          "url": "https://docimg.zgjz.org/photos/american-three-houses-640.avif"
+        },
+        {
+          "name": "american-three-houses-640.webp",
+          "width": 640,
+          "format": "webp",
+          "bytes": 45592,
+          "sha256": "9946054d25cc37dc4f32c46b2500c3e90cdfc5d4f8c2e2250dc089884257ed77",
+          "url": "https://docimg.zgjz.org/photos/american-three-houses-640.webp"
+        },
+        {
+          "name": "american-three-houses-1280.avif",
+          "width": 1280,
+          "format": "avif",
+          "bytes": 98497,
+          "sha256": "33caaa0d7450ead38f4c41ee2b035b1510f461d69dbf0791b2ae3413b3e5d085",
+          "url": "https://docimg.zgjz.org/photos/american-three-houses-1280.avif"
+        },
+        {
+          "name": "american-three-houses-1280.jpg",
+          "width": 1280,
+          "format": "jpg",
+          "bytes": 198343,
+          "sha256": "07084dfdfcded9635c46083612bdd639c7bb9ad9718b8e4d49beea2f6d62d1b5",
+          "url": "https://docimg.zgjz.org/photos/american-three-houses-1280.jpg"
+        },
+        {
+          "name": "american-three-houses-1280.webp",
+          "width": 1280,
+          "format": "webp",
+          "bytes": 160286,
+          "sha256": "b21f22b074b82233ca8ae4cba4a860f9c5ff66fbb085df20de1b3d6438a1a99e",
+          "url": "https://docimg.zgjz.org/photos/american-three-houses-1280.webp"
+        }
+      ],
+      "bytes": 530314,
+      "asset_type": "generated",
+      "asset_domain": "document",
+      "primary_subject": "document",
+      "medium": "diagram_or_illustration",
+      "item_ids": [
+        "farnsworth-house",
+        "glass-house",
+        "eames-house"
+      ],
+      "caption_zh": "三座美国现代住宅的类型示意：范斯沃斯住宅的抬高玻璃盒、玻璃住宅的矩形玻璃亭、伊姆斯住宅的钢框架住宅与工作室。此图为类型示意，不对应具体视角或比例。",
+      "caption_en": "A type diagram of three American modern houses: the raised glass box of Farnsworth House, the rectangular glass pavilion of the Glass House, and the steel-framed residence and studio of the Eames House. The drawing is a type diagram, not a specific view or scale.",
+      "creator": "AI-generated / Seedream 5.5",
+      "license": "project-original",
+      "license_url": "",
+      "license_evidence": "assets/license-evidence/project-original.txt",
+      "commercial_use": "yes",
+      "modification": "yes",
+      "attribution_text": "AI 生成示意图（Seedream 5.5，2026-12）",
+      "rights_status": "cleared",
+      "source_file": "assets/photos/_originals/american-three-houses.png",
+      "notes": "AI-generated explanatory illustration; generic buildings and landscape; not a documentary photograph and not a surveyed reconstruction."
+    },
+    {
+      "asset_id": "americas-engineering-three",
+      "home_shard": "docimg",
+      "domain": "docimg.zgjz.org",
+      "base_url": "https://docimg.zgjz.org",
+      "path": "photos/americas-engineering-three-1280.jpg",
+      "url": "https://docimg.zgjz.org/photos/americas-engineering-three-1280.jpg",
+      "shard_dir": "photos",
+      "widths": [
+        640,
+        1280
+      ],
+      "formats": [
+        "avif",
+        "jpg",
+        "webp"
+      ],
+      "default_width": 1280,
+      "default_format": "jpg",
+      "files": [
+        {
+          "name": "americas-engineering-three-640.avif",
+          "width": 640,
+          "format": "avif",
+          "bytes": 22135,
+          "sha256": "5d0b90cf984c300aba22e7c0e2e3e58a32d5aab62f04afcbc095c8ed3301b688",
+          "url": "https://docimg.zgjz.org/photos/americas-engineering-three-640.avif"
+        },
+        {
+          "name": "americas-engineering-three-640.webp",
+          "width": 640,
+          "format": "webp",
+          "bytes": 35212,
+          "sha256": "a9cf3c73d239f57efa0d0ba76f059e6b71a0a2493c1f0e926e7975aada4223f9",
+          "url": "https://docimg.zgjz.org/photos/americas-engineering-three-640.webp"
+        },
+        {
+          "name": "americas-engineering-three-1280.avif",
+          "width": 1280,
+          "format": "avif",
+          "bytes": 86530,
+          "sha256": "e913c3685ac4a8378cbbbe1210cc093b2444418b6bca7b8f850ac452ed07c447",
+          "url": "https://docimg.zgjz.org/photos/americas-engineering-three-1280.avif"
+        },
+        {
+          "name": "americas-engineering-three-1280.jpg",
+          "width": 1280,
+          "format": "jpg",
+          "bytes": 168643,
+          "sha256": "78eaf06a072efa16f114461439449461c34a38a7881014b4451c652940d94583",
+          "url": "https://docimg.zgjz.org/photos/americas-engineering-three-1280.jpg"
+        },
+        {
+          "name": "americas-engineering-three-1280.webp",
+          "width": 1280,
+          "format": "webp",
+          "bytes": 140194,
+          "sha256": "5fa84d0ef415816b79de6c84497f1c2df73fba102d5ae6d2a2d8152807c4b651",
+          "url": "https://docimg.zgjz.org/photos/americas-engineering-three-1280.webp"
+        }
+      ],
+      "bytes": 452714,
+      "asset_type": "generated",
+      "asset_domain": "document",
+      "primary_subject": "document",
+      "medium": "diagram_or_illustration",
+      "item_ids": [
+        "p3-b11-rideau-canal",
+        "golden-gate-bridge",
+        "cn-tower"
+      ],
+      "caption_zh": "三种美洲工程并置：丽都运河的静水与阶梯船闸、金门大桥的悬索结构、加拿大国家电视塔的核心筒与球形观景舱。此图为类型示意，不对应具体建筑、视角或比例。",
+      "caption_en": "Three kinds of American engineering: the Rideau Canal's slackwater and stepped locks, the Golden Gate's suspension structure, and the CN Tower's core with its spherical pod.",
+      "creator": "AI-generated / Seedream 5.5",
+      "license": "project-original",
+      "license_url": "",
+      "license_evidence": "assets/license-evidence/project-original.txt",
+      "commercial_use": "yes",
+      "modification": "yes",
+      "attribution_text": "AI 生成示意图（Seedream 5.5，2026-12）",
+      "rights_status": "cleared",
+      "source_file": "assets/photos/_originals/americas-engineering-three.png",
+      "notes": "AI-generated explanatory diagram; not a documentary photograph or engineering drawing."
+    },
+    {
+      "asset_id": "americas-memorials-five",
+      "home_shard": "docimg",
+      "domain": "docimg.zgjz.org",
+      "base_url": "https://docimg.zgjz.org",
+      "path": "photos/americas-memorials-five-1280.jpg",
+      "url": "https://docimg.zgjz.org/photos/americas-memorials-five-1280.jpg",
+      "shard_dir": "photos",
+      "widths": [
+        640,
+        1280
+      ],
+      "formats": [
+        "avif",
+        "jpg",
+        "webp"
+      ],
+      "default_width": 1280,
+      "default_format": "jpg",
+      "files": [
+        {
+          "name": "americas-memorials-five-640.avif",
+          "width": 640,
+          "format": "avif",
+          "bytes": 14560,
+          "sha256": "fedc9f160d195798806dddcf630d4ceb288c0872cc80aa6b8692ecafef8ab234",
+          "url": "https://docimg.zgjz.org/photos/americas-memorials-five-640.avif"
+        },
+        {
+          "name": "americas-memorials-five-640.webp",
+          "width": 640,
+          "format": "webp",
+          "bytes": 21370,
+          "sha256": "580a5cadad96e6c96a416c44f0bb654221003530d235fce90973d64eb041c03c",
+          "url": "https://docimg.zgjz.org/photos/americas-memorials-five-640.webp"
+        },
+        {
+          "name": "americas-memorials-five-1280.avif",
+          "width": 1280,
+          "format": "avif",
+          "bytes": 57823,
+          "sha256": "f66160efde447dcfd23e027955806ea509831fa77dc141b4a27653e3f3f5ceaf",
+          "url": "https://docimg.zgjz.org/photos/americas-memorials-five-1280.avif"
+        },
+        {
+          "name": "americas-memorials-five-1280.jpg",
+          "width": 1280,
+          "format": "jpg",
+          "bytes": 118810,
+          "sha256": "de46d6abc564bb116557bb52e80906eef6cd6c15062b3ec35d20a41f86f9e6c3",
+          "url": "https://docimg.zgjz.org/photos/americas-memorials-five-1280.jpg"
+        },
+        {
+          "name": "americas-memorials-five-1280.webp",
+          "width": 1280,
+          "format": "webp",
+          "bytes": 85984,
+          "sha256": "51f5df6d821070797e24f483691fdeb27945082ca9b803ccc80ccabbcf6a84e8",
+          "url": "https://docimg.zgjz.org/photos/americas-memorials-five-1280.webp"
+        }
+      ],
+      "bytes": 298547,
+      "asset_type": "generated",
+      "asset_domain": "document",
+      "primary_subject": "document",
+      "medium": "diagram_or_illustration",
+      "item_ids": [
+        "statue-of-liberty",
+        "christ-the-redeemer",
+        "lincoln-memorial",
+        "washington-monument",
+        "p3-b05-san-agustin-park"
+      ],
+      "caption_zh": "五座美洲纪念物并排，共用一条基线与同一人体尺度：自由女神、救世基督像、林肯纪念堂、华盛顿纪念碑，以及圣奥古斯丁的巨石像与墓葬土丘。此图为类型示意，不对应具体建筑、视角或比例。",
+      "caption_en": "Five American monuments on a shared baseline and at one human scale: Liberty, Christ the Redeemer, the Lincoln Memorial, the Washington Monument, and San Agustín's megalithic figures and burial mound.",
+      "creator": "AI-generated / Seedream 5.5",
+      "license": "project-original",
+      "license_url": "",
+      "license_evidence": "assets/license-evidence/project-original.txt",
+      "commercial_use": "yes",
+      "modification": "yes",
+      "attribution_text": "AI 生成示意图（Seedream 5.5，2026-12）",
+      "rights_status": "cleared",
+      "source_file": "assets/photos/_originals/americas-memorials-five.png",
+      "notes": "AI-generated explanatory diagram; not a documentary photograph. The buildings are not shown at true relative scale."
+    },
+    {
+      "asset_id": "angkor-day",
+      "home_shard": "docimg",
+      "domain": "docimg.zgjz.org",
+      "base_url": "https://docimg.zgjz.org",
+      "path": "photos/angkor-day-1280.jpg",
+      "url": "https://docimg.zgjz.org/photos/angkor-day-1280.jpg",
+      "shard_dir": "photos",
+      "widths": [
+        640,
+        1280
+      ],
+      "formats": [
+        "avif",
+        "jpg",
+        "webp"
+      ],
+      "default_width": 1280,
+      "default_format": "jpg",
+      "files": [
+        {
+          "name": "angkor-day-640.avif",
+          "width": 640,
+          "format": "avif",
+          "bytes": 29292,
+          "sha256": "4d0d73d66ebcdd7fe703e00210b16f97616e6ebc1b20f5243e4d09ada438ccb9",
+          "url": "https://docimg.zgjz.org/photos/angkor-day-640.avif"
+        },
+        {
+          "name": "angkor-day-640.webp",
+          "width": 640,
+          "format": "webp",
+          "bytes": 48314,
+          "sha256": "7f91cf3b9ef51d48c7c726c6d7c01822fe8d48cce1bb4a830ec261f05dd7a45f",
+          "url": "https://docimg.zgjz.org/photos/angkor-day-640.webp"
+        },
+        {
+          "name": "angkor-day-1280.avif",
+          "width": 1280,
+          "format": "avif",
+          "bytes": 110512,
+          "sha256": "50dd501fd1303905154c3ded17b0801b5425dd96cf4c29e1ad28836740a50dd2",
+          "url": "https://docimg.zgjz.org/photos/angkor-day-1280.avif"
+        },
+        {
+          "name": "angkor-day-1280.jpg",
+          "width": 1280,
+          "format": "jpg",
+          "bytes": 214514,
+          "sha256": "74f0fbb89d20f1c3d29e62862f718a1155161ff4c191c55b5c659a61127b0c0a",
+          "url": "https://docimg.zgjz.org/photos/angkor-day-1280.jpg"
+        },
+        {
+          "name": "angkor-day-1280.webp",
+          "width": 1280,
+          "format": "webp",
+          "bytes": 179752,
+          "sha256": "5ce1204288a98f472cd30e9add99e5077a1006c669847750adec8bd08cdfd5a6",
+          "url": "https://docimg.zgjz.org/photos/angkor-day-1280.webp"
+        }
+      ],
+      "bytes": 582384,
+      "asset_type": "generated",
+      "asset_domain": "document",
+      "primary_subject": "document",
+      "medium": "diagram_or_illustration",
+      "item_ids": [
+        "banteay-srei",
+        "bayon-temple",
+        "ta-prohm"
+      ],
+      "caption_zh": "清晨、正午、傍晚：吴哥三寺的一天。类型示意。",
+      "caption_en": "Morning, noon, evening: a day with three Angkor temples. Type diagram.",
+      "creator": "AI-generated / Seedream 5.5",
+      "license": "project-original",
+      "license_url": "",
+      "license_evidence": "assets/license-evidence/project-original.txt",
+      "commercial_use": "yes",
+      "modification": "yes",
+      "attribution_text": "AI 生成示意图（Seedream 5.5，2026-12）",
+      "rights_status": "cleared",
+      "source_file": "assets/photos/_originals/angkor-day.png",
+      "notes": "AI-generated composite of three spatial experiences; figures are scale markers, not portraits; not a documentary photograph."
+    },
+    {
+      "asset_id": "angkor-temple-five-layers",
+      "home_shard": "docimg",
+      "domain": "docimg.zgjz.org",
+      "base_url": "https://docimg.zgjz.org",
+      "path": "photos/angkor-temple-five-layers-1280.jpg",
+      "url": "https://docimg.zgjz.org/photos/angkor-temple-five-layers-1280.jpg",
+      "shard_dir": "photos",
+      "widths": [
+        640,
+        1280
+      ],
+      "formats": [
+        "avif",
+        "jpg",
+        "webp"
+      ],
+      "default_width": 1280,
+      "default_format": "jpg",
+      "files": [
+        {
+          "name": "angkor-temple-five-layers-640.avif",
+          "width": 640,
+          "format": "avif",
+          "bytes": 21010,
+          "sha256": "d43eeaeb11bbafb28da7065cfbb8855f242ac5367a4287871641800484681073",
+          "url": "https://docimg.zgjz.org/photos/angkor-temple-five-layers-640.avif"
+        },
+        {
+          "name": "angkor-temple-five-layers-640.webp",
+          "width": 640,
+          "format": "webp",
+          "bytes": 31646,
+          "sha256": "dd1fe27728e1effce5e93021c8a3ea33d79aefc39e99b923d5442a8f3d3ba65b",
+          "url": "https://docimg.zgjz.org/photos/angkor-temple-five-layers-640.webp"
+        },
+        {
+          "name": "angkor-temple-five-layers-1280.avif",
+          "width": 1280,
+          "format": "avif",
+          "bytes": 78273,
+          "sha256": "8503ce403178f858d9509794af2aa71eb110c4260a98731909966359363b2498",
+          "url": "https://docimg.zgjz.org/photos/angkor-temple-five-layers-1280.avif"
+        },
+        {
+          "name": "angkor-temple-five-layers-1280.jpg",
+          "width": 1280,
+          "format": "jpg",
+          "bytes": 151479,
+          "sha256": "bf3e9dca8ea1bc28d344686b930d76c9d403818a9bee721875473c58f8fe23f1",
+          "url": "https://docimg.zgjz.org/photos/angkor-temple-five-layers-1280.jpg"
+        },
+        {
+          "name": "angkor-temple-five-layers-1280.webp",
+          "width": 1280,
+          "format": "webp",
+          "bytes": 117592,
+          "sha256": "18b3fc3d0defb16f2ba7098dddc82983d6285a4752f046d1ee92781476d7e2a0",
+          "url": "https://docimg.zgjz.org/photos/angkor-temple-five-layers-1280.webp"
+        }
+      ],
+      "bytes": 400000,
+      "asset_type": "generated",
+      "asset_domain": "document",
+      "primary_subject": "document",
+      "medium": "diagram_or_illustration",
+      "item_ids": [
+        "banteay-srei",
+        "bayon-temple",
+        "ta-prohm"
+      ],
+      "caption_zh": "水利、台基、塔、门、废墟：吴哥寺庙五层。教学示意。",
+      "caption_en": "Water, platform, tower, threshold, ruin: five layers of an Angkor temple. Teaching diagram.",
+      "creator": "AI-generated / Seedream 5.5",
+      "license": "project-original",
+      "license_url": "",
+      "license_evidence": "assets/license-evidence/project-original.txt",
+      "commercial_use": "yes",
+      "modification": "yes",
+      "attribution_text": "AI 生成示意图（Seedream 5.5，2026-12）",
+      "rights_status": "cleared",
+      "source_file": "assets/photos/_originals/angkor-temple-five-layers.png",
+      "notes": "AI-generated architectural teaching diagram; a generic composite of Angkor temple elements, not a measured reconstruction and not to scale."
+    },
+    {
+      "asset_id": "atmosphere-four-layers",
+      "home_shard": "docimg",
+      "domain": "docimg.zgjz.org",
+      "base_url": "https://docimg.zgjz.org",
+      "path": "photos/atmosphere-four-layers-1280.jpg",
+      "url": "https://docimg.zgjz.org/photos/atmosphere-four-layers-1280.jpg",
+      "shard_dir": "photos",
+      "widths": [
+        640,
+        1280
+      ],
+      "formats": [
+        "avif",
+        "jpg",
+        "webp"
+      ],
+      "default_width": 1280,
+      "default_format": "jpg",
+      "files": [
+        {
+          "name": "atmosphere-four-layers-640.avif",
+          "width": 640,
+          "format": "avif",
+          "bytes": 23402,
+          "sha256": "a2c7e23e8c93e96309c60cd1bb3355e29e5d98f002d3b0f01270ec53db2c21de",
+          "url": "https://docimg.zgjz.org/photos/atmosphere-four-layers-640.avif"
+        },
+        {
+          "name": "atmosphere-four-layers-640.webp",
+          "width": 640,
+          "format": "webp",
+          "bytes": 36234,
+          "sha256": "1e2e54765b4379053ada5e9be997638b6fbf801ab13621046a643df6bee98da6",
+          "url": "https://docimg.zgjz.org/photos/atmosphere-four-layers-640.webp"
+        },
+        {
+          "name": "atmosphere-four-layers-1280.avif",
+          "width": 1280,
+          "format": "avif",
+          "bytes": 82196,
+          "sha256": "7d376cb67d6ef1feb90cbe5c4d1703352a09a4b541cde5cd16982b9655dbe44f",
+          "url": "https://docimg.zgjz.org/photos/atmosphere-four-layers-1280.avif"
+        },
+        {
+          "name": "atmosphere-four-layers-1280.jpg",
+          "width": 1280,
+          "format": "jpg",
+          "bytes": 170986,
+          "sha256": "4ccb1753d7880bc6f855de9be48c77cd0478536cac6b1a173d825f9d1dd229e0",
+          "url": "https://docimg.zgjz.org/photos/atmosphere-four-layers-1280.jpg"
+        },
+        {
+          "name": "atmosphere-four-layers-1280.webp",
+          "width": 1280,
+          "format": "webp",
+          "bytes": 126238,
+          "sha256": "850254db7cc17aa200baed8335093172053cbfc1a87971d499aacb29f92b23b6",
+          "url": "https://docimg.zgjz.org/photos/atmosphere-four-layers-1280.webp"
+        }
+      ],
+      "bytes": 439056,
+      "asset_type": "generated",
+      "asset_domain": "document",
+      "primary_subject": "document",
+      "medium": "diagram_or_illustration",
+      "item_ids": [
+        "church-of-light",
+        "sendai-mediatheque",
+        "teshima-art-museum"
+      ],
+      "caption_zh": "当代建筑氛围的四个阅读层次：光线、结构、材料、时间。此图为教学示意，不对应具体建筑或尺度。",
+      "caption_en": "Four ways of reading atmosphere in contemporary architecture: light, structure, material and time. The drawing is a teaching diagram, not a specific building or scale.",
+      "creator": "AI-generated / Seedream 5.5",
+      "license": "project-original",
+      "license_url": "",
+      "license_evidence": "assets/license-evidence/project-original.txt",
+      "commercial_use": "yes",
+      "modification": "yes",
+      "attribution_text": "AI 生成示意图（Seedream 5.5，2026-12）",
+      "rights_status": "cleared",
+      "source_file": "assets/photos/_originals/atmosphere-four-layers.png",
+      "notes": "AI-generated teaching diagram; not a documentary photograph, not a measured drawing and not to scale."
+    },
+    {
+      "asset_id": "beijing-three-icons",
+      "home_shard": "docimg",
+      "domain": "docimg.zgjz.org",
+      "base_url": "https://docimg.zgjz.org",
+      "path": "photos/beijing-three-icons-1280.jpg",
+      "url": "https://docimg.zgjz.org/photos/beijing-three-icons-1280.jpg",
+      "shard_dir": "photos",
+      "widths": [
+        640,
+        1280
+      ],
+      "formats": [
+        "avif",
+        "jpg",
+        "webp"
+      ],
+      "default_width": 1280,
+      "default_format": "jpg",
+      "files": [
+        {
+          "name": "beijing-three-icons-640.avif",
+          "width": 640,
+          "format": "avif",
+          "bytes": 13386,
+          "sha256": "5626b57d8ba5dd4470c07ea019f833674b0eb2e6519e69d89bd54d2d5e155478",
+          "url": "https://docimg.zgjz.org/photos/beijing-three-icons-640.avif"
+        },
+        {
+          "name": "beijing-three-icons-640.webp",
+          "width": 640,
+          "format": "webp",
+          "bytes": 19754,
+          "sha256": "1f748d77822e68edc1a70c88b13bda12a9ef654065b2dfa92218ed3a0c2de9ea",
+          "url": "https://docimg.zgjz.org/photos/beijing-three-icons-640.webp"
+        },
+        {
+          "name": "beijing-three-icons-1280.avif",
+          "width": 1280,
+          "format": "avif",
+          "bytes": 48207,
+          "sha256": "fe017bb4c61d58be45ca5da6056bb4c46c445ac5b2104b25d89d093da6e6d1ee",
+          "url": "https://docimg.zgjz.org/photos/beijing-three-icons-1280.avif"
+        },
+        {
+          "name": "beijing-three-icons-1280.jpg",
+          "width": 1280,
+          "format": "jpg",
+          "bytes": 100404,
+          "sha256": "b8e142d42e15585288c549eff54ef58ba786e7dd59ea86d59c90f36651c2a35d",
+          "url": "https://docimg.zgjz.org/photos/beijing-three-icons-1280.jpg"
+        },
+        {
+          "name": "beijing-three-icons-1280.webp",
+          "width": 1280,
+          "format": "webp",
+          "bytes": 71662,
+          "sha256": "e2f1238e5e7d1ba883d8ed881fa3c71ad7d9755129931c85baefe5e3f1a4fb90",
+          "url": "https://docimg.zgjz.org/photos/beijing-three-icons-1280.webp"
+        }
+      ],
+      "bytes": 253413,
+      "asset_type": "generated",
+      "asset_domain": "document",
+      "primary_subject": "document",
+      "medium": "diagram_or_illustration",
+      "item_ids": [
+        "national-grand-theatre",
+        "birds-nest",
+        "water-cube"
+      ],
+      "caption_zh": "三座北京公共建筑的类型示意：水面上的椭球穹顶、钢桁架编织的体育场、蓝色气枕包裹的游泳馆。此图为类型示意，不对应具体建筑。",
+      "caption_en": "A type diagram of three Beijing public buildings: an ellipsoidal dome on water, a stadium woven from steel trusses, and an aquatics hall wrapped in blue pneumatic cushions. The drawing is a type diagram, not a record of specific buildings.",
+      "creator": "AI-generated / Seedream 5.5",
+      "license": "project-original",
+      "license_url": "",
+      "license_evidence": "assets/license-evidence/project-original.txt",
+      "commercial_use": "yes",
+      "modification": "yes",
+      "attribution_text": "AI 生成示意图（Seedream 5.5，2026-12）",
+      "rights_status": "cleared",
+      "source_file": "assets/photos/_originals/beijing-three-icons.png",
+      "notes": "AI-generated explanatory diagram; not a documentary photograph and not to scale."
+    },
+    {
+      "asset_id": "brasilia-civic-day",
+      "home_shard": "docimg",
+      "domain": "docimg.zgjz.org",
+      "base_url": "https://docimg.zgjz.org",
+      "path": "photos/brasilia-civic-day-1280.jpg",
+      "url": "https://docimg.zgjz.org/photos/brasilia-civic-day-1280.jpg",
+      "shard_dir": "photos",
+      "widths": [
+        640,
+        1280
+      ],
+      "formats": [
+        "avif",
+        "jpg",
+        "webp"
+      ],
+      "default_width": 1280,
+      "default_format": "jpg",
+      "files": [
+        {
+          "name": "brasilia-civic-day-640.avif",
+          "width": 640,
+          "format": "avif",
+          "bytes": 30690,
+          "sha256": "de1a30a9c34561249bee3f20ed1bdb7261138f8708923c0021af58bd5dc8c3b9",
+          "url": "https://docimg.zgjz.org/photos/brasilia-civic-day-640.avif"
+        },
+        {
+          "name": "brasilia-civic-day-640.webp",
+          "width": 640,
+          "format": "webp",
+          "bytes": 44552,
+          "sha256": "d3b8fd19bec3d4e155dca920c73982d14e1d2705b4683943db34588c740315a8",
+          "url": "https://docimg.zgjz.org/photos/brasilia-civic-day-640.webp"
+        },
+        {
+          "name": "brasilia-civic-day-1280.avif",
+          "width": 1280,
+          "format": "avif",
+          "bytes": 105778,
+          "sha256": "ecad68e65e407bde6285bba10c4231ed1180280bf67757641212118114dbb285",
+          "url": "https://docimg.zgjz.org/photos/brasilia-civic-day-1280.avif"
+        },
+        {
+          "name": "brasilia-civic-day-1280.jpg",
+          "width": 1280,
+          "format": "jpg",
+          "bytes": 188998,
+          "sha256": "ca044ce7064a6dca166ee580b8a7949f33893cd7c1fdaf7809ecfc9a32ddef0d",
+          "url": "https://docimg.zgjz.org/photos/brasilia-civic-day-1280.jpg"
+        },
+        {
+          "name": "brasilia-civic-day-1280.webp",
+          "width": 1280,
+          "format": "webp",
+          "bytes": 153942,
+          "sha256": "04dd647563c63166c40f9449e1b73995d227d259e57582653c2d25b0ea5cd297",
+          "url": "https://docimg.zgjz.org/photos/brasilia-civic-day-1280.webp"
+        }
+      ],
+      "bytes": 523960,
+      "asset_type": "generated",
+      "asset_domain": "document",
+      "primary_subject": "document",
+      "medium": "diagram_or_illustration",
+      "item_ids": [
+        "brasilia-cathedral",
+        "national-congress-brazil",
+        "itamaraty-palace"
+      ],
+      "caption_zh": "教堂礼拜、国会广场、外交部招待会：三种公共生活。类型示意。",
+      "caption_en": "Three scenes of public life: worship, the Congress forecourt, a reception at Itamaraty. Type diagram, not a record of specific people or places.",
+      "creator": "AI-generated / Seedream 5.5",
+      "license": "project-original",
+      "license_url": "",
+      "license_evidence": "assets/license-evidence/project-original.txt",
+      "commercial_use": "yes",
+      "modification": "yes",
+      "attribution_text": "AI 生成示意图（Seedream 5.5，2026-12）",
+      "rights_status": "cleared",
+      "source_file": "assets/photos/_originals/brasilia-civic-day.png",
+      "notes": "AI-generated explanatory scene; figures are generic silhouettes, not portraits; not a documentary photograph."
+    },
+    {
+      "asset_id": "brasilia-monument-five-layers",
+      "home_shard": "docimg",
+      "domain": "docimg.zgjz.org",
+      "base_url": "https://docimg.zgjz.org",
+      "path": "photos/brasilia-monument-five-layers-1280.jpg",
+      "url": "https://docimg.zgjz.org/photos/brasilia-monument-five-layers-1280.jpg",
+      "shard_dir": "photos",
+      "widths": [
+        640,
+        1280
+      ],
+      "formats": [
+        "avif",
+        "jpg",
+        "webp"
+      ],
+      "default_width": 1280,
+      "default_format": "jpg",
+      "files": [
+        {
+          "name": "brasilia-monument-five-layers-640.avif",
+          "width": 640,
+          "format": "avif",
+          "bytes": 33128,
+          "sha256": "8bb25e36db920b6467c24e0ba2d584655f648bb325357faed8627c28decfdfa4",
+          "url": "https://docimg.zgjz.org/photos/brasilia-monument-five-layers-640.avif"
+        },
+        {
+          "name": "brasilia-monument-five-layers-640.webp",
+          "width": 640,
+          "format": "webp",
+          "bytes": 48662,
+          "sha256": "56cbf6a03493aaf54df876309ef4186f6e3fb0f32caedd494c70530b7a61f89e",
+          "url": "https://docimg.zgjz.org/photos/brasilia-monument-five-layers-640.webp"
+        },
+        {
+          "name": "brasilia-monument-five-layers-1280.avif",
+          "width": 1280,
+          "format": "avif",
+          "bytes": 105088,
+          "sha256": "3536c34f524c40b3ecbe3ab350cda246164ccfed6240866888c8e57a65ddf0e8",
+          "url": "https://docimg.zgjz.org/photos/brasilia-monument-five-layers-1280.avif"
+        },
+        {
+          "name": "brasilia-monument-five-layers-1280.jpg",
+          "width": 1280,
+          "format": "jpg",
+          "bytes": 198688,
+          "sha256": "e283bc2d6e5b95cb0576a65058f407690863349785377f45ecd04ffdabdba9e0",
+          "url": "https://docimg.zgjz.org/photos/brasilia-monument-five-layers-1280.jpg"
+        },
+        {
+          "name": "brasilia-monument-five-layers-1280.webp",
+          "width": 1280,
+          "format": "webp",
+          "bytes": 163080,
+          "sha256": "9cfcda3f9b88303b5dce86a189602d2713b71ad38de847805319ae384312ad7a",
+          "url": "https://docimg.zgjz.org/photos/brasilia-monument-five-layers-1280.webp"
+        }
+      ],
+      "bytes": 548646,
+      "asset_type": "generated",
+      "asset_domain": "document",
+      "primary_subject": "document",
+      "medium": "diagram_or_illustration",
+      "item_ids": [
+        "brasilia-cathedral",
+        "national-congress-brazil",
+        "itamaraty-palace"
+      ],
+      "caption_zh": "巴西利亚纪念性公共建筑的五个层次：城市轴线、混凝土基座、纯几何体量、入口坡道、倒影水池。此图为教学分析示意，不对应具体建筑或尺度。",
+      "caption_en": "Five layers of a monumental public building in Brasília: urban axis, concrete base, pure geometric volume, entrance ramp, and reflecting pool. The drawing is a teaching diagram, not a specific building or scale.",
+      "creator": "AI-generated / Seedream 5.5",
+      "license": "project-original",
+      "license_url": "",
+      "license_evidence": "assets/license-evidence/project-original.txt",
+      "commercial_use": "yes",
+      "modification": "yes",
+      "attribution_text": "AI 生成示意图（Seedream 5.5，2026-12）",
+      "rights_status": "cleared",
+      "source_file": "assets/photos/_originals/brasilia-monument-five-layers.png",
+      "notes": "AI-generated teaching diagram; layered axonometric bands; not a documentary photograph, not a measured drawing and not to scale."
+    },
+    {
+      "asset_id": "brasilia-three-monuments",
+      "home_shard": "docimg",
+      "domain": "docimg.zgjz.org",
+      "base_url": "https://docimg.zgjz.org",
+      "path": "photos/brasilia-three-monuments-1280.jpg",
+      "url": "https://docimg.zgjz.org/photos/brasilia-three-monuments-1280.jpg",
+      "shard_dir": "photos",
+      "widths": [
+        640,
+        1280
+      ],
+      "formats": [
+        "avif",
+        "jpg",
+        "webp"
+      ],
+      "default_width": 1280,
+      "default_format": "jpg",
+      "files": [
+        {
+          "name": "brasilia-three-monuments-640.avif",
+          "width": 640,
+          "format": "avif",
+          "bytes": 25274,
+          "sha256": "3c128287a5186a348ac2b0c9cfc9d775fbbfcec3d4b14dcb8797f3887ec68039",
+          "url": "https://docimg.zgjz.org/photos/brasilia-three-monuments-640.avif"
+        },
+        {
+          "name": "brasilia-three-monuments-640.webp",
+          "width": 640,
+          "format": "webp",
+          "bytes": 36860,
+          "sha256": "51d99685970083f91ff0cd1b46ae9799e14f09fb4a5e5d344ae59ee68230d56e",
+          "url": "https://docimg.zgjz.org/photos/brasilia-three-monuments-640.webp"
+        },
+        {
+          "name": "brasilia-three-monuments-1280.avif",
+          "width": 1280,
+          "format": "avif",
+          "bytes": 88908,
+          "sha256": "029291777c685b54d72600eba32705c8c29b7d24ebcd41d92cd4de1be849bf09",
+          "url": "https://docimg.zgjz.org/photos/brasilia-three-monuments-1280.avif"
+        },
+        {
+          "name": "brasilia-three-monuments-1280.jpg",
+          "width": 1280,
+          "format": "jpg",
+          "bytes": 168998,
+          "sha256": "90516c36f78f44ff5f748a8401a1f0472a01ad05888bf23a5c8e00901542defe",
+          "url": "https://docimg.zgjz.org/photos/brasilia-three-monuments-1280.jpg"
+        },
+        {
+          "name": "brasilia-three-monuments-1280.webp",
+          "width": 1280,
+          "format": "webp",
+          "bytes": 129146,
+          "sha256": "2e5aec668bf80ce233d9594e3f10643e6113ec15de13d856bcc5d839fcd6e41f",
+          "url": "https://docimg.zgjz.org/photos/brasilia-three-monuments-1280.webp"
+        }
+      ],
+      "bytes": 449186,
+      "asset_type": "generated",
+      "asset_domain": "document",
+      "primary_subject": "document",
+      "medium": "diagram_or_illustration",
+      "item_ids": [
+        "brasilia-cathedral",
+        "national-congress-brazil",
+        "itamaraty-palace"
+      ],
+      "caption_zh": "巴西利亚三座公共建筑的类型示意：大教堂的抛物线柱冠、国民议会宫的双塔与两个穹顶、伊塔马拉蒂宫的无柱开敞立面与倒影水池。此图为类型示意，不对应具体视角或比例。",
+      "caption_en": "A type diagram of three public buildings in Brasília: the parabolic column crown of the Cathedral, the twin towers and two domes of the National Congress, and the column-free open facades and reflecting pool of Itamaraty Palace. The drawing is a type diagram, not a specific view or scale.",
+      "creator": "AI-generated / Seedream 5.5",
+      "license": "project-original",
+      "license_url": "",
+      "license_evidence": "assets/license-evidence/project-original.txt",
+      "commercial_use": "yes",
+      "modification": "yes",
+      "attribution_text": "AI 生成示意图（Seedream 5.5，2026-12）",
+      "rights_status": "cleared",
+      "source_file": "assets/photos/_originals/brasilia-three-monuments.png",
+      "notes": "AI-generated explanatory illustration; generic buildings and landscape; not a documentary photograph and not a surveyed reconstruction."
+    },
+    {
+      "asset_id": "central-asia-cities-three",
+      "home_shard": "docimg",
+      "domain": "docimg.zgjz.org",
+      "base_url": "https://docimg.zgjz.org",
+      "path": "photos/central-asia-cities-three-1280.jpg",
+      "url": "https://docimg.zgjz.org/photos/central-asia-cities-three-1280.jpg",
+      "shard_dir": "photos",
+      "widths": [
+        640,
+        1280
+      ],
+      "formats": [
+        "avif",
+        "jpg",
+        "webp"
+      ],
+      "default_width": 1280,
+      "default_format": "jpg",
+      "files": [
+        {
+          "name": "central-asia-cities-three-640.avif",
+          "width": 640,
+          "format": "avif",
+          "bytes": 47951,
+          "sha256": "2463aef86013b7e732f5a0fb0689dfdf8b423ad002f3397ef399a4be0f62f979",
+          "url": "https://docimg.zgjz.org/photos/central-asia-cities-three-640.avif"
+        },
+        {
+          "name": "central-asia-cities-three-640.webp",
+          "width": 640,
+          "format": "webp",
+          "bytes": 74456,
+          "sha256": "c637b0d92d8b2e9a0b1ba592ff20f566f5fe58587fd538418d279797099e3842",
+          "url": "https://docimg.zgjz.org/photos/central-asia-cities-three-640.webp"
+        },
+        {
+          "name": "central-asia-cities-three-1280.avif",
+          "width": 1280,
+          "format": "avif",
+          "bytes": 175089,
+          "sha256": "235f3579260260d8d4499cdd65315048c981e20cc59f24b6bceab35b6dc9a4b6",
+          "url": "https://docimg.zgjz.org/photos/central-asia-cities-three-1280.avif"
+        },
+        {
+          "name": "central-asia-cities-three-1280.jpg",
+          "width": 1280,
+          "format": "jpg",
+          "bytes": 292454,
+          "sha256": "db12e8dee794fa05b8efb29c6f325daa302da6dd912f4ce40e38edaece40888a",
+          "url": "https://docimg.zgjz.org/photos/central-asia-cities-three-1280.jpg"
+        },
+        {
+          "name": "central-asia-cities-three-1280.webp",
+          "width": 1280,
+          "format": "webp",
+          "bytes": 275116,
+          "sha256": "627a07d764004f692e2e32f96409184bd3acab8576a3743c3d87c6119decdff6",
+          "url": "https://docimg.zgjz.org/photos/central-asia-cities-three-1280.webp"
+        }
+      ],
+      "bytes": 865066,
+      "asset_type": "generated",
+      "asset_domain": "document",
+      "primary_subject": "document",
+      "medium": "diagram_or_illustration",
+      "item_ids": [
+        "p3-b06-sarazm",
+        "p3-b06-ancient-merv",
+        "p3-b06-samarkand"
+      ],
+      "caption_zh": "三种中亚城市形态并置：萨拉子目的史前土坯聚落与灌溉渠、梅尔夫的圆形绿洲城邦与城堡、撒马尔罕的帖木儿蓝色穹顶与门廊。此图为类型示意，不对应具体建筑、视角或比例。",
+      "caption_en": "Three Central Asian urban forms: Sarazm's proto-urban mud-brick settlement and irrigation channels, Merv's round oasis walled city and citadel, and Samarkand's Timurid blue domes and portals.",
+      "creator": "AI-generated / Seedream 5.5",
+      "license": "project-original",
+      "license_url": "",
+      "license_evidence": "assets/license-evidence/project-original.txt",
+      "commercial_use": "yes",
+      "modification": "yes",
+      "attribution_text": "AI 生成示意图（Seedream 5.5，2026-12）",
+      "rights_status": "cleared",
+      "source_file": "assets/photos/_originals/central-asia-cities-three.png",
+      "notes": "AI-generated explanatory diagram; not a documentary photograph or archaeological reconstruction to scale."
+    },
+    {
+      "asset_id": "chinese-engineering-four",
+      "home_shard": "docimg",
+      "domain": "docimg.zgjz.org",
+      "base_url": "https://docimg.zgjz.org",
+      "path": "photos/chinese-engineering-four-1280.jpg",
+      "url": "https://docimg.zgjz.org/photos/chinese-engineering-four-1280.jpg",
+      "shard_dir": "photos",
+      "widths": [
+        640,
+        1280
+      ],
+      "formats": [
+        "avif",
+        "jpg",
+        "webp"
+      ],
+      "default_width": 1280,
+      "default_format": "jpg",
+      "files": [
+        {
+          "name": "chinese-engineering-four-640.avif",
+          "width": 640,
+          "format": "avif",
+          "bytes": 32924,
+          "sha256": "dc7f43da41a1eaf94050e79bf462dac6bc6acb7aab10266d2eca80b65f664d0c",
+          "url": "https://docimg.zgjz.org/photos/chinese-engineering-four-640.avif"
+        },
+        {
+          "name": "chinese-engineering-four-640.webp",
+          "width": 640,
+          "format": "webp",
+          "bytes": 49256,
+          "sha256": "5b47c39b9daf9c2a72c56126f3ffef79de69efe2f8d1f9cb22bf46ec73c5f47e",
+          "url": "https://docimg.zgjz.org/photos/chinese-engineering-four-640.webp"
+        },
+        {
+          "name": "chinese-engineering-four-1280.avif",
+          "width": 1280,
+          "format": "avif",
+          "bytes": 120336,
+          "sha256": "f2c5ebb1133214c5887f2f902acb3ced6ee594219040503fcd2f46f3f82c1de0",
+          "url": "https://docimg.zgjz.org/photos/chinese-engineering-four-1280.avif"
+        },
+        {
+          "name": "chinese-engineering-four-1280.jpg",
+          "width": 1280,
+          "format": "jpg",
+          "bytes": 201084,
+          "sha256": "cb5b628b0840d5757ad05ec56361348c59a4080b453697ba6990a5c8e8557456",
+          "url": "https://docimg.zgjz.org/photos/chinese-engineering-four-1280.jpg"
+        },
+        {
+          "name": "chinese-engineering-four-1280.webp",
+          "width": 1280,
+          "format": "webp",
+          "bytes": 181440,
+          "sha256": "07c07d4448319b8a411cfd41219cf684020445f4a71400022a4322eec963f568",
+          "url": "https://docimg.zgjz.org/photos/chinese-engineering-four-1280.webp"
+        }
+      ],
+      "bytes": 585040,
+      "asset_type": "generated",
+      "asset_domain": "document",
+      "primary_subject": "document",
+      "medium": "diagram_or_illustration",
+      "item_ids": [
+        "dujiangyan-irrigation-system",
+        "zhaozhou-bridge",
+        "yingxian-wooden-pagoda",
+        "xian-city-wall"
+      ],
+      "caption_zh": "四种中国古代工程并置：都江堰的分水、泄洪与进水口，赵州桥的敞肩单拱，应县木塔的八角木构，西安城墙的砖包夯土与马面。此图为类型示意，不对应具体建筑、视角或比例。",
+      "caption_en": "Four kinds of premodern Chinese engineering: Dujiangyan's diversion, spillway and intake; Zhaozhou's open-spandrel arch; Yingxian's octagonal timber frame; and Xi'an's brick-faced rammed-earth wall with bastions.",
+      "creator": "AI-generated / Seedream 5.5",
+      "license": "project-original",
+      "license_url": "",
+      "license_evidence": "assets/license-evidence/project-original.txt",
+      "commercial_use": "yes",
+      "modification": "yes",
+      "attribution_text": "AI 生成示意图（Seedream 5.5，2026-12）",
+      "rights_status": "cleared",
+      "source_file": "assets/photos/_originals/chinese-engineering-four.png",
+      "notes": "AI-generated explanatory diagram; not a documentary photograph or measured drawing."
+    },
+    {
+      "asset_id": "city-living-room-section",
+      "home_shard": "docimg",
+      "domain": "docimg.zgjz.org",
+      "base_url": "https://docimg.zgjz.org",
+      "path": "photos/city-living-room-section-1280.jpg",
+      "url": "https://docimg.zgjz.org/photos/city-living-room-section-1280.jpg",
+      "shard_dir": "photos",
+      "widths": [
+        640,
+        1280
+      ],
+      "formats": [
+        "avif",
+        "jpg",
+        "webp"
+      ],
+      "default_width": 1280,
+      "default_format": "jpg",
+      "files": [
+        {
+          "name": "city-living-room-section-640.avif",
+          "width": 640,
+          "format": "avif",
+          "bytes": 38023,
+          "sha256": "8f92faa2006884e6e93d6734586fc7d760920ba0b8669b68b941829c64f3ee5a",
+          "url": "https://docimg.zgjz.org/photos/city-living-room-section-640.avif"
+        },
+        {
+          "name": "city-living-room-section-640.webp",
+          "width": 640,
+          "format": "webp",
+          "bytes": 59114,
+          "sha256": "a521703ea13d7f181aae34a4268dd2a802b1487292062e9bfefd88f12c05b1bc",
+          "url": "https://docimg.zgjz.org/photos/city-living-room-section-640.webp"
+        },
+        {
+          "name": "city-living-room-section-1280.avif",
+          "width": 1280,
+          "format": "avif",
+          "bytes": 137195,
+          "sha256": "5c96ee9da7f5d2ff801a58f96542d992131b112499994454d7d3c5c4689be555",
+          "url": "https://docimg.zgjz.org/photos/city-living-room-section-1280.avif"
+        },
+        {
+          "name": "city-living-room-section-1280.jpg",
+          "width": 1280,
+          "format": "jpg",
+          "bytes": 242261,
+          "sha256": "08b42bd490833442e270fb29b10d8caa9d6bfdcb14eb186fe8d006a9d9adb76c",
+          "url": "https://docimg.zgjz.org/photos/city-living-room-section-1280.jpg"
+        },
+        {
+          "name": "city-living-room-section-1280.webp",
+          "width": 1280,
+          "format": "webp",
+          "bytes": 218522,
+          "sha256": "f31fbc3cf82e6d79d5c42996f149528d7aa06f0b7b5dda2b1c2d755631046af7",
+          "url": "https://docimg.zgjz.org/photos/city-living-room-section-1280.webp"
+        }
+      ],
+      "bytes": 695115,
+      "asset_type": "generated",
+      "asset_domain": "document",
+      "primary_subject": "document",
+      "medium": "diagram_or_illustration",
+      "item_ids": [
+        "esplanade-theatres",
+        "national-gallery-singapore",
+        "marina-bay-sands"
+      ],
+      "caption_zh": "三种“城市客厅”的剖面并置：音乐厅的玻璃穹顶前厅、古典柱廊改造的美术馆中庭、由高空平台连接的三塔综合体。此图为类型示意，不对应具体建筑、视角或比例。",
+      "caption_en": "Three civic interiors in section: a concert hall's glazed foyer, a museum atrium inserted behind a classical colonnade, and three towers joined by a high-level platform.",
+      "creator": "AI-generated / Seedream 5.5",
+      "license": "project-original",
+      "license_url": "",
+      "license_evidence": "assets/license-evidence/project-original.txt",
+      "commercial_use": "yes",
+      "modification": "yes",
+      "attribution_text": "AI 生成示意图（Seedream 5.5，2026-12）",
+      "rights_status": "cleared",
+      "source_file": "assets/photos/_originals/city-living-room-section.png",
+      "notes": "AI-generated explanatory diagram; not a documentary photograph. Schematic, not measured."
+    },
+    {
+      "asset_id": "concert-evening",
+      "home_shard": "docimg",
+      "domain": "docimg.zgjz.org",
+      "base_url": "https://docimg.zgjz.org",
+      "path": "photos/concert-evening-1280.jpg",
+      "url": "https://docimg.zgjz.org/photos/concert-evening-1280.jpg",
+      "shard_dir": "photos",
+      "widths": [
+        640,
+        1280
+      ],
+      "formats": [
+        "avif",
+        "jpg",
+        "webp"
+      ],
+      "default_width": 1280,
+      "default_format": "jpg",
+      "files": [
+        {
+          "name": "concert-evening-640.avif",
+          "width": 640,
+          "format": "avif",
+          "bytes": 42144,
+          "sha256": "8d4962ad9218d5fea0d3d1370bcacdc7b6e23994febe06e1341554b578cc2302",
+          "url": "https://docimg.zgjz.org/photos/concert-evening-640.avif"
+        },
+        {
+          "name": "concert-evening-640.webp",
+          "width": 640,
+          "format": "webp",
+          "bytes": 66342,
+          "sha256": "a91a9ee45e13449be1400b6472c62ff3c86b50d9e9c0bb564b6a13a82500bf11",
+          "url": "https://docimg.zgjz.org/photos/concert-evening-640.webp"
+        },
+        {
+          "name": "concert-evening-1280.avif",
+          "width": 1280,
+          "format": "avif",
+          "bytes": 148767,
+          "sha256": "da23bd13ab72799f511d641ce2eec156cfda77ddc2610140f375b3ca09eaa771",
+          "url": "https://docimg.zgjz.org/photos/concert-evening-1280.avif"
+        },
+        {
+          "name": "concert-evening-1280.jpg",
+          "width": 1280,
+          "format": "jpg",
+          "bytes": 252346,
+          "sha256": "4ad51b2568dc91e46da88114ecc53c4c6ebd7f80e4579d117bdc0c17595656b2",
+          "url": "https://docimg.zgjz.org/photos/concert-evening-1280.jpg"
+        },
+        {
+          "name": "concert-evening-1280.webp",
+          "width": 1280,
+          "format": "webp",
+          "bytes": 226938,
+          "sha256": "33a24adb6f447d89e6f1a1e4a7305e57201d148bef49c3a1a215a4093a4c66f7",
+          "url": "https://docimg.zgjz.org/photos/concert-evening-1280.webp"
+        }
+      ],
+      "bytes": 736537,
+      "asset_type": "generated",
+      "asset_domain": "document",
+      "primary_subject": "document",
+      "medium": "diagram_or_illustration",
+      "item_ids": [
+        "berlin-philharmonie",
+        "elbphilharmonie",
+        "philharmonie-de-paris"
+      ],
+      "caption_zh": "到达、中场、聆听：音乐厅的一晚。类型示意。",
+      "caption_en": "Arrival, interval, listening: one evening at the concert hall. Type diagram.",
+      "creator": "AI-generated / Seedream 5.5",
+      "license": "project-original",
+      "license_url": "",
+      "license_evidence": "assets/license-evidence/project-original.txt",
+      "commercial_use": "yes",
+      "modification": "yes",
+      "attribution_text": "AI 生成示意图（Seedream 5.5，2026-12）",
+      "rights_status": "cleared",
+      "source_file": "assets/photos/_originals/concert-evening.png",
+      "notes": "AI-generated life scene; figures are generic silhouettes, not portraits; not a documentary photograph."
+    },
+    {
+      "asset_id": "concert-hall-five-layers",
+      "home_shard": "docimg",
+      "domain": "docimg.zgjz.org",
+      "base_url": "https://docimg.zgjz.org",
+      "path": "photos/concert-hall-five-layers-1280.jpg",
+      "url": "https://docimg.zgjz.org/photos/concert-hall-five-layers-1280.jpg",
+      "shard_dir": "photos",
+      "widths": [
+        640,
+        1280
+      ],
+      "formats": [
+        "avif",
+        "jpg",
+        "webp"
+      ],
+      "default_width": 1280,
+      "default_format": "jpg",
+      "files": [
+        {
+          "name": "concert-hall-five-layers-640.avif",
+          "width": 640,
+          "format": "avif",
+          "bytes": 32391,
+          "sha256": "9122915bc8c48376baa011233822156586610159a0c12d8eb0afa1f9de909c38",
+          "url": "https://docimg.zgjz.org/photos/concert-hall-five-layers-640.avif"
+        },
+        {
+          "name": "concert-hall-five-layers-640.webp",
+          "width": 640,
+          "format": "webp",
+          "bytes": 47958,
+          "sha256": "7931bd40053bd4b2342a0425d21d9dcb13d787b2d21efdb0e0d4fe5e4c856ffa",
+          "url": "https://docimg.zgjz.org/photos/concert-hall-five-layers-640.webp"
+        },
+        {
+          "name": "concert-hall-five-layers-1280.avif",
+          "width": 1280,
+          "format": "avif",
+          "bytes": 114584,
+          "sha256": "b1d04a5eabf9a87c47da9406b55d5a136e55538ccb688465260aa9b7103b0a6a",
+          "url": "https://docimg.zgjz.org/photos/concert-hall-five-layers-1280.avif"
+        },
+        {
+          "name": "concert-hall-five-layers-1280.jpg",
+          "width": 1280,
+          "format": "jpg",
+          "bytes": 208898,
+          "sha256": "f344b814b36d0ce43800b0ee08543045add9789391297897e5f8a6d382523295",
+          "url": "https://docimg.zgjz.org/photos/concert-hall-five-layers-1280.jpg"
+        },
+        {
+          "name": "concert-hall-five-layers-1280.webp",
+          "width": 1280,
+          "format": "webp",
+          "bytes": 180398,
+          "sha256": "70c8f4ba19bd63df292fe39ec6c5aacf1a1a3074ee0e111a3e57dfd88170756d",
+          "url": "https://docimg.zgjz.org/photos/concert-hall-five-layers-1280.webp"
+        }
+      ],
+      "bytes": 584229,
+      "asset_type": "generated",
+      "asset_domain": "document",
+      "primary_subject": "document",
+      "medium": "diagram_or_illustration",
+      "item_ids": [
+        "berlin-philharmonie",
+        "elbphilharmonie",
+        "philharmonie-de-paris"
+      ],
+      "caption_zh": "五层看音乐厅：到达、门厅、座席、舞台、声学屋顶。教学示意。",
+      "caption_en": "Five layers: approach, foyer, seating, stage, acoustic roof. Teaching diagram.",
+      "creator": "AI-generated / Seedream 5.5",
+      "license": "project-original",
+      "license_url": "",
+      "license_evidence": "assets/license-evidence/project-original.txt",
+      "commercial_use": "yes",
+      "modification": "yes",
+      "attribution_text": "AI 生成示意图（Seedream 5.5，2026-12）",
+      "rights_status": "cleared",
+      "source_file": "assets/photos/_originals/concert-hall-five-layers.png",
+      "notes": "AI-generated analytical section; not a measured drawing; seat types are abstracted and not to scale."
+    },
+    {
+      "asset_id": "crossing-structures-four",
+      "home_shard": "docimg",
+      "domain": "docimg.zgjz.org",
+      "base_url": "https://docimg.zgjz.org",
+      "path": "photos/crossing-structures-four-1280.jpg",
+      "url": "https://docimg.zgjz.org/photos/crossing-structures-four-1280.jpg",
+      "shard_dir": "photos",
+      "widths": [
+        640,
+        1280
+      ],
+      "formats": [
+        "avif",
+        "jpg",
+        "webp"
+      ],
+      "default_width": 1280,
+      "default_format": "jpg",
+      "files": [
+        {
+          "name": "crossing-structures-four-640.avif",
+          "width": 640,
+          "format": "avif",
+          "bytes": 37526,
+          "sha256": "c5539e3e438ddf791c466d31c15da356e355c61f43bae1123c98c74fa8f0f9ca",
+          "url": "https://docimg.zgjz.org/photos/crossing-structures-four-640.avif"
+        },
+        {
+          "name": "crossing-structures-four-640.webp",
+          "width": 640,
+          "format": "webp",
+          "bytes": 57032,
+          "sha256": "4d8d24a407a8d99b72b3646e362bda743f07ed83ce72ffaf4a01352d311bd611",
+          "url": "https://docimg.zgjz.org/photos/crossing-structures-four-640.webp"
+        },
+        {
+          "name": "crossing-structures-four-1280.avif",
+          "width": 1280,
+          "format": "avif",
+          "bytes": 150971,
+          "sha256": "88efe47513cb65f0707ad02aab987dbf30dd5fc79f05d8846fd72d1374be9c23",
+          "url": "https://docimg.zgjz.org/photos/crossing-structures-four-1280.avif"
+        },
+        {
+          "name": "crossing-structures-four-1280.jpg",
+          "width": 1280,
+          "format": "jpg",
+          "bytes": 238869,
+          "sha256": "e204bd239648d4388558ff2527c92cbef63a280c398a958ddc16d71e7bbf00ca",
+          "url": "https://docimg.zgjz.org/photos/crossing-structures-four-1280.jpg"
+        },
+        {
+          "name": "crossing-structures-four-1280.webp",
+          "width": 1280,
+          "format": "webp",
+          "bytes": 230048,
+          "sha256": "b228b280ee0b8dbcb317b91e917346159fa6a22ca49de3dce018ac67dfd6fcb5",
+          "url": "https://docimg.zgjz.org/photos/crossing-structures-four-1280.webp"
+        }
+      ],
+      "bytes": 714446,
+      "asset_type": "generated",
+      "asset_domain": "document",
+      "primary_subject": "document",
+      "medium": "diagram_or_illustration",
+      "item_ids": [
+        "eiffel-tower",
+        "p3-b04-belem-tower",
+        "p3-b15-mostar-old-bridge",
+        "rialto-bridge"
+      ],
+      "caption_zh": "四种跨越与抬升的结构并置：铸铁格构塔、河口防御塔、单孔石拱桥、带可开启中段的木桥。此图为类型示意，不对应具体建筑、视角或比例。",
+      "caption_en": "Four structures of crossing and lifting side by side: a wrought-iron lattice tower, a river-mouth defence tower, a single-span stone arch, and a timber bridge with a liftable centre.",
+      "creator": "AI-generated / Seedream 5.5",
+      "license": "project-original",
+      "license_url": "",
+      "license_evidence": "assets/license-evidence/project-original.txt",
+      "commercial_use": "yes",
+      "modification": "yes",
+      "attribution_text": "AI 生成示意图（Seedream 5.5，2026-12）",
+      "rights_status": "cleared",
+      "source_file": "assets/photos/_originals/crossing-structures-four.png",
+      "notes": "AI-generated explanatory diagram; not a documentary photograph. The timber bridge stands for the predecessor of the Rialto, not a measured reconstruction."
+    },
+    {
+      "asset_id": "dougong-diagram",
+      "home_shard": "docimg",
+      "domain": "docimg.zgjz.org",
+      "base_url": "https://docimg.zgjz.org",
+      "path": "photos/dougong-diagram-1280.jpg",
+      "url": "https://docimg.zgjz.org/photos/dougong-diagram-1280.jpg",
+      "shard_dir": "photos",
+      "widths": [
+        640,
+        1280
+      ],
+      "formats": [
+        "avif",
+        "jpg",
+        "webp"
+      ],
+      "default_width": 1280,
+      "default_format": "jpg",
+      "files": [
+        {
+          "name": "dougong-diagram-640.avif",
+          "width": 640,
+          "format": "avif",
+          "bytes": 23082,
+          "sha256": "781fe608b1a99b8f08b7b329f02caa18045288aea69f18a4c01d22fcbbc1248d",
+          "url": "https://docimg.zgjz.org/photos/dougong-diagram-640.avif"
+        },
+        {
+          "name": "dougong-diagram-640.webp",
+          "width": 640,
+          "format": "webp",
+          "bytes": 30806,
+          "sha256": "02d560f1b847d95ee778e735a88ceb8b14d20721ca396eb858f2aec304ecae31",
+          "url": "https://docimg.zgjz.org/photos/dougong-diagram-640.webp"
+        },
+        {
+          "name": "dougong-diagram-1280.avif",
+          "width": 1280,
+          "format": "avif",
+          "bytes": 81412,
+          "sha256": "ac8afe16fdd599ed60b0f71a38e8d221718a2855f801fcaa2a1a1d35a8ef761d",
+          "url": "https://docimg.zgjz.org/photos/dougong-diagram-1280.avif"
+        },
+        {
+          "name": "dougong-diagram-1280.jpg",
+          "width": 1280,
+          "format": "jpg",
+          "bytes": 153826,
+          "sha256": "5d92b45ccdf519526ec2201cedc1927443519fbd56a4140255294e92a4da6da5",
+          "url": "https://docimg.zgjz.org/photos/dougong-diagram-1280.jpg"
+        },
+        {
+          "name": "dougong-diagram-1280.webp",
+          "width": 1280,
+          "format": "webp",
+          "bytes": 112696,
+          "sha256": "d910a515ec965a94bcd26547cd351b692efd334a8c75f93e10e84c5cf9dec4e1",
+          "url": "https://docimg.zgjz.org/photos/dougong-diagram-1280.webp"
+        }
+      ],
+      "bytes": 401822,
+      "asset_type": "generated",
+      "asset_domain": "document",
+      "primary_subject": "document",
+      "medium": "diagram_or_illustration",
+      "item_ids": [
+        "foguang-temple-east-hall"
+      ],
+      "caption_zh": "斗栱层次示意：从柱头到梁架，构件逐层向外挑出。",
+      "caption_en": "Diagram: bracket sets layer outward from the column head to the beam.",
+      "creator": "AI-generated / Seedream 5.5",
+      "license": "project-original",
+      "license_url": "",
+      "license_evidence": "assets/license-evidence/project-original.txt",
+      "commercial_use": "yes",
+      "modification": "yes",
+      "attribution_text": "AI 生成示意图（Seedream 5.5，2026-12）",
+      "rights_status": "cleared",
+      "source_file": "assets/photos/_originals/dougong-diagram.png",
+      "notes": "AI-generated explanatory diagram; not a documentary photograph."
+    },
+    {
+      "asset_id": "dubai-tower-day",
+      "home_shard": "docimg",
+      "domain": "docimg.zgjz.org",
+      "base_url": "https://docimg.zgjz.org",
+      "path": "photos/dubai-tower-day-1280.jpg",
+      "url": "https://docimg.zgjz.org/photos/dubai-tower-day-1280.jpg",
+      "shard_dir": "photos",
+      "widths": [
+        640,
+        1280
+      ],
+      "formats": [
+        "avif",
+        "jpg",
+        "webp"
+      ],
+      "default_width": 1280,
+      "default_format": "jpg",
+      "files": [
+        {
+          "name": "dubai-tower-day-640.avif",
+          "width": 640,
+          "format": "avif",
+          "bytes": 30108,
+          "sha256": "1f732c1d427a992395747a520e4030e2ac4c68cf0e10b04934018419d121a702",
+          "url": "https://docimg.zgjz.org/photos/dubai-tower-day-640.avif"
+        },
+        {
+          "name": "dubai-tower-day-640.webp",
+          "width": 640,
+          "format": "webp",
+          "bytes": 44770,
+          "sha256": "a65cad75f8c0b91d00e91d66447e5d7ea52227f6804fed28b4d69a82782850a0",
+          "url": "https://docimg.zgjz.org/photos/dubai-tower-day-640.webp"
+        },
+        {
+          "name": "dubai-tower-day-1280.avif",
+          "width": 1280,
+          "format": "avif",
+          "bytes": 104204,
+          "sha256": "b0347b2b4b40238bfa61b90b4929399b3a27a28e94e971a78b19df7ef2ec37a6",
+          "url": "https://docimg.zgjz.org/photos/dubai-tower-day-1280.avif"
+        },
+        {
+          "name": "dubai-tower-day-1280.jpg",
+          "width": 1280,
+          "format": "jpg",
+          "bytes": 193726,
+          "sha256": "ad1d627385e5505841d0f06a00904ec1f92599c152a7b6a3d12937e295aec253",
+          "url": "https://docimg.zgjz.org/photos/dubai-tower-day-1280.jpg"
+        },
+        {
+          "name": "dubai-tower-day-1280.webp",
+          "width": 1280,
+          "format": "webp",
+          "bytes": 154568,
+          "sha256": "bc4c4cdbd8470726a86e0e963aec2054d7e4960195e7333098c1fcf4879aa474",
+          "url": "https://docimg.zgjz.org/photos/dubai-tower-day-1280.webp"
+        }
+      ],
+      "bytes": 527376,
+      "asset_type": "generated",
+      "asset_domain": "document",
+      "primary_subject": "document",
+      "medium": "diagram_or_illustration",
+      "item_ids": [
+        "burj-al-arab",
+        "burj-khalifa",
+        "emirates-towers"
+      ],
+      "caption_zh": "迪拜三塔的一天：清晨的海岛、正午的高处、傍晚的路。类型示意，不按比例。",
+      "caption_en": "A day with three Dubai towers: the island at dawn, the height at noon and the road at dusk. Type diagram, not to scale.",
+      "creator": "AI-generated / Seedream 5.5",
+      "license": "project-original",
+      "license_url": "",
+      "license_evidence": "assets/license-evidence/project-original.txt",
+      "commercial_use": "yes",
+      "modification": "yes",
+      "attribution_text": "AI 生成示意图（Seedream 5.5，2026-12）",
+      "rights_status": "cleared",
+      "source_file": "assets/photos/_originals/dubai-tower-day.png",
+      "notes": "AI-generated architectural type diagram; the three scenes are conceptual and not a documentary itinerary."
+    },
+    {
+      "asset_id": "dubai-tower-five-scales",
+      "home_shard": "docimg",
+      "domain": "docimg.zgjz.org",
+      "base_url": "https://docimg.zgjz.org",
+      "path": "photos/dubai-tower-five-scales-1280.jpg",
+      "url": "https://docimg.zgjz.org/photos/dubai-tower-five-scales-1280.jpg",
+      "shard_dir": "photos",
+      "widths": [
+        640,
+        1280
+      ],
+      "formats": [
+        "avif",
+        "jpg",
+        "webp"
+      ],
+      "default_width": 1280,
+      "default_format": "jpg",
+      "files": [
+        {
+          "name": "dubai-tower-five-scales-640.avif",
+          "width": 640,
+          "format": "avif",
+          "bytes": 26927,
+          "sha256": "6d6c620e8b2d6863b7122ba508b2b67c94266950deed39be7a1d82614fb13c1e",
+          "url": "https://docimg.zgjz.org/photos/dubai-tower-five-scales-640.avif"
+        },
+        {
+          "name": "dubai-tower-five-scales-640.webp",
+          "width": 640,
+          "format": "webp",
+          "bytes": 40254,
+          "sha256": "20c8d16efceb63209f036bd5c39981ce251638a30717069beff6d1e4ae20ca41",
+          "url": "https://docimg.zgjz.org/photos/dubai-tower-five-scales-640.webp"
+        },
+        {
+          "name": "dubai-tower-five-scales-1280.avif",
+          "width": 1280,
+          "format": "avif",
+          "bytes": 94566,
+          "sha256": "6eeb2a6e16c9b397883d12923170f1371589de32c84927ab1639a07da18b6746",
+          "url": "https://docimg.zgjz.org/photos/dubai-tower-five-scales-1280.avif"
+        },
+        {
+          "name": "dubai-tower-five-scales-1280.jpg",
+          "width": 1280,
+          "format": "jpg",
+          "bytes": 181987,
+          "sha256": "a136f8089ee948411dcaa8e51a03056253930e320b894a1341232e43d260f774",
+          "url": "https://docimg.zgjz.org/photos/dubai-tower-five-scales-1280.jpg"
+        },
+        {
+          "name": "dubai-tower-five-scales-1280.webp",
+          "width": 1280,
+          "format": "webp",
+          "bytes": 143004,
+          "sha256": "c030871377ebab2a8eae1f02094666204fa816851226c0f8749930e643fb8c92",
+          "url": "https://docimg.zgjz.org/photos/dubai-tower-five-scales-1280.webp"
+        }
+      ],
+      "bytes": 486738,
+      "asset_type": "generated",
+      "asset_domain": "document",
+      "primary_subject": "document",
+      "medium": "diagram_or_illustration",
+      "item_ids": [
+        "burj-al-arab",
+        "burj-khalifa",
+        "emirates-towers"
+      ],
+      "caption_zh": "阅读迪拜塔楼的五个尺度：海、沙、高度、酒店、路。类型示意，不按比例。",
+      "caption_en": "Five scales for reading a Dubai tower: sea, sand, height, hotel and road. Type diagram, not to scale.",
+      "creator": "AI-generated / Seedream 5.5",
+      "license": "project-original",
+      "license_url": "",
+      "license_evidence": "assets/license-evidence/project-original.txt",
+      "commercial_use": "yes",
+      "modification": "yes",
+      "attribution_text": "AI 生成示意图（Seedream 5.5，2026-12）",
+      "rights_status": "cleared",
+      "source_file": "assets/photos/_originals/dubai-tower-five-scales.png",
+      "notes": "AI-generated architectural teaching diagram; five panels are conceptual, not a map, section or documentary record."
+    },
+    {
+      "asset_id": "gaudi-city-day",
+      "home_shard": "docimg",
+      "domain": "docimg.zgjz.org",
+      "base_url": "https://docimg.zgjz.org",
+      "path": "photos/gaudi-city-day-1280.jpg",
+      "url": "https://docimg.zgjz.org/photos/gaudi-city-day-1280.jpg",
+      "shard_dir": "photos",
+      "widths": [
+        640,
+        1280
+      ],
+      "formats": [
+        "avif",
+        "jpg",
+        "webp"
+      ],
+      "default_width": 1280,
+      "default_format": "jpg",
+      "files": [
+        {
+          "name": "gaudi-city-day-640.avif",
+          "width": 640,
+          "format": "avif",
+          "bytes": 38870,
+          "sha256": "a28a94905b734eb546009bacc33d85d3f4ccb955e78a902d5796592440d8d8d2",
+          "url": "https://docimg.zgjz.org/photos/gaudi-city-day-640.avif"
+        },
+        {
+          "name": "gaudi-city-day-640.webp",
+          "width": 640,
+          "format": "webp",
+          "bytes": 60166,
+          "sha256": "60f629897e70c6e586c1b0ac320081348656901f1b63e9c7a649efedad1effa9",
+          "url": "https://docimg.zgjz.org/photos/gaudi-city-day-640.webp"
+        },
+        {
+          "name": "gaudi-city-day-1280.avif",
+          "width": 1280,
+          "format": "avif",
+          "bytes": 139542,
+          "sha256": "ef31196f6e8e0ec7ecf3ff7ccee51dc91016369e2212f087faad1685fe7b40fd",
+          "url": "https://docimg.zgjz.org/photos/gaudi-city-day-1280.avif"
+        },
+        {
+          "name": "gaudi-city-day-1280.jpg",
+          "width": 1280,
+          "format": "jpg",
+          "bytes": 241782,
+          "sha256": "31727115fc037b8d9a219cb99e0f5248ac22781e0ef5a018423c4f6aef589c5b",
+          "url": "https://docimg.zgjz.org/photos/gaudi-city-day-1280.jpg"
+        },
+        {
+          "name": "gaudi-city-day-1280.webp",
+          "width": 1280,
+          "format": "webp",
+          "bytes": 215684,
+          "sha256": "5c93bc5e1e654b0d1f5866509e8a3ff7e8fe4ab7355646b8eea5985715e81f59",
+          "url": "https://docimg.zgjz.org/photos/gaudi-city-day-1280.webp"
+        }
+      ],
+      "bytes": 696044,
+      "asset_type": "generated",
+      "asset_domain": "document",
+      "primary_subject": "document",
+      "medium": "diagram_or_illustration",
+      "item_ids": [
+        "casa-mila",
+        "park-guell",
+        "sagrada-familia"
+      ],
+      "caption_zh": "公寓、公园、教堂：高迪建筑的一天。类型示意。",
+      "caption_en": "Apartment, park, church: a day with Gaudí. Type diagram.",
+      "creator": "AI-generated / Seedream 5.5",
+      "license": "project-original",
+      "license_url": "",
+      "license_evidence": "assets/license-evidence/project-original.txt",
+      "commercial_use": "yes",
+      "modification": "yes",
+      "attribution_text": "AI 生成示意图（Seedream 5.5，2026-12）",
+      "rights_status": "cleared",
+      "source_file": "assets/photos/_originals/gaudi-city-day.png",
+      "notes": "AI-generated life scene; figures are generic silhouettes, not portraits; not a documentary photograph."
+    },
+    {
+      "asset_id": "gaudi-form-five-layers",
+      "home_shard": "docimg",
+      "domain": "docimg.zgjz.org",
+      "base_url": "https://docimg.zgjz.org",
+      "path": "photos/gaudi-form-five-layers-1280.jpg",
+      "url": "https://docimg.zgjz.org/photos/gaudi-form-five-layers-1280.jpg",
+      "shard_dir": "photos",
+      "widths": [
+        640,
+        1280
+      ],
+      "formats": [
+        "avif",
+        "jpg",
+        "webp"
+      ],
+      "default_width": 1280,
+      "default_format": "jpg",
+      "files": [
+        {
+          "name": "gaudi-form-five-layers-640.avif",
+          "width": 640,
+          "format": "avif",
+          "bytes": 35767,
+          "sha256": "d71acfe8ed7553a95df7da5832ab4f8b9ce4a87d8e7455dd065cf2ef6427a06f",
+          "url": "https://docimg.zgjz.org/photos/gaudi-form-five-layers-640.avif"
+        },
+        {
+          "name": "gaudi-form-five-layers-640.webp",
+          "width": 640,
+          "format": "webp",
+          "bytes": 51878,
+          "sha256": "ffd57ee8a0d4dbd1ded7073414861b2e9d1f6e9987d016abfa760497bc547097",
+          "url": "https://docimg.zgjz.org/photos/gaudi-form-five-layers-640.webp"
+        },
+        {
+          "name": "gaudi-form-five-layers-1280.avif",
+          "width": 1280,
+          "format": "avif",
+          "bytes": 127415,
+          "sha256": "e67c3c8ffa8b8fc709dd566b52e3c3e1b991ca937b27ce43592c40c3d705eaa8",
+          "url": "https://docimg.zgjz.org/photos/gaudi-form-five-layers-1280.avif"
+        },
+        {
+          "name": "gaudi-form-five-layers-1280.jpg",
+          "width": 1280,
+          "format": "jpg",
+          "bytes": 217591,
+          "sha256": "fe192569297dd02859f2965025003fdb4ce02807a9afd29a9f40fe43633e85f9",
+          "url": "https://docimg.zgjz.org/photos/gaudi-form-five-layers-1280.jpg"
+        },
+        {
+          "name": "gaudi-form-five-layers-1280.webp",
+          "width": 1280,
+          "format": "webp",
+          "bytes": 192274,
+          "sha256": "5a3a8debb6130a0f85b5d7a813aca12318253be4d9d76e9c63f58ff49f3e87e1",
+          "url": "https://docimg.zgjz.org/photos/gaudi-form-five-layers-1280.webp"
+        }
+      ],
+      "bytes": 624925,
+      "asset_type": "generated",
+      "asset_domain": "document",
+      "primary_subject": "document",
+      "medium": "diagram_or_illustration",
+      "item_ids": [
+        "casa-mila",
+        "park-guell",
+        "sagrada-familia"
+      ],
+      "caption_zh": "城市、结构、立面、工艺、屋顶：高迪五层。教学示意。",
+      "caption_en": "City, structure, facade, craft, roof: five layers of Gaudí. Teaching diagram.",
+      "creator": "AI-generated / Seedream 5.5",
+      "license": "project-original",
+      "license_url": "",
+      "license_evidence": "assets/license-evidence/project-original.txt",
+      "commercial_use": "yes",
+      "modification": "yes",
+      "attribution_text": "AI 生成示意图（Seedream 5.5，2026-12）",
+      "rights_status": "cleared",
+      "source_file": "assets/photos/_originals/gaudi-form-five-layers.png",
+      "notes": "AI-generated analytical exploded view; not a measured drawing; the building shown is a composite type, not a specific work."
+    },
+    {
+      "asset_id": "gulf-museums-five",
+      "home_shard": "docimg",
+      "domain": "docimg.zgjz.org",
+      "base_url": "https://docimg.zgjz.org",
+      "path": "photos/gulf-museums-five-1280.jpg",
+      "url": "https://docimg.zgjz.org/photos/gulf-museums-five-1280.jpg",
+      "shard_dir": "photos",
+      "widths": [
+        640,
+        1280
+      ],
+      "formats": [
+        "avif",
+        "jpg",
+        "webp"
+      ],
+      "default_width": 1280,
+      "default_format": "jpg",
+      "files": [
+        {
+          "name": "gulf-museums-five-640.avif",
+          "width": 640,
+          "format": "avif",
+          "bytes": 22674,
+          "sha256": "cb2be79963f1e351827d145d6ed18d691b88e96ba6bcb629c97bafcc4704e3b9",
+          "url": "https://docimg.zgjz.org/photos/gulf-museums-five-640.avif"
+        },
+        {
+          "name": "gulf-museums-five-640.webp",
+          "width": 640,
+          "format": "webp",
+          "bytes": 33700,
+          "sha256": "e289853021d938176662e4323d5815b14f50e09c964b17bed898e3b1180e013d",
+          "url": "https://docimg.zgjz.org/photos/gulf-museums-five-640.webp"
+        },
+        {
+          "name": "gulf-museums-five-1280.avif",
+          "width": 1280,
+          "format": "avif",
+          "bytes": 83795,
+          "sha256": "c7048452fd3e03fe68ed55deb540a5506250e960dc295a9f664d7b0ace41719f",
+          "url": "https://docimg.zgjz.org/photos/gulf-museums-five-1280.avif"
+        },
+        {
+          "name": "gulf-museums-five-1280.jpg",
+          "width": 1280,
+          "format": "jpg",
+          "bytes": 158967,
+          "sha256": "40db72ce0d92d7d9db73877bd2aa9c75b3959c3cf58b642c5659342c200338ec",
+          "url": "https://docimg.zgjz.org/photos/gulf-museums-five-1280.jpg"
+        },
+        {
+          "name": "gulf-museums-five-1280.webp",
+          "width": 1280,
+          "format": "webp",
+          "bytes": 134164,
+          "sha256": "77548769c111b8714fa9b68a9b9c669ed3a092f5207ce2108196f9dee735a83b",
+          "url": "https://docimg.zgjz.org/photos/gulf-museums-five-1280.webp"
+        }
+      ],
+      "bytes": 433300,
+      "asset_type": "generated",
+      "asset_domain": "document",
+      "primary_subject": "document",
+      "medium": "diagram_or_illustration",
+      "item_ids": [
+        "ben-youssef-madrasa",
+        "egyptian-museum",
+        "heydar-aliyev-center",
+        "louvre-abu-dhabi",
+        "museum-of-the-future"
+      ],
+      "caption_zh": "五种收藏建筑的外壳：马拉喀什经学院的倒影水池庭院、1902 年开罗博物馆的新古典立面、巴库的连续曲面、阿布扎比的镂空穹顶、迪拜的环形不锈钢体量。此图为类型示意，不对应具体建筑、视角或比例。",
+      "caption_en": "Five shells for collections: a Marrakesh madrasa courtyard with reflecting pool, the 1902 Cairo museum's neoclassical front, Baku's continuous curve, Abu Dhabi's perforated dome, and Dubai's torus of stainless steel.",
+      "creator": "AI-generated / Seedream 5.5",
+      "license": "project-original",
+      "license_url": "",
+      "license_evidence": "assets/license-evidence/project-original.txt",
+      "commercial_use": "yes",
+      "modification": "yes",
+      "attribution_text": "AI 生成示意图（Seedream 5.5，2026-12）",
+      "rights_status": "cleared",
+      "source_file": "assets/photos/_originals/gulf-museums-five.png",
+      "notes": "AI-generated explanatory diagram; not a documentary photograph. Buildings are shown at comparable scale for comparison only."
+    },
+    {
+      "asset_id": "isfahan-day",
+      "home_shard": "docimg",
+      "domain": "docimg.zgjz.org",
+      "base_url": "https://docimg.zgjz.org",
+      "path": "photos/isfahan-day-1280.jpg",
+      "url": "https://docimg.zgjz.org/photos/isfahan-day-1280.jpg",
+      "shard_dir": "photos",
+      "widths": [
+        640,
+        1280
+      ],
+      "formats": [
+        "avif",
+        "jpg",
+        "webp"
+      ],
+      "default_width": 1280,
+      "default_format": "jpg",
+      "files": [
+        {
+          "name": "isfahan-day-640.avif",
+          "width": 640,
+          "format": "avif",
+          "bytes": 34809,
+          "sha256": "3ba44db2941f30754517988ec19f26832f0b6cacf4576a7b018f50cc5fa4f27c",
+          "url": "https://docimg.zgjz.org/photos/isfahan-day-640.avif"
+        },
+        {
+          "name": "isfahan-day-640.webp",
+          "width": 640,
+          "format": "webp",
+          "bytes": 49068,
+          "sha256": "eb1411a9edba6842226d033ea72cb0330c3167912e3ebefe42dc66dd721410b7",
+          "url": "https://docimg.zgjz.org/photos/isfahan-day-640.webp"
+        },
+        {
+          "name": "isfahan-day-1280.avif",
+          "width": 1280,
+          "format": "avif",
+          "bytes": 123692,
+          "sha256": "18f02911f0af5116bea8acd776164691533f79cfe7be63f05a76c719c88f17dc",
+          "url": "https://docimg.zgjz.org/photos/isfahan-day-1280.avif"
+        },
+        {
+          "name": "isfahan-day-1280.jpg",
+          "width": 1280,
+          "format": "jpg",
+          "bytes": 205750,
+          "sha256": "efe304146415cef0dab3a049de0d5035f14e5678777b9b97f707f33bd8ad4b56",
+          "url": "https://docimg.zgjz.org/photos/isfahan-day-1280.jpg"
+        },
+        {
+          "name": "isfahan-day-1280.webp",
+          "width": 1280,
+          "format": "webp",
+          "bytes": 179000,
+          "sha256": "ec9356480fe5adbfe3a00f63f241d3280ffcce9c5c85e9790e99dcb081806e9c",
+          "url": "https://docimg.zgjz.org/photos/isfahan-day-1280.webp"
+        }
+      ],
+      "bytes": 592319,
+      "asset_type": "generated",
+      "asset_domain": "document",
+      "primary_subject": "document",
+      "medium": "diagram_or_illustration",
+      "item_ids": [
+        "naqsh-e-jahan-square",
+        "imam-mosque-isfahan",
+        "sheikh-lotfollah-mosque"
+      ],
+      "caption_zh": "伊斯法罕的一天：清晨广场、正午穹顶、傍晚拱廊。类型示意，不按比例。",
+      "caption_en": "A day in Isfahan: the square at dawn, the dome at noon, the arcade at dusk. Type diagram, not to scale.",
+      "creator": "AI-generated / Seedream 5.5",
+      "license": "project-original",
+      "license_url": "",
+      "license_evidence": "assets/license-evidence/project-original.txt",
+      "commercial_use": "yes",
+      "modification": "yes",
+      "attribution_text": "AI 生成示意图（Seedream 5.5，2026-12）",
+      "rights_status": "cleared",
+      "source_file": "assets/photos/_originals/isfahan-day.png",
+      "notes": "AI-generated architectural type diagram; the three scenes are conceptual and not a documentary itinerary."
+    },
+    {
+      "asset_id": "isfahan-five-scales",
+      "home_shard": "docimg",
+      "domain": "docimg.zgjz.org",
+      "base_url": "https://docimg.zgjz.org",
+      "path": "photos/isfahan-five-scales-1280.jpg",
+      "url": "https://docimg.zgjz.org/photos/isfahan-five-scales-1280.jpg",
+      "shard_dir": "photos",
+      "widths": [
+        640,
+        1280
+      ],
+      "formats": [
+        "avif",
+        "jpg",
+        "webp"
+      ],
+      "default_width": 1280,
+      "default_format": "jpg",
+      "files": [
+        {
+          "name": "isfahan-five-scales-640.avif",
+          "width": 640,
+          "format": "avif",
+          "bytes": 37029,
+          "sha256": "f8a3bf256395ceae4cbab86b6e35804aff117de41c1056e2283e0166aabaa730",
+          "url": "https://docimg.zgjz.org/photos/isfahan-five-scales-640.avif"
+        },
+        {
+          "name": "isfahan-five-scales-640.webp",
+          "width": 640,
+          "format": "webp",
+          "bytes": 55460,
+          "sha256": "6cfb4d0fba2fb504f950dbdc33ae3b948a62a119e8114dc96339c496397c9788",
+          "url": "https://docimg.zgjz.org/photos/isfahan-five-scales-640.webp"
+        },
+        {
+          "name": "isfahan-five-scales-1280.avif",
+          "width": 1280,
+          "format": "avif",
+          "bytes": 133996,
+          "sha256": "bcdac867ae9964f3d84e70b49dfbf55198c1b419f69609efbb3a1096a2581451",
+          "url": "https://docimg.zgjz.org/photos/isfahan-five-scales-1280.avif"
+        },
+        {
+          "name": "isfahan-five-scales-1280.jpg",
+          "width": 1280,
+          "format": "jpg",
+          "bytes": 232672,
+          "sha256": "56d9e1c0236a1942e44283db2de4c33c1ab0eb9b36b42e9077561c6c8326e496",
+          "url": "https://docimg.zgjz.org/photos/isfahan-five-scales-1280.jpg"
+        },
+        {
+          "name": "isfahan-five-scales-1280.webp",
+          "width": 1280,
+          "format": "webp",
+          "bytes": 202790,
+          "sha256": "dd094a8acc9819583e9f9b55ca88f2e22b0f11a63e18708e3658814d6e66672b",
+          "url": "https://docimg.zgjz.org/photos/isfahan-five-scales-1280.webp"
+        }
+      ],
+      "bytes": 661947,
+      "asset_type": "generated",
+      "asset_domain": "document",
+      "primary_subject": "document",
+      "medium": "diagram_or_illustration",
+      "item_ids": [
+        "naqsh-e-jahan-square",
+        "imam-mosque-isfahan",
+        "sheikh-lotfollah-mosque"
+      ],
+      "caption_zh": "阅读伊斯法罕的五个尺度：广场、转角、穹顶、瓷砖、光。类型示意，不按比例。",
+      "caption_en": "Five scales for reading Isfahan: square, angle, dome, tile and light. Type diagram, not to scale.",
+      "creator": "AI-generated / Seedream 5.5",
+      "license": "project-original",
+      "license_url": "",
+      "license_evidence": "assets/license-evidence/project-original.txt",
+      "commercial_use": "yes",
+      "modification": "yes",
+      "attribution_text": "AI 生成示意图（Seedream 5.5，2026-12）",
+      "rights_status": "cleared",
+      "source_file": "assets/photos/_originals/isfahan-five-scales.png",
+      "notes": "AI-generated architectural teaching diagram; the five panels are conceptual, not a measured plan, section or documentary record."
+    },
+    {
+      "asset_id": "japan-three-atmospheres",
+      "home_shard": "docimg",
+      "domain": "docimg.zgjz.org",
+      "base_url": "https://docimg.zgjz.org",
+      "path": "photos/japan-three-atmospheres-1280.jpg",
+      "url": "https://docimg.zgjz.org/photos/japan-three-atmospheres-1280.jpg",
+      "shard_dir": "photos",
+      "widths": [
+        640,
+        1280
+      ],
+      "formats": [
+        "avif",
+        "jpg",
+        "webp"
+      ],
+      "default_width": 1280,
+      "default_format": "jpg",
+      "files": [
+        {
+          "name": "japan-three-atmospheres-640.avif",
+          "width": 640,
+          "format": "avif",
+          "bytes": 30728,
+          "sha256": "1593d5845bd6dfad63c54f93de5fa90d484020445b79859e3dfb18af8ed2a4df",
+          "url": "https://docimg.zgjz.org/photos/japan-three-atmospheres-640.avif"
+        },
+        {
+          "name": "japan-three-atmospheres-640.webp",
+          "width": 640,
+          "format": "webp",
+          "bytes": 44298,
+          "sha256": "70c4f452fc464f76057c2b780b38d4a0a9a633c8c0fb2adfe092903e83ed1c5b",
+          "url": "https://docimg.zgjz.org/photos/japan-three-atmospheres-640.webp"
+        },
+        {
+          "name": "japan-three-atmospheres-1280.avif",
+          "width": 1280,
+          "format": "avif",
+          "bytes": 102717,
+          "sha256": "badf0604812dd987b43b4d66dc09689e299e7a62a856f68153f76b1cf3b8fd2f",
+          "url": "https://docimg.zgjz.org/photos/japan-three-atmospheres-1280.avif"
+        },
+        {
+          "name": "japan-three-atmospheres-1280.jpg",
+          "width": 1280,
+          "format": "jpg",
+          "bytes": 186902,
+          "sha256": "3930b764533db5ac75aaf4ea38f2fc542e8a54052fc90685afc077d4eeb586a1",
+          "url": "https://docimg.zgjz.org/photos/japan-three-atmospheres-1280.jpg"
+        },
+        {
+          "name": "japan-three-atmospheres-1280.webp",
+          "width": 1280,
+          "format": "webp",
+          "bytes": 154660,
+          "sha256": "21313fefaa64fd7af30c619ad0d5603a64f3fdb356273fda2e2f6fe2e55885d9",
+          "url": "https://docimg.zgjz.org/photos/japan-three-atmospheres-1280.webp"
+        }
+      ],
+      "bytes": 519305,
+      "asset_type": "generated",
+      "asset_domain": "document",
+      "primary_subject": "document",
+      "medium": "diagram_or_illustration",
+      "item_ids": [
+        "church-of-light",
+        "sendai-mediatheque",
+        "teshima-art-museum"
+      ],
+      "caption_zh": "三种当代日本空间氛围的类型示意：光之教堂的混凝土墙与十字光缝、仙台媒体中心的管柱与楼板、丰岛美术馆的壳体与两个椭圆开口。此图为类型示意，不对应具体视角或比例。",
+      "caption_en": "A type diagram of three contemporary Japanese atmospheres: the concrete wall and cross of light at the Church of the Light, the tube columns and slabs of Sendai Mediatheque, and the shell with two oval openings at Teshima Art Museum. The drawing is a type diagram, not a specific view or scale.",
+      "creator": "AI-generated / Seedream 5.5",
+      "license": "project-original",
+      "license_url": "",
+      "license_evidence": "assets/license-evidence/project-original.txt",
+      "commercial_use": "yes",
+      "modification": "yes",
+      "attribution_text": "AI 生成示意图（Seedream 5.5，2026-12）",
+      "rights_status": "cleared",
+      "source_file": "assets/photos/_originals/japan-three-atmospheres.png",
+      "notes": "AI-generated explanatory diagram; not a documentary photograph, not a surveyed reconstruction and not to scale."
+    },
+    {
+      "asset_id": "javanese-sketchbook",
+      "home_shard": "docimg",
+      "domain": "docimg.zgjz.org",
+      "base_url": "https://docimg.zgjz.org",
+      "path": "photos/javanese-sketchbook-1280.jpg",
+      "url": "https://docimg.zgjz.org/photos/javanese-sketchbook-1280.jpg",
+      "shard_dir": "photos",
+      "widths": [
+        640,
+        1280
+      ],
+      "formats": [
+        "avif",
+        "jpg",
+        "webp"
+      ],
+      "default_width": 1280,
+      "default_format": "jpg",
+      "files": [
+        {
+          "name": "javanese-sketchbook-640.avif",
+          "width": 640,
+          "format": "avif",
+          "bytes": 8323,
+          "sha256": "3ce072accf2d4b0badb643afbd99d642d4a9ee0f723e50ff5aa5d1fcc3d57434",
+          "url": "https://docimg.zgjz.org/photos/javanese-sketchbook-640.avif"
+        },
+        {
+          "name": "javanese-sketchbook-640.webp",
+          "width": 640,
+          "format": "webp",
+          "bytes": 9368,
+          "sha256": "78b35b06f057b7e3a60dee3d6c39919be9d10d50f4de3000228e7ac9e7ae81cb",
+          "url": "https://docimg.zgjz.org/photos/javanese-sketchbook-640.webp"
+        },
+        {
+          "name": "javanese-sketchbook-1280.avif",
+          "width": 1280,
+          "format": "avif",
+          "bytes": 30151,
+          "sha256": "2e27cdc8617f41bf1f779681cd16b312d4fdb27bc65ec2a0ebce6eaa37d38b13",
+          "url": "https://docimg.zgjz.org/photos/javanese-sketchbook-1280.avif"
+        },
+        {
+          "name": "javanese-sketchbook-1280.jpg",
+          "width": 1280,
+          "format": "jpg",
+          "bytes": 60595,
+          "sha256": "711f96ed050d5195147b5d9807c16848fd4e46c0827f63e7edccd79874536bab",
+          "url": "https://docimg.zgjz.org/photos/javanese-sketchbook-1280.jpg"
+        },
+        {
+          "name": "javanese-sketchbook-1280.webp",
+          "width": 1280,
+          "format": "webp",
+          "bytes": 35986,
+          "sha256": "521398fc59ebad3c6e811261117f4b671b8895a059e14aa73520e3c99a2151eb",
+          "url": "https://docimg.zgjz.org/photos/javanese-sketchbook-1280.webp"
+        }
+      ],
+      "bytes": 144423,
+      "asset_type": "photo",
+      "asset_domain": "built",
+      "primary_subject": "document",
+      "medium": "drawing_or_printed_document",
+      "item_ids": [
+        "travel-sketchbook"
+      ],
+      "caption_zh": "19 世纪旅行速写本中的建筑装饰（MET）：旅行者用线条记录异地建筑，观察先于摄影。",
+      "caption_en": "Architectural ornament from a 19th-century travel sketchbook (MET): the traveller records an unfamiliar architecture in line, observation before photography.",
+      "creator": "John Singer Sargent",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "license_evidence": "assets/license-evidence/javanese-sketchbook.txt",
+      "commercial_use": "yes",
+      "modification": "yes",
+      "attribution_text": "John Singer Sargent／CC0／Wikimedia Commons",
+      "rights_status": "cleared",
+      "source_file": "assets/photos/_originals/javanese-sketchbook.jpg",
+      "notes": "Commons: Drawing; Drawings | original 1913x1188 | FOP: US — pre-1900 structure in public domain; photo licensed for commercial reuse."
+    },
+    {
+      "asset_id": "kyoto-temple-day",
+      "home_shard": "docimg",
+      "domain": "docimg.zgjz.org",
+      "base_url": "https://docimg.zgjz.org",
+      "path": "photos/kyoto-temple-day-1280.jpg",
+      "url": "https://docimg.zgjz.org/photos/kyoto-temple-day-1280.jpg",
+      "shard_dir": "photos",
+      "widths": [
+        640,
+        1280
+      ],
+      "formats": [
+        "avif",
+        "jpg",
+        "webp"
+      ],
+      "default_width": 1280,
+      "default_format": "jpg",
+      "files": [
+        {
+          "name": "kyoto-temple-day-640.avif",
+          "width": 640,
+          "format": "avif",
+          "bytes": 39948,
+          "sha256": "7cfd289432146c2b92c7634fb1ec5227db5a2ea9369a89ffd9e826e82be9ab7b",
+          "url": "https://docimg.zgjz.org/photos/kyoto-temple-day-640.avif"
+        },
+        {
+          "name": "kyoto-temple-day-640.webp",
+          "width": 640,
+          "format": "webp",
+          "bytes": 56714,
+          "sha256": "33856909222baaa6b4d3f930c0ce7f6955c93aceb0adaa63f1b20369ae602dc6",
+          "url": "https://docimg.zgjz.org/photos/kyoto-temple-day-640.webp"
+        },
+        {
+          "name": "kyoto-temple-day-1280.avif",
+          "width": 1280,
+          "format": "avif",
+          "bytes": 136113,
+          "sha256": "78bd3e9868727a551aeef0e0fe6f0a883449a8f73872128c34abbe5a57be8bcf",
+          "url": "https://docimg.zgjz.org/photos/kyoto-temple-day-1280.avif"
+        },
+        {
+          "name": "kyoto-temple-day-1280.jpg",
+          "width": 1280,
+          "format": "jpg",
+          "bytes": 225358,
+          "sha256": "52634eb86a8f44f692011e6950f7535aab489005b4fc3545096b9a7fd9a1a510",
+          "url": "https://docimg.zgjz.org/photos/kyoto-temple-day-1280.jpg"
+        },
+        {
+          "name": "kyoto-temple-day-1280.webp",
+          "width": 1280,
+          "format": "webp",
+          "bytes": 196578,
+          "sha256": "a90f1445bf16fcb54b3571abea656174be40402e7ef703952f9c31658156ab6e",
+          "url": "https://docimg.zgjz.org/photos/kyoto-temple-day-1280.webp"
+        }
+      ],
+      "bytes": 654711,
+      "asset_type": "generated",
+      "asset_domain": "document",
+      "primary_subject": "document",
+      "medium": "diagram_or_illustration",
+      "item_ids": [
+        "sanjusangendo",
+        "ginkakuji",
+        "kiyomizu-dera"
+      ],
+      "caption_zh": "清晨、正午、傍晚：京都三寺的一天。类型示意。",
+      "caption_en": "Morning, noon, evening: a day with three Kyoto temples. Type diagram.",
+      "creator": "AI-generated / Seedream 5.5",
+      "license": "project-original",
+      "license_url": "",
+      "license_evidence": "assets/license-evidence/project-original.txt",
+      "commercial_use": "yes",
+      "modification": "yes",
+      "attribution_text": "AI 生成示意图（Seedream 5.5，2026-12）",
+      "rights_status": "cleared",
+      "source_file": "assets/photos/_originals/kyoto-temple-day.png",
+      "notes": "AI-generated architectural type diagram; a composite spatial sequence, not a record of one day or a visitor itinerary."
+    },
+    {
+      "asset_id": "kyoto-temple-five-layers",
+      "home_shard": "docimg",
+      "domain": "docimg.zgjz.org",
+      "base_url": "https://docimg.zgjz.org",
+      "path": "photos/kyoto-temple-five-layers-1280.jpg",
+      "url": "https://docimg.zgjz.org/photos/kyoto-temple-five-layers-1280.jpg",
+      "shard_dir": "photos",
+      "widths": [
+        640,
+        1280
+      ],
+      "formats": [
+        "avif",
+        "jpg",
+        "webp"
+      ],
+      "default_width": 1280,
+      "default_format": "jpg",
+      "files": [
+        {
+          "name": "kyoto-temple-five-layers-640.avif",
+          "width": 640,
+          "format": "avif",
+          "bytes": 42936,
+          "sha256": "a860069d720c0d27448bfbd716e60cb93b018be327b5548141c5ee095b0aa25f",
+          "url": "https://docimg.zgjz.org/photos/kyoto-temple-five-layers-640.avif"
+        },
+        {
+          "name": "kyoto-temple-five-layers-640.webp",
+          "width": 640,
+          "format": "webp",
+          "bytes": 65748,
+          "sha256": "b6e96d2ad961051112b37e9797b27f34dcb2eac1a751efef0b6e0fb498a5cb63",
+          "url": "https://docimg.zgjz.org/photos/kyoto-temple-five-layers-640.webp"
+        },
+        {
+          "name": "kyoto-temple-five-layers-1280.avif",
+          "width": 1280,
+          "format": "avif",
+          "bytes": 149061,
+          "sha256": "ed86d9bf07855338b3f3458f044df055d93b9d5a13bbdc42f54a73d539e0789f",
+          "url": "https://docimg.zgjz.org/photos/kyoto-temple-five-layers-1280.avif"
+        },
+        {
+          "name": "kyoto-temple-five-layers-1280.jpg",
+          "width": 1280,
+          "format": "jpg",
+          "bytes": 252974,
+          "sha256": "8c38fa4027081a7daf9d1af6c66245f59a79f466e50853ad5d708a5566e4a993",
+          "url": "https://docimg.zgjz.org/photos/kyoto-temple-five-layers-1280.jpg"
+        },
+        {
+          "name": "kyoto-temple-five-layers-1280.webp",
+          "width": 1280,
+          "format": "webp",
+          "bytes": 238160,
+          "sha256": "f81747e4c03fa37ed08037fbbf042079f6f7ded10fc02e446819e0fdf2005d0d",
+          "url": "https://docimg.zgjz.org/photos/kyoto-temple-five-layers-1280.webp"
+        }
+      ],
+      "bytes": 748879,
+      "asset_type": "generated",
+      "asset_domain": "document",
+      "primary_subject": "document",
+      "medium": "diagram_or_illustration",
+      "item_ids": [
+        "sanjusangendo",
+        "ginkakuji",
+        "kiyomizu-dera"
+      ],
+      "caption_zh": "参道、像、台、园、时间：京都寺庙五层。教学示意。",
+      "caption_en": "Approach, image, platform, garden, time: five layers of a Kyoto temple. Teaching diagram.",
+      "creator": "AI-generated / Seedream 5.5",
+      "license": "project-original",
+      "license_url": "",
+      "license_evidence": "assets/license-evidence/project-original.txt",
+      "commercial_use": "yes",
+      "modification": "yes",
+      "attribution_text": "AI 生成示意图（Seedream 5.5，2026-12）",
+      "rights_status": "cleared",
+      "source_file": "assets/photos/_originals/kyoto-temple-five-layers.png",
+      "notes": "AI-generated architectural teaching diagram; the five layers are analytical categories, simplified and not to scale, not a documentary photograph."
+    },
+    {
+      "asset_id": "london-tower-day",
+      "home_shard": "docimg",
+      "domain": "docimg.zgjz.org",
+      "base_url": "https://docimg.zgjz.org",
+      "path": "photos/london-tower-day-1280.jpg",
+      "url": "https://docimg.zgjz.org/photos/london-tower-day-1280.jpg",
+      "shard_dir": "photos",
+      "widths": [
+        640,
+        1280
+      ],
+      "formats": [
+        "avif",
+        "jpg",
+        "webp"
+      ],
+      "default_width": 1280,
+      "default_format": "jpg",
+      "files": [
+        {
+          "name": "london-tower-day-640.avif",
+          "width": 640,
+          "format": "avif",
+          "bytes": 34961,
+          "sha256": "4a0a7ea1434a700f4d6c52556fba96545cbfd7a4df2979413b7500bcda5f9dc9",
+          "url": "https://docimg.zgjz.org/photos/london-tower-day-640.avif"
+        },
+        {
+          "name": "london-tower-day-640.webp",
+          "width": 640,
+          "format": "webp",
+          "bytes": 53146,
+          "sha256": "2bcdaa4344b7e71aa935ec84ad33d641c2df0a67092ad889a0552164ffc01add",
+          "url": "https://docimg.zgjz.org/photos/london-tower-day-640.webp"
+        },
+        {
+          "name": "london-tower-day-1280.avif",
+          "width": 1280,
+          "format": "avif",
+          "bytes": 127740,
+          "sha256": "79fa86ec23f2a19778494189d71f7e5b139d9c90b4655c9d903e970e21900416",
+          "url": "https://docimg.zgjz.org/photos/london-tower-day-1280.avif"
+        },
+        {
+          "name": "london-tower-day-1280.jpg",
+          "width": 1280,
+          "format": "jpg",
+          "bytes": 221635,
+          "sha256": "bd4aa9d65f417af499373fc11d83766d3716b2b90bee1476aa0f2a9a158b7fde",
+          "url": "https://docimg.zgjz.org/photos/london-tower-day-1280.jpg"
+        },
+        {
+          "name": "london-tower-day-1280.webp",
+          "width": 1280,
+          "format": "webp",
+          "bytes": 199256,
+          "sha256": "8c850081b4642e6953056d23a539db074e5bd0e7ee0cfdc39dfbfb01fe8fd11b",
+          "url": "https://docimg.zgjz.org/photos/london-tower-day-1280.webp"
+        }
+      ],
+      "bytes": 636738,
+      "asset_type": "generated",
+      "asset_domain": "document",
+      "primary_subject": "document",
+      "medium": "diagram_or_illustration",
+      "item_ids": [
+        "lloyds-building",
+        "30-st-mary-axe",
+        "the-shard"
+      ],
+      "caption_zh": "清晨、正午、傍晚：伦敦金融城三座塔楼的一天。类型示意。",
+      "caption_en": "Morning, noon, evening: a day with three City of London towers. Type diagram.",
+      "creator": "AI-generated / Seedream 5.5",
+      "license": "project-original",
+      "license_url": "",
+      "license_evidence": "assets/license-evidence/project-original.txt",
+      "commercial_use": "yes",
+      "modification": "yes",
+      "attribution_text": "AI 生成示意图（Seedream 5.5，2026-12）",
+      "rights_status": "cleared",
+      "source_file": "assets/photos/_originals/london-tower-day.png",
+      "notes": "AI-generated architectural type diagram; a composite spatial sequence, not a record of one day or a visitor itinerary."
+    },
+    {
+      "asset_id": "london-tower-ground",
+      "home_shard": "docimg",
+      "domain": "docimg.zgjz.org",
+      "base_url": "https://docimg.zgjz.org",
+      "path": "photos/london-tower-ground-1280.jpg",
+      "url": "https://docimg.zgjz.org/photos/london-tower-ground-1280.jpg",
+      "shard_dir": "photos",
+      "widths": [
+        640,
+        1280
+      ],
+      "formats": [
+        "avif",
+        "jpg",
+        "webp"
+      ],
+      "default_width": 1280,
+      "default_format": "jpg",
+      "files": [
+        {
+          "name": "london-tower-ground-640.avif",
+          "width": 640,
+          "format": "avif",
+          "bytes": 42716,
+          "sha256": "4f47bf188cc92de0af302e443e6157ac7a9e2be3cd0bc02d22d3b41080ba2033",
+          "url": "https://docimg.zgjz.org/photos/london-tower-ground-640.avif"
+        },
+        {
+          "name": "london-tower-ground-640.webp",
+          "width": 640,
+          "format": "webp",
+          "bytes": 68006,
+          "sha256": "4bb05b90fc38321d8609084b60cac0f5ce6c25ef8f26edc4bc8824411ff58fd7",
+          "url": "https://docimg.zgjz.org/photos/london-tower-ground-640.webp"
+        },
+        {
+          "name": "london-tower-ground-1280.avif",
+          "width": 1280,
+          "format": "avif",
+          "bytes": 154703,
+          "sha256": "74a8169cb43f096557baec76085783ba7a3a40f1c190c7a0ce318bfa8efc184e",
+          "url": "https://docimg.zgjz.org/photos/london-tower-ground-1280.avif"
+        },
+        {
+          "name": "london-tower-ground-1280.jpg",
+          "width": 1280,
+          "format": "jpg",
+          "bytes": 269284,
+          "sha256": "e3f44070a82abc446c4031537f8bb06069555285615773c3a59d610b16db6761",
+          "url": "https://docimg.zgjz.org/photos/london-tower-ground-1280.jpg"
+        },
+        {
+          "name": "london-tower-ground-1280.webp",
+          "width": 1280,
+          "format": "webp",
+          "bytes": 256542,
+          "sha256": "aab85483bcddaa6f7f0a8a1daf463c5d523fb2bc8dfde96e88aaae42e7f5ce3b",
+          "url": "https://docimg.zgjz.org/photos/london-tower-ground-1280.webp"
+        }
+      ],
+      "bytes": 791251,
+      "asset_type": "generated",
+      "asset_domain": "document",
+      "primary_subject": "document",
+      "medium": "diagram_or_illustration",
+      "item_ids": [
+        "lloyds-building",
+        "30-st-mary-axe",
+        "the-shard"
+      ],
+      "caption_zh": "窄街、广场、车站：三座伦敦塔楼的三种落地方式。教学示意。",
+      "caption_en": "Lane, plaza, station: three ways a London tower meets the ground. Teaching diagram.",
+      "creator": "AI-generated / Seedream 5.5",
+      "license": "project-original",
+      "license_url": "",
+      "license_evidence": "assets/license-evidence/project-original.txt",
+      "commercial_use": "yes",
+      "modification": "yes",
+      "attribution_text": "AI 生成示意图（Seedream 5.5，2026-12）",
+      "rights_status": "cleared",
+      "source_file": "assets/photos/_originals/london-tower-ground.png",
+      "notes": "AI-generated architectural teaching diagram; the three base conditions are simplified and not to scale, not a documentary photograph."
+    },
+    {
+      "asset_id": "longspan-three-systems",
+      "home_shard": "docimg",
+      "domain": "docimg.zgjz.org",
+      "base_url": "https://docimg.zgjz.org",
+      "path": "photos/longspan-three-systems-1280.jpg",
+      "url": "https://docimg.zgjz.org/photos/longspan-three-systems-1280.jpg",
+      "shard_dir": "photos",
+      "widths": [
+        640,
+        1280
+      ],
+      "formats": [
+        "avif",
+        "jpg",
+        "webp"
+      ],
+      "default_width": 1280,
+      "default_format": "jpg",
+      "files": [
+        {
+          "name": "longspan-three-systems-640.avif",
+          "width": 640,
+          "format": "avif",
+          "bytes": 27512,
+          "sha256": "742c715a920d74bde3b6d1a30385523ac1100a9a9f83da3f476ade7e8fe5200b",
+          "url": "https://docimg.zgjz.org/photos/longspan-three-systems-640.avif"
+        },
+        {
+          "name": "longspan-three-systems-640.webp",
+          "width": 640,
+          "format": "webp",
+          "bytes": 41016,
+          "sha256": "b4af15f53c7e5d0799f58a00a710d007a4d9b8a1bcccd075d295552999239e0e",
+          "url": "https://docimg.zgjz.org/photos/longspan-three-systems-640.webp"
+        },
+        {
+          "name": "longspan-three-systems-1280.avif",
+          "width": 1280,
+          "format": "avif",
+          "bytes": 95768,
+          "sha256": "856a4680bd96b9cd1ef24b1ac8f0ed34f85f2311023335ad9bf22c54d203eb3c",
+          "url": "https://docimg.zgjz.org/photos/longspan-three-systems-1280.avif"
+        },
+        {
+          "name": "longspan-three-systems-1280.jpg",
+          "width": 1280,
+          "format": "jpg",
+          "bytes": 175290,
+          "sha256": "ff5155a85dcbaa7556d3e2920c174ac3927424df1239a94efb93f6069d5c3bc6",
+          "url": "https://docimg.zgjz.org/photos/longspan-three-systems-1280.jpg"
+        },
+        {
+          "name": "longspan-three-systems-1280.webp",
+          "width": 1280,
+          "format": "webp",
+          "bytes": 151304,
+          "sha256": "781e3f1c9349a81d4770e1aa5b2b81e23ed3f025507f65598115dce44831fb1c",
+          "url": "https://docimg.zgjz.org/photos/longspan-three-systems-1280.webp"
+        }
+      ],
+      "bytes": 490890,
+      "asset_type": "generated",
+      "asset_domain": "document",
+      "primary_subject": "document",
+      "medium": "diagram_or_illustration",
+      "item_ids": [
+        "national-grand-theatre",
+        "birds-nest",
+        "water-cube"
+      ],
+      "caption_zh": "大跨度建筑三种围护与结构关系示意：薄壳、钢桁架环、ETFE 气枕网格。此图为类型示意，不对应具体项目。",
+      "caption_en": "Diagram of three long-span enclosure-and-structure relationships: a thin shell, a steel truss ring and a grid of ETFE pneumatic cushions. The drawing is a type diagram, not a specific project.",
+      "creator": "AI-generated / Seedream 5.5",
+      "license": "project-original",
+      "license_url": "",
+      "license_evidence": "assets/license-evidence/project-original.txt",
+      "commercial_use": "yes",
+      "modification": "yes",
+      "attribution_text": "AI 生成示意图（Seedream 5.5，2026-12）",
+      "rights_status": "cleared",
+      "source_file": "assets/photos/_originals/longspan-three-systems.png",
+      "notes": "AI-generated explanatory diagram; not a documentary photograph and not to scale."
+    },
+    {
+      "asset_id": "modern-house-five-layers",
+      "home_shard": "docimg",
+      "domain": "docimg.zgjz.org",
+      "base_url": "https://docimg.zgjz.org",
+      "path": "photos/modern-house-five-layers-1280.jpg",
+      "url": "https://docimg.zgjz.org/photos/modern-house-five-layers-1280.jpg",
+      "shard_dir": "photos",
+      "widths": [
+        640,
+        1280
+      ],
+      "formats": [
+        "avif",
+        "jpg",
+        "webp"
+      ],
+      "default_width": 1280,
+      "default_format": "jpg",
+      "files": [
+        {
+          "name": "modern-house-five-layers-640.avif",
+          "width": 640,
+          "format": "avif",
+          "bytes": 28068,
+          "sha256": "e3d153b93827dad979b6b44d160daef0fb0c5a18715aae14e857283502f78543",
+          "url": "https://docimg.zgjz.org/photos/modern-house-five-layers-640.avif"
+        },
+        {
+          "name": "modern-house-five-layers-640.webp",
+          "width": 640,
+          "format": "webp",
+          "bytes": 40846,
+          "sha256": "ff706f6f752bbb56cead9c384391153d117e4280787bf2fa76449093a4b5b233",
+          "url": "https://docimg.zgjz.org/photos/modern-house-five-layers-640.webp"
+        },
+        {
+          "name": "modern-house-five-layers-1280.avif",
+          "width": 1280,
+          "format": "avif",
+          "bytes": 96898,
+          "sha256": "ba76560dae7c801d2e2d1fb89149e313aaf6a5f649527be970d524b5814e331b",
+          "url": "https://docimg.zgjz.org/photos/modern-house-five-layers-1280.avif"
+        },
+        {
+          "name": "modern-house-five-layers-1280.jpg",
+          "width": 1280,
+          "format": "jpg",
+          "bytes": 177119,
+          "sha256": "c2d2a29fdc86e17ef06d07f26b99b4f285a3684b5a64af9d4e6e5549ee450704",
+          "url": "https://docimg.zgjz.org/photos/modern-house-five-layers-1280.jpg"
+        },
+        {
+          "name": "modern-house-five-layers-1280.webp",
+          "width": 1280,
+          "format": "webp",
+          "bytes": 145472,
+          "sha256": "24095109bc3c984a9d4b00b3067b6c549d8c859377417535a70fae5589f48e3d",
+          "url": "https://docimg.zgjz.org/photos/modern-house-five-layers-1280.webp"
+        }
+      ],
+      "bytes": 488403,
+      "asset_type": "generated",
+      "asset_domain": "document",
+      "primary_subject": "document",
+      "medium": "diagram_or_illustration",
+      "item_ids": [
+        "farnsworth-house",
+        "glass-house",
+        "eames-house"
+      ],
+      "caption_zh": "现代住宅的五个层次：地面与景观、抬高平台、玻璃与钢围护、室内家具、屋面。此图为教学分解示意，不对应具体建筑或尺度。",
+      "caption_en": "Five layers of a modern house: ground and landscape, raised platform, glass-and-steel envelope, interior furniture, and roof. The drawing is a teaching diagram, not a specific building or scale.",
+      "creator": "AI-generated / Seedream 5.5",
+      "license": "project-original",
+      "license_url": "",
+      "license_evidence": "assets/license-evidence/project-original.txt",
+      "commercial_use": "yes",
+      "modification": "yes",
+      "attribution_text": "AI 生成示意图（Seedream 5.5，2026-12）",
+      "rights_status": "cleared",
+      "source_file": "assets/photos/_originals/modern-house-five-layers.png",
+      "notes": "AI-generated teaching diagram; exploded axonometric; not a documentary photograph, not a measured drawing and not to scale."
+    },
+    {
+      "asset_id": "modern-skin-layers",
+      "home_shard": "docimg",
+      "domain": "docimg.zgjz.org",
+      "base_url": "https://docimg.zgjz.org",
+      "path": "photos/modern-skin-layers-1280.jpg",
+      "url": "https://docimg.zgjz.org/photos/modern-skin-layers-1280.jpg",
+      "shard_dir": "photos",
+      "widths": [
+        640,
+        1280
+      ],
+      "formats": [
+        "avif",
+        "jpg",
+        "webp"
+      ],
+      "default_width": 1280,
+      "default_format": "jpg",
+      "files": [
+        {
+          "name": "modern-skin-layers-640.avif",
+          "width": 640,
+          "format": "avif",
+          "bytes": 24444,
+          "sha256": "ae8c63acbe695a9e678db431092934852a8b155cf6188e0332b638f2524e8708",
+          "url": "https://docimg.zgjz.org/photos/modern-skin-layers-640.avif"
+        },
+        {
+          "name": "modern-skin-layers-640.webp",
+          "width": 640,
+          "format": "webp",
+          "bytes": 37868,
+          "sha256": "995bd079c6110f8f09ee697baf0367d90ca3c38508f5c9db5a027d5116789365",
+          "url": "https://docimg.zgjz.org/photos/modern-skin-layers-640.webp"
+        },
+        {
+          "name": "modern-skin-layers-1280.avif",
+          "width": 1280,
+          "format": "avif",
+          "bytes": 85204,
+          "sha256": "cfb0dd621452ce7622869354f4e58c7623df8618dfd01d06cf7ada21cbee71a1",
+          "url": "https://docimg.zgjz.org/photos/modern-skin-layers-1280.avif"
+        },
+        {
+          "name": "modern-skin-layers-1280.jpg",
+          "width": 1280,
+          "format": "jpg",
+          "bytes": 170625,
+          "sha256": "95f9624ae134c8f22ef604e83303d590ee95d77b859eba3668aa0e1ed39dc764",
+          "url": "https://docimg.zgjz.org/photos/modern-skin-layers-1280.jpg"
+        },
+        {
+          "name": "modern-skin-layers-1280.webp",
+          "width": 1280,
+          "format": "webp",
+          "bytes": 138740,
+          "sha256": "7295b0a5086c1fb36f6aa01e19dd4d2b09ff3f7baa6a080cf15f6022b1ce63f0",
+          "url": "https://docimg.zgjz.org/photos/modern-skin-layers-1280.webp"
+        }
+      ],
+      "bytes": 456881,
+      "asset_type": "generated",
+      "asset_domain": "document",
+      "primary_subject": "document",
+      "medium": "diagram_or_illustration",
+      "item_ids": [
+        "shanghai-customs-house",
+        "peace-hotel-shanghai",
+        "shanghai-tower",
+        "shanghai-world-financial-center"
+      ],
+      "caption_zh": "现代建筑表皮的分层示意：结构框架、楼板、玻璃与竖向构件在构造上分开，又共同承担采光、防水、保温与维护。此图为类型示意，不对应具体项目。",
+      "caption_en": "Diagram of a modern building skin in layers: structural frame, floor slabs, glass and vertical members separated for clarity but working together on daylight, waterproofing, insulation and maintenance. The drawing is a type diagram, not a specific project.",
+      "creator": "AI-generated / Seedream 5.5",
+      "license": "project-original",
+      "license_url": "",
+      "license_evidence": "assets/license-evidence/project-original.txt",
+      "commercial_use": "yes",
+      "modification": "yes",
+      "attribution_text": "AI 生成示意图（Seedream 5.5，2026-12）",
+      "rights_status": "cleared",
+      "source_file": "assets/photos/_originals/modern-skin-layers.png",
+      "notes": "AI-generated explanatory diagram; not a documentary photograph and not to scale."
+    },
+    {
+      "asset_id": "ny-three-towers",
+      "home_shard": "docimg",
+      "domain": "docimg.zgjz.org",
+      "base_url": "https://docimg.zgjz.org",
+      "path": "photos/ny-three-towers-1280.jpg",
+      "url": "https://docimg.zgjz.org/photos/ny-three-towers-1280.jpg",
+      "shard_dir": "photos",
+      "widths": [
+        640,
+        1280
+      ],
+      "formats": [
+        "avif",
+        "jpg",
+        "webp"
+      ],
+      "default_width": 1280,
+      "default_format": "jpg",
+      "files": [
+        {
+          "name": "ny-three-towers-640.avif",
+          "width": 640,
+          "format": "avif",
+          "bytes": 24168,
+          "sha256": "0a66cfca72cfe5678a6d65f19ab2a213c68db82ff81d6ff18582bd9a356ea70b",
+          "url": "https://docimg.zgjz.org/photos/ny-three-towers-640.avif"
+        },
+        {
+          "name": "ny-three-towers-640.webp",
+          "width": 640,
+          "format": "webp",
+          "bytes": 36520,
+          "sha256": "1d30903e84559463057b75b74b11f9851d0a2852d71b0b5cb64dbcee387800cb",
+          "url": "https://docimg.zgjz.org/photos/ny-three-towers-640.webp"
+        },
+        {
+          "name": "ny-three-towers-1280.avif",
+          "width": 1280,
+          "format": "avif",
+          "bytes": 87663,
+          "sha256": "6c13c8cc9b885389e8a807d2e528100c7ce06eca8f3d8eee0ce331a736538e61",
+          "url": "https://docimg.zgjz.org/photos/ny-three-towers-1280.avif"
+        },
+        {
+          "name": "ny-three-towers-1280.jpg",
+          "width": 1280,
+          "format": "jpg",
+          "bytes": 163043,
+          "sha256": "3409ffbb3c9ec34afae4017fa44b5350829d498509df1ade8b3796aa08c70247",
+          "url": "https://docimg.zgjz.org/photos/ny-three-towers-1280.jpg"
+        },
+        {
+          "name": "ny-three-towers-1280.webp",
+          "width": 1280,
+          "format": "webp",
+          "bytes": 135266,
+          "sha256": "adbfc4e48a4274c5406decfee85e2437f9e6d891e852b6edaf405ec668edaf97",
+          "url": "https://docimg.zgjz.org/photos/ny-three-towers-1280.webp"
+        }
+      ],
+      "bytes": 446660,
+      "asset_type": "generated",
+      "asset_domain": "document",
+      "primary_subject": "document",
+      "medium": "diagram_or_illustration",
+      "item_ids": [
+        "flatiron-building",
+        "chrysler-building",
+        "empire-state-building"
+      ],
+      "caption_zh": "三座纽约摩天楼的类型示意：熨斗大厦的三角形街角、克莱斯勒大厦的金属尖顶、帝国大厦的阶梯式退台。此图为类型示意，不对应具体视角或比例。",
+      "caption_en": "A type diagram of three New York skyscrapers: the triangular corner of the Flatiron, the metal crown of the Chrysler Building and the stepped setbacks of the Empire State Building. The drawing is a type diagram, not a specific view or scale.",
+      "creator": "AI-generated / Seedream 5.5",
+      "license": "project-original",
+      "license_url": "",
+      "license_evidence": "assets/license-evidence/project-original.txt",
+      "commercial_use": "yes",
+      "modification": "yes",
+      "attribution_text": "AI 生成示意图（Seedream 5.5，2026-12）",
+      "rights_status": "cleared",
+      "source_file": "assets/photos/_originals/ny-three-towers.png",
+      "notes": "AI-generated explanatory diagram; not a documentary photograph, not a surveyed elevation and not to scale."
+    },
+    {
+      "asset_id": "olympic-park-day",
+      "home_shard": "docimg",
+      "domain": "docimg.zgjz.org",
+      "base_url": "https://docimg.zgjz.org",
+      "path": "photos/olympic-park-day-1280.jpg",
+      "url": "https://docimg.zgjz.org/photos/olympic-park-day-1280.jpg",
+      "shard_dir": "photos",
+      "widths": [
+        640,
+        1280
+      ],
+      "formats": [
+        "avif",
+        "jpg",
+        "webp"
+      ],
+      "default_width": 1280,
+      "default_format": "jpg",
+      "files": [
+        {
+          "name": "olympic-park-day-640.avif",
+          "width": 640,
+          "format": "avif",
+          "bytes": 33636,
+          "sha256": "17a5c700fc9c967b7b7ebf0e3a609853b851a90101fcd6025030e2493bedb5f2",
+          "url": "https://docimg.zgjz.org/photos/olympic-park-day-640.avif"
+        },
+        {
+          "name": "olympic-park-day-640.webp",
+          "width": 640,
+          "format": "webp",
+          "bytes": 51138,
+          "sha256": "de48d05ecac9e159513c04077221b4552d53846de79dbd799304fb1409e80639",
+          "url": "https://docimg.zgjz.org/photos/olympic-park-day-640.webp"
+        },
+        {
+          "name": "olympic-park-day-1280.avif",
+          "width": 1280,
+          "format": "avif",
+          "bytes": 118618,
+          "sha256": "2e39e08e032b40eb45cac32455b45a86991bc1a6644a3947f71170fd1a159892",
+          "url": "https://docimg.zgjz.org/photos/olympic-park-day-1280.avif"
+        },
+        {
+          "name": "olympic-park-day-1280.jpg",
+          "width": 1280,
+          "format": "jpg",
+          "bytes": 209225,
+          "sha256": "079c87c6a50ca06760540a9ee8ba69b5493f6f27862b84fa73aab5b59ce91d6e",
+          "url": "https://docimg.zgjz.org/photos/olympic-park-day-1280.jpg"
+        },
+        {
+          "name": "olympic-park-day-1280.webp",
+          "width": 1280,
+          "format": "webp",
+          "bytes": 191156,
+          "sha256": "6cc5bcf9e07bdeff692ca548ea7788f97b326f5ceb86630a38dbd4e0734d3a0f",
+          "url": "https://docimg.zgjz.org/photos/olympic-park-day-1280.webp"
+        }
+      ],
+      "bytes": 603773,
+      "asset_type": "generated",
+      "asset_domain": "document",
+      "primary_subject": "document",
+      "medium": "diagram_or_illustration",
+      "item_ids": [
+        "birds-nest",
+        "water-cube"
+      ],
+      "caption_zh": "奥运公园的步行轴线与场馆关系示意：体育场、游泳馆、水系、绿地和公共广场如何组织赛后日常。此图为类型示意，不对应具体总平面。",
+      "caption_en": "Diagram of the Olympic Park's pedestrian axis and venues: stadium, aquatics centre, water, lawns and public plazas organising everyday use after the Games. The drawing is a type diagram, not a surveyed site plan.",
+      "creator": "AI-generated / Seedream 5.5",
+      "license": "project-original",
+      "license_url": "",
+      "license_evidence": "assets/license-evidence/project-original.txt",
+      "commercial_use": "yes",
+      "modification": "yes",
+      "attribution_text": "AI 生成示意图（Seedream 5.5，2026-12）",
+      "rights_status": "cleared",
+      "source_file": "assets/photos/_originals/olympic-park-day.png",
+      "notes": "AI-generated explanatory diagram; not a documentary photograph and not to scale."
+    },
+    {
+      "asset_id": "plan-reading-diagram",
+      "home_shard": "docimg",
+      "domain": "docimg.zgjz.org",
+      "base_url": "https://docimg.zgjz.org",
+      "path": "photos/plan-reading-diagram-1280.jpg",
+      "url": "https://docimg.zgjz.org/photos/plan-reading-diagram-1280.jpg",
+      "shard_dir": "photos",
+      "widths": [
+        640,
+        1280
+      ],
+      "formats": [
+        "avif",
+        "jpg",
+        "webp"
+      ],
+      "default_width": 1280,
+      "default_format": "jpg",
+      "files": [
+        {
+          "name": "plan-reading-diagram-640.avif",
+          "width": 640,
+          "format": "avif",
+          "bytes": 38901,
+          "sha256": "776a1f55b0c268bb8f0758cb0c0b960f85ccea6923ae37375039c65c72d63834",
+          "url": "https://docimg.zgjz.org/photos/plan-reading-diagram-640.avif"
+        },
+        {
+          "name": "plan-reading-diagram-640.webp",
+          "width": 640,
+          "format": "webp",
+          "bytes": 61698,
+          "sha256": "795b9bdd74282a3e3d167db1339c111177b91f6636144a5cd294adcfdebe6a4e",
+          "url": "https://docimg.zgjz.org/photos/plan-reading-diagram-640.webp"
+        },
+        {
+          "name": "plan-reading-diagram-1280.avif",
+          "width": 1280,
+          "format": "avif",
+          "bytes": 142698,
+          "sha256": "018c40d63bb45c4db603687974597b706011d9c2e634556471e8818b8beaef35",
+          "url": "https://docimg.zgjz.org/photos/plan-reading-diagram-1280.avif"
+        },
+        {
+          "name": "plan-reading-diagram-1280.jpg",
+          "width": 1280,
+          "format": "jpg",
+          "bytes": 255417,
+          "sha256": "45f2bd040111c1056699cecf2462c49bba967dc82ffb96948a0d79d0c2efc6ce",
+          "url": "https://docimg.zgjz.org/photos/plan-reading-diagram-1280.jpg"
+        },
+        {
+          "name": "plan-reading-diagram-1280.webp",
+          "width": 1280,
+          "format": "webp",
+          "bytes": 228156,
+          "sha256": "d4a887445d4b762ddd78e535a7af5740e0008cc3e9fc9b8d32e8ffe64d87d1ee",
+          "url": "https://docimg.zgjz.org/photos/plan-reading-diagram-1280.webp"
+        }
+      ],
+      "bytes": 726870,
+      "asset_type": "generated",
+      "asset_domain": "document",
+      "primary_subject": "document",
+      "medium": "diagram_or_illustration",
+      "item_ids": [],
+      "caption_zh": "平面阅读示意：墙线、柱网、门洞与一条穿越院落的动线。",
+      "caption_en": "Reading a plan: wall lines, column grid, door openings and a route through the courtyards.",
+      "creator": "AI-generated / Seedream 5.5",
+      "license": "project-original",
+      "license_url": "",
+      "license_evidence": "assets/license-evidence/project-original.txt",
+      "commercial_use": "yes",
+      "modification": "yes",
+      "attribution_text": "AI 生成示意图（Seedream 5.5，2026-12）",
+      "rights_status": "cleared",
+      "source_file": "assets/photos/_originals/plan-reading-diagram.png",
+      "notes": "AI-generated explanatory diagram; not a survey drawing."
+    },
+    {
+      "asset_id": "renaissance-order-sequence",
+      "home_shard": "docimg",
+      "domain": "docimg.zgjz.org",
+      "base_url": "https://docimg.zgjz.org",
+      "path": "photos/renaissance-order-sequence-1280.jpg",
+      "url": "https://docimg.zgjz.org/photos/renaissance-order-sequence-1280.jpg",
+      "shard_dir": "photos",
+      "widths": [
+        640,
+        1280
+      ],
+      "formats": [
+        "avif",
+        "jpg",
+        "webp"
+      ],
+      "default_width": 1280,
+      "default_format": "jpg",
+      "files": [
+        {
+          "name": "renaissance-order-sequence-640.avif",
+          "width": 640,
+          "format": "avif",
+          "bytes": 32747,
+          "sha256": "255782b0474241759ee15790ef0de67ddda17fe41c028db33491a5fef74546f6",
+          "url": "https://docimg.zgjz.org/photos/renaissance-order-sequence-640.avif"
+        },
+        {
+          "name": "renaissance-order-sequence-640.webp",
+          "width": 640,
+          "format": "webp",
+          "bytes": 49484,
+          "sha256": "846d8625b22a09f70b86bd3131c94c8607836bfeab6e283338c1c1766e0102bf",
+          "url": "https://docimg.zgjz.org/photos/renaissance-order-sequence-640.webp"
+        },
+        {
+          "name": "renaissance-order-sequence-1280.avif",
+          "width": 1280,
+          "format": "avif",
+          "bytes": 118379,
+          "sha256": "9fa9036cd1d5ab1a24c25d8bb18acc37dee1b71e47dd67ce8825e0bf32b5d940",
+          "url": "https://docimg.zgjz.org/photos/renaissance-order-sequence-1280.avif"
+        },
+        {
+          "name": "renaissance-order-sequence-1280.jpg",
+          "width": 1280,
+          "format": "jpg",
+          "bytes": 217573,
+          "sha256": "4f857bd683a7476097d556ffd66e28756794e346f7d0b9bf5468d240b30c307d",
+          "url": "https://docimg.zgjz.org/photos/renaissance-order-sequence-1280.jpg"
+        },
+        {
+          "name": "renaissance-order-sequence-1280.webp",
+          "width": 1280,
+          "format": "webp",
+          "bytes": 186854,
+          "sha256": "cfcdac0e8868c56ff151665a373eb840d2c75e2494a810e78f38241eb7611164",
+          "url": "https://docimg.zgjz.org/photos/renaissance-order-sequence-1280.webp"
+        }
+      ],
+      "bytes": 605037,
+      "asset_type": "generated",
+      "asset_domain": "document",
+      "primary_subject": "document",
+      "medium": "diagram_or_illustration",
+      "item_ids": [
+        "villa-rotonda",
+        "palazzo-vecchio",
+        "teatro-olimpico"
+      ],
+      "caption_zh": "文艺复兴房间的四个阅读层次：柱式、几何比例、空间序列、舞台透视。此图为教学示意，不对应具体建筑或尺度。",
+      "caption_en": "Four ways of reading a Renaissance room: the order, geometric proportion, spatial sequence and theatrical perspective. The drawing is a teaching diagram, not a specific building or scale.",
+      "creator": "AI-generated / Seedream 5.5",
+      "license": "project-original",
+      "license_url": "",
+      "license_evidence": "assets/license-evidence/project-original.txt",
+      "commercial_use": "yes",
+      "modification": "yes",
+      "attribution_text": "AI 生成示意图（Seedream 5.5，2026-12）",
+      "rights_status": "cleared",
+      "source_file": "assets/photos/_originals/renaissance-order-sequence.png",
+      "notes": "AI-generated teaching diagram; not a documentary photograph, not a measured drawing and not to scale."
+    },
+    {
+      "asset_id": "renaissance-rooms-working",
+      "home_shard": "docimg",
+      "domain": "docimg.zgjz.org",
+      "base_url": "https://docimg.zgjz.org",
+      "path": "photos/renaissance-rooms-working-1280.jpg",
+      "url": "https://docimg.zgjz.org/photos/renaissance-rooms-working-1280.jpg",
+      "shard_dir": "photos",
+      "widths": [
+        640,
+        1280
+      ],
+      "formats": [
+        "avif",
+        "jpg",
+        "webp"
+      ],
+      "default_width": 1280,
+      "default_format": "jpg",
+      "files": [
+        {
+          "name": "renaissance-rooms-working-640.avif",
+          "width": 640,
+          "format": "avif",
+          "bytes": 34740,
+          "sha256": "824c2ab85d369907af61ac4954dc8d183a96413afb6606b96b0f3febe22cbef3",
+          "url": "https://docimg.zgjz.org/photos/renaissance-rooms-working-640.avif"
+        },
+        {
+          "name": "renaissance-rooms-working-640.webp",
+          "width": 640,
+          "format": "webp",
+          "bytes": 52462,
+          "sha256": "7fe92e927fafcdcd13eaef13b6c41cd3b54be29cad33af10081bd73f8805bb18",
+          "url": "https://docimg.zgjz.org/photos/renaissance-rooms-working-640.webp"
+        },
+        {
+          "name": "renaissance-rooms-working-1280.avif",
+          "width": 1280,
+          "format": "avif",
+          "bytes": 125748,
+          "sha256": "18d760103acf5965e78162fe3f8048af2440e5f0ba7402d674985963b4518e49",
+          "url": "https://docimg.zgjz.org/photos/renaissance-rooms-working-1280.avif"
+        },
+        {
+          "name": "renaissance-rooms-working-1280.jpg",
+          "width": 1280,
+          "format": "jpg",
+          "bytes": 219372,
+          "sha256": "121d0fbb129a6761347c6115615eb10e3075614314f8baa1eeae73bec76091a7",
+          "url": "https://docimg.zgjz.org/photos/renaissance-rooms-working-1280.jpg"
+        },
+        {
+          "name": "renaissance-rooms-working-1280.webp",
+          "width": 1280,
+          "format": "webp",
+          "bytes": 187334,
+          "sha256": "c27479685e623658290c6b83e42c94bf56ce6344b2c83dc72f2aa784cc914477",
+          "url": "https://docimg.zgjz.org/photos/renaissance-rooms-working-1280.webp"
+        }
+      ],
+      "bytes": 619656,
+      "asset_type": "generated",
+      "asset_domain": "document",
+      "primary_subject": "document",
+      "medium": "diagram_or_illustration",
+      "item_ids": [
+        "villa-rotonda",
+        "palazzo-vecchio",
+        "teatro-olimpico"
+      ],
+      "caption_zh": "三个房间的当代日常：旧宫的市政庭院、圆厅别墅的观景平台、奥林匹克剧场的演出观众。此图为类型示意，不对应具体人物或现场。",
+      "caption_en": "Three rooms in contemporary use: the civic courtyard of Palazzo Vecchio, the viewing terrace of Villa Rotonda and an audience in Teatro Olimpico. The drawing is a type diagram, not a record of specific people or events.",
+      "creator": "AI-generated / Seedream 5.5",
+      "license": "project-original",
+      "license_url": "",
+      "license_evidence": "assets/license-evidence/project-original.txt",
+      "commercial_use": "yes",
+      "modification": "yes",
+      "attribution_text": "AI 生成示意图（Seedream 5.5，2026-12）",
+      "rights_status": "cleared",
+      "source_file": "assets/photos/_originals/renaissance-rooms-working.png",
+      "notes": "AI-generated explanatory illustration; figures are generic and not portraits; not a documentary photograph."
+    },
+    {
+      "asset_id": "renaissance-three-rooms",
+      "home_shard": "docimg",
+      "domain": "docimg.zgjz.org",
+      "base_url": "https://docimg.zgjz.org",
+      "path": "photos/renaissance-three-rooms-1280.jpg",
+      "url": "https://docimg.zgjz.org/photos/renaissance-three-rooms-1280.jpg",
+      "shard_dir": "photos",
+      "widths": [
+        640,
+        1280
+      ],
+      "formats": [
+        "avif",
+        "jpg",
+        "webp"
+      ],
+      "default_width": 1280,
+      "default_format": "jpg",
+      "files": [
+        {
+          "name": "renaissance-three-rooms-640.avif",
+          "width": 640,
+          "format": "avif",
+          "bytes": 17516,
+          "sha256": "1b669cfafa818fb597c5d126d56a96655dff0711bc0e1d417dd466ac3b46835d",
+          "url": "https://docimg.zgjz.org/photos/renaissance-three-rooms-640.avif"
+        },
+        {
+          "name": "renaissance-three-rooms-640.webp",
+          "width": 640,
+          "format": "webp",
+          "bytes": 25096,
+          "sha256": "4da9a6b7a260af34ba959616ae08fe0025aeebc98577dcf2413b9db4bc811449",
+          "url": "https://docimg.zgjz.org/photos/renaissance-three-rooms-640.webp"
+        },
+        {
+          "name": "renaissance-three-rooms-1280.avif",
+          "width": 1280,
+          "format": "avif",
+          "bytes": 62700,
+          "sha256": "36cf7fe6a3a6281ec26d033fa9529dd3193d0c51126ba121cf2dfaf5d3790881",
+          "url": "https://docimg.zgjz.org/photos/renaissance-three-rooms-1280.avif"
+        },
+        {
+          "name": "renaissance-three-rooms-1280.jpg",
+          "width": 1280,
+          "format": "jpg",
+          "bytes": 123744,
+          "sha256": "41d7541f3430942625e5bfb66bdf9213d490d62654738c10bca82b5556b163f7",
+          "url": "https://docimg.zgjz.org/photos/renaissance-three-rooms-1280.jpg"
+        },
+        {
+          "name": "renaissance-three-rooms-1280.webp",
+          "width": 1280,
+          "format": "webp",
+          "bytes": 93594,
+          "sha256": "3799941d299abc9eb7b28e28a5ea6149ca22232e10bb96719ee4c309506e8e4b",
+          "url": "https://docimg.zgjz.org/photos/renaissance-three-rooms-1280.webp"
+        }
+      ],
+      "bytes": 322650,
+      "asset_type": "generated",
+      "asset_domain": "document",
+      "primary_subject": "document",
+      "medium": "diagram_or_illustration",
+      "item_ids": [
+        "villa-rotonda",
+        "palazzo-vecchio",
+        "teatro-olimpico"
+      ],
+      "caption_zh": "文艺复兴三种房间的类型示意：圆厅别墅的集中式穹顶与四面门廊、旧宫的堡垒式市政体量与塔楼、奥林匹克剧场的椭圆看台与舞台透视街景。此图为类型示意，不对应具体视角或比例。",
+      "caption_en": "A type diagram of three Renaissance rooms: the central dome and four porticoes of Villa Rotonda, the fortified civic mass and tower of Palazzo Vecchio, and the elliptical auditorium and perspective street of Teatro Olimpico. The drawing is a type diagram, not a specific view or scale.",
+      "creator": "AI-generated / Seedream 5.5",
+      "license": "project-original",
+      "license_url": "",
+      "license_evidence": "assets/license-evidence/project-original.txt",
+      "commercial_use": "yes",
+      "modification": "yes",
+      "attribution_text": "AI 生成示意图（Seedream 5.5，2026-12）",
+      "rights_status": "cleared",
+      "source_file": "assets/photos/_originals/renaissance-three-rooms.png",
+      "notes": "AI-generated explanatory diagram; not a documentary photograph, not a surveyed reconstruction and not to scale."
+    },
+    {
+      "asset_id": "ritual-after-hours",
+      "home_shard": "docimg",
+      "domain": "docimg.zgjz.org",
+      "base_url": "https://docimg.zgjz.org",
+      "path": "photos/ritual-after-hours-1280.jpg",
+      "url": "https://docimg.zgjz.org/photos/ritual-after-hours-1280.jpg",
+      "shard_dir": "photos",
+      "widths": [
+        640,
+        1280
+      ],
+      "formats": [
+        "avif",
+        "jpg",
+        "webp"
+      ],
+      "default_width": 1280,
+      "default_format": "jpg",
+      "files": [
+        {
+          "name": "ritual-after-hours-640.avif",
+          "width": 640,
+          "format": "avif",
+          "bytes": 29848,
+          "sha256": "45056ce1f3a2b764af261f03aeaec5d6819f533636b09896f6b85ec9ae3d432a",
+          "url": "https://docimg.zgjz.org/photos/ritual-after-hours-640.avif"
+        },
+        {
+          "name": "ritual-after-hours-640.webp",
+          "width": 640,
+          "format": "webp",
+          "bytes": 42858,
+          "sha256": "cff4ded30761d066c7791670eda308954fc12a91bb28885b109cbcb029a9ff6e",
+          "url": "https://docimg.zgjz.org/photos/ritual-after-hours-640.webp"
+        },
+        {
+          "name": "ritual-after-hours-1280.avif",
+          "width": 1280,
+          "format": "avif",
+          "bytes": 104352,
+          "sha256": "0ddedb43c81fb8d72d543c597d22adda1bd930adc11791ac10ad97bc96355696",
+          "url": "https://docimg.zgjz.org/photos/ritual-after-hours-1280.avif"
+        },
+        {
+          "name": "ritual-after-hours-1280.jpg",
+          "width": 1280,
+          "format": "jpg",
+          "bytes": 180792,
+          "sha256": "015122dec1240658f983be59b92ea0ca116ba0d70599ab5711f22ea45c595303",
+          "url": "https://docimg.zgjz.org/photos/ritual-after-hours-1280.jpg"
+        },
+        {
+          "name": "ritual-after-hours-1280.webp",
+          "width": 1280,
+          "format": "webp",
+          "bytes": 152636,
+          "sha256": "fe01e004c2eecb1af2c97fbf179fc9d513c2de65683f1d0f379994021434bcbe",
+          "url": "https://docimg.zgjz.org/photos/ritual-after-hours-1280.webp"
+        }
+      ],
+      "bytes": 510486,
+      "asset_type": "generated",
+      "asset_domain": "document",
+      "primary_subject": "document",
+      "medium": "diagram_or_illustration",
+      "item_ids": [
+        "forbidden-city",
+        "imperial-ancestral-temple",
+        "temple-of-heaven"
+      ],
+      "caption_zh": "礼制建筑在一天中的三种使用：清晨的公园、上午的文化宫、傍晚闭馆后的庭院。此图为类型示意，不对应具体建筑与人物。",
+      "caption_en": "Three uses of ritual architecture in one day: a park at dawn, a cultural palace in the morning, and courtyards after closing. The drawing is a type diagram, not a record of specific buildings or people.",
+      "creator": "AI-generated / Seedream 5.5",
+      "license": "project-original",
+      "license_url": "",
+      "license_evidence": "assets/license-evidence/project-original.txt",
+      "commercial_use": "yes",
+      "modification": "yes",
+      "attribution_text": "AI 生成示意图（Seedream 5.5，2026-12）",
+      "rights_status": "cleared",
+      "source_file": "assets/photos/_originals/ritual-after-hours.png",
+      "notes": "AI-generated explanatory diagram; not a documentary photograph and not to scale."
+    },
+    {
+      "asset_id": "ritual-gate-court-terrace",
+      "home_shard": "docimg",
+      "domain": "docimg.zgjz.org",
+      "base_url": "https://docimg.zgjz.org",
+      "path": "photos/ritual-gate-court-terrace-1280.jpg",
+      "url": "https://docimg.zgjz.org/photos/ritual-gate-court-terrace-1280.jpg",
+      "shard_dir": "photos",
+      "widths": [
+        640,
+        1280
+      ],
+      "formats": [
+        "avif",
+        "jpg",
+        "webp"
+      ],
+      "default_width": 1280,
+      "default_format": "jpg",
+      "files": [
+        {
+          "name": "ritual-gate-court-terrace-640.avif",
+          "width": 640,
+          "format": "avif",
+          "bytes": 23326,
+          "sha256": "9bea849eb413c21820e4e4f3d4414eb3d05aa752febd5eed7ddb7b83fb1f4e8a",
+          "url": "https://docimg.zgjz.org/photos/ritual-gate-court-terrace-640.avif"
+        },
+        {
+          "name": "ritual-gate-court-terrace-640.webp",
+          "width": 640,
+          "format": "webp",
+          "bytes": 32958,
+          "sha256": "9eb82b9a0896f9218abd9db772a77f1ba0a5144b6e7168023f597f0346d07e18",
+          "url": "https://docimg.zgjz.org/photos/ritual-gate-court-terrace-640.webp"
+        },
+        {
+          "name": "ritual-gate-court-terrace-1280.avif",
+          "width": 1280,
+          "format": "avif",
+          "bytes": 86782,
+          "sha256": "760460d693dd50faa8f9cb04c8e575f352a457a10f71af235881f1515c0a7303",
+          "url": "https://docimg.zgjz.org/photos/ritual-gate-court-terrace-1280.avif"
+        },
+        {
+          "name": "ritual-gate-court-terrace-1280.jpg",
+          "width": 1280,
+          "format": "jpg",
+          "bytes": 150729,
+          "sha256": "a511ede7ad5048d46521006cdfe5b55b88d0c1d83a4648077a9490a32c7dda56",
+          "url": "https://docimg.zgjz.org/photos/ritual-gate-court-terrace-1280.jpg"
+        },
+        {
+          "name": "ritual-gate-court-terrace-1280.webp",
+          "width": 1280,
+          "format": "webp",
+          "bytes": 125812,
+          "sha256": "e39b78fe11187d3417396987be6644e5addb11886d3516add2590840d0bc2323",
+          "url": "https://docimg.zgjz.org/photos/ritual-gate-court-terrace-1280.webp"
+        }
+      ],
+      "bytes": 419607,
+      "asset_type": "generated",
+      "asset_domain": "document",
+      "primary_subject": "document",
+      "medium": "diagram_or_illustration",
+      "item_ids": [
+        "forbidden-city",
+        "imperial-ancestral-temple",
+        "temple-of-heaven"
+      ],
+      "caption_zh": "礼制建筑的四个阅读层次：门、院、台、殿。此图为类型示意，不对应具体建筑。",
+      "caption_en": "Four layers for reading a ritual building: gate, court, terrace and hall. The drawing is a type diagram, not a record of a specific building.",
+      "creator": "AI-generated / Seedream 5.5",
+      "license": "project-original",
+      "license_url": "",
+      "license_evidence": "assets/license-evidence/project-original.txt",
+      "commercial_use": "yes",
+      "modification": "yes",
+      "attribution_text": "AI 生成示意图（Seedream 5.5，2026-12）",
+      "rights_status": "cleared",
+      "source_file": "assets/photos/_originals/ritual-gate-court-terrace.png",
+      "notes": "AI-generated explanatory diagram; not a documentary photograph and not to scale."
+    },
+    {
+      "asset_id": "ritual-three-axes",
+      "home_shard": "docimg",
+      "domain": "docimg.zgjz.org",
+      "base_url": "https://docimg.zgjz.org",
+      "path": "photos/ritual-three-axes-1280.jpg",
+      "url": "https://docimg.zgjz.org/photos/ritual-three-axes-1280.jpg",
+      "shard_dir": "photos",
+      "widths": [
+        640,
+        1280
+      ],
+      "formats": [
+        "avif",
+        "jpg",
+        "webp"
+      ],
+      "default_width": 1280,
+      "default_format": "jpg",
+      "files": [
+        {
+          "name": "ritual-three-axes-640.avif",
+          "width": 640,
+          "format": "avif",
+          "bytes": 44104,
+          "sha256": "c32d6b280963081ccd2719204a6e1d0c8e45a9e9737f9cdc392533d651eaf4e1",
+          "url": "https://docimg.zgjz.org/photos/ritual-three-axes-640.avif"
+        },
+        {
+          "name": "ritual-three-axes-640.webp",
+          "width": 640,
+          "format": "webp",
+          "bytes": 67334,
+          "sha256": "59ad7a7d99b8af28d62fe16086750665d2f521ccfa4d0db614fc675f762198d1",
+          "url": "https://docimg.zgjz.org/photos/ritual-three-axes-640.webp"
+        },
+        {
+          "name": "ritual-three-axes-1280.avif",
+          "width": 1280,
+          "format": "avif",
+          "bytes": 148725,
+          "sha256": "07b2a2d24bddbd716dace7ab6424d44f41d25c4584e1e2d2ddb5b4699342bac2",
+          "url": "https://docimg.zgjz.org/photos/ritual-three-axes-1280.avif"
+        },
+        {
+          "name": "ritual-three-axes-1280.jpg",
+          "width": 1280,
+          "format": "jpg",
+          "bytes": 250550,
+          "sha256": "19aa6fad5fe44be57cc88f470dc343475f75e83381e5f2a4c5f1569a89d98350",
+          "url": "https://docimg.zgjz.org/photos/ritual-three-axes-1280.jpg"
+        },
+        {
+          "name": "ritual-three-axes-1280.webp",
+          "width": 1280,
+          "format": "webp",
+          "bytes": 230806,
+          "sha256": "574fde53aa0a685c94099729730e9cde9f28b198ad77145dba16156554509704",
+          "url": "https://docimg.zgjz.org/photos/ritual-three-axes-1280.webp"
+        }
+      ],
+      "bytes": 741519,
+      "asset_type": "generated",
+      "asset_domain": "document",
+      "primary_subject": "document",
+      "medium": "diagram_or_illustration",
+      "item_ids": [
+        "forbidden-city",
+        "imperial-ancestral-temple",
+        "temple-of-heaven"
+      ],
+      "caption_zh": "三组北京礼制建筑的类型示意：紫禁城的前朝后寝、太庙的三重红墙、天坛的南圜丘与北祈年殿。此图为类型示意，不对应具体总平面。",
+      "caption_en": "A type diagram of three Beijing ritual complexes: the outer-and-inner courts of the Forbidden City, the triple red walls of the Imperial Ancestral Temple, and the southern Circular Mound with the northern Hall of Prayer at the Temple of Heaven. The drawing is a type diagram, not a surveyed master plan.",
+      "creator": "AI-generated / Seedream 5.5",
+      "license": "project-original",
+      "license_url": "",
+      "license_evidence": "assets/license-evidence/project-original.txt",
+      "commercial_use": "yes",
+      "modification": "yes",
+      "attribution_text": "AI 生成示意图（Seedream 5.5，2026-12）",
+      "rights_status": "cleared",
+      "source_file": "assets/photos/_originals/ritual-three-axes.png",
+      "notes": "AI-generated explanatory diagram; not a documentary photograph, not a surveyed plan and not to scale."
+    },
+    {
+      "asset_id": "sanctuary-of-asclepius-epidaurus",
+      "home_shard": "docimg",
+      "domain": "docimg.zgjz.org",
+      "base_url": "https://docimg.zgjz.org",
+      "path": "photos/sanctuary-of-asclepius-epidaurus-1280.jpg",
+      "url": "https://docimg.zgjz.org/photos/sanctuary-of-asclepius-epidaurus-1280.jpg",
+      "shard_dir": "photos",
+      "widths": [
+        640,
+        1280
+      ],
+      "formats": [
+        "avif",
+        "jpg",
+        "webp"
+      ],
+      "default_width": 1280,
+      "default_format": "jpg",
+      "files": [
+        {
+          "name": "sanctuary-of-asclepius-epidaurus-640.avif",
+          "width": 640,
+          "format": "avif",
+          "bytes": 24108,
+          "sha256": "d72832a204b7ea45e64a08a0d027a4ef73564d87ee2c4e6078b1f1d731dce1f8",
+          "url": "https://docimg.zgjz.org/photos/sanctuary-of-asclepius-epidaurus-640.avif"
+        },
+        {
+          "name": "sanctuary-of-asclepius-epidaurus-640.webp",
+          "width": 640,
+          "format": "webp",
+          "bytes": 36356,
+          "sha256": "78fde2c6eba0e1f06dc8790883e304fba910de3e385bc5474012077671037931",
+          "url": "https://docimg.zgjz.org/photos/sanctuary-of-asclepius-epidaurus-640.webp"
+        },
+        {
+          "name": "sanctuary-of-asclepius-epidaurus-1280.avif",
+          "width": 1280,
+          "format": "avif",
+          "bytes": 109559,
+          "sha256": "74d63d6f62d5c056010b4e786f0a228b3439d798e1787058c745718a432e7879",
+          "url": "https://docimg.zgjz.org/photos/sanctuary-of-asclepius-epidaurus-1280.avif"
+        },
+        {
+          "name": "sanctuary-of-asclepius-epidaurus-1280.jpg",
+          "width": 1280,
+          "format": "jpg",
+          "bytes": 185656,
+          "sha256": "9ae552b2632f01e6290aafde6949d2ebc563f33b71d0f05ee7bbfab49525ce5e",
+          "url": "https://docimg.zgjz.org/photos/sanctuary-of-asclepius-epidaurus-1280.jpg"
+        },
+        {
+          "name": "sanctuary-of-asclepius-epidaurus-1280.webp",
+          "width": 1280,
+          "format": "webp",
+          "bytes": 173146,
+          "sha256": "b2a823afa2597c90efa74045654570d6b77f4e1cfa42b8a9c69e76b20d23daa3",
+          "url": "https://docimg.zgjz.org/photos/sanctuary-of-asclepius-epidaurus-1280.webp"
+        }
+      ],
+      "bytes": 528825,
+      "asset_type": "photo",
+      "asset_domain": "document",
+      "primary_subject": "document",
+      "medium": "drawing_or_printed_document",
+      "item_ids": [
+        "sanctuary-of-asclepius-epidaurus"
+      ],
+      "caption_zh": "埃皮达鲁斯的阿斯克勒庇俄斯神庙是希腊的一处寺庙。官方简介至少追溯到约公元前550年前后的一个世纪。1988年以“Sanctuary of Asklepios at Epidaurus”列入《世界遗产名录》，官方理由强调标…… 实景照片。",
+      "caption_en": "Sanctuary of Asclepius, Epidaurus is a healing shrine on the territory of ancient Epidauros, Argolid, Greece. The official description goes back at le…… Site photograph.",
+      "creator": "Zde",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "license_evidence": "assets/license-evidence/sanctuary-of-asclepius-epidaurus.txt",
+      "commercial_use": "yes",
+      "modification": "yes",
+      "attribution_text": "Zde／CC BY-SA 4.0／Wikimedia Commons",
+      "rights_status": "cleared",
+      "source_file": "assets/photos/_originals/sanctuary-of-asclepius-epidaurus.jpg",
+      "notes": "Commons: File:Archaeological site of Epidaurus, plan with description, 202424.jpg | original 5691x3787, downloaded 1920x1278 | licence CC BY-SA 4.0; commercial=yes, modification=yes; FOP/personality rights not separately adjudicated."
+    },
+    {
+      "asset_id": "silk-mill-to-tower",
+      "home_shard": "docimg",
+      "domain": "docimg.zgjz.org",
+      "base_url": "https://docimg.zgjz.org",
+      "path": "photos/silk-mill-to-tower-1280.jpg",
+      "url": "https://docimg.zgjz.org/photos/silk-mill-to-tower-1280.jpg",
+      "shard_dir": "photos",
+      "widths": [
+        640,
+        1280
+      ],
+      "formats": [
+        "avif",
+        "jpg",
+        "webp"
+      ],
+      "default_width": 1280,
+      "default_format": "jpg",
+      "files": [
+        {
+          "name": "silk-mill-to-tower-640.avif",
+          "width": 640,
+          "format": "avif",
+          "bytes": 24293,
+          "sha256": "7e03f49e622da9e45911f38dde7b4715940c87359aa5ff5f53f6537b22286bf4",
+          "url": "https://docimg.zgjz.org/photos/silk-mill-to-tower-640.avif"
+        },
+        {
+          "name": "silk-mill-to-tower-640.webp",
+          "width": 640,
+          "format": "webp",
+          "bytes": 37524,
+          "sha256": "75b2872bd9ad83220f1b874af4dde89b6bc80ee7d38a421fb21a120383347274",
+          "url": "https://docimg.zgjz.org/photos/silk-mill-to-tower-640.webp"
+        },
+        {
+          "name": "silk-mill-to-tower-1280.avif",
+          "width": 1280,
+          "format": "avif",
+          "bytes": 91051,
+          "sha256": "1500f205eda59f54fcffe910eafbfc5f6f40ea3942eddf2d595cca4ad9db923b",
+          "url": "https://docimg.zgjz.org/photos/silk-mill-to-tower-1280.avif"
+        },
+        {
+          "name": "silk-mill-to-tower-1280.jpg",
+          "width": 1280,
+          "format": "jpg",
+          "bytes": 171938,
+          "sha256": "5af8af665cd8e9fb7f973c9d50631ba41ade04edd0b4b755d60ad767285dea03",
+          "url": "https://docimg.zgjz.org/photos/silk-mill-to-tower-1280.jpg"
+        },
+        {
+          "name": "silk-mill-to-tower-1280.webp",
+          "width": 1280,
+          "format": "webp",
+          "bytes": 144558,
+          "sha256": "b3a1a79af088fb6419467c06124698680e083015c5634ddb239db93953ed8659",
+          "url": "https://docimg.zgjz.org/photos/silk-mill-to-tower-1280.webp"
+        }
+      ],
+      "bytes": 469364,
+      "asset_type": "generated",
+      "asset_domain": "document",
+      "primary_subject": "document",
+      "medium": "diagram_or_illustration",
+      "item_ids": [
+        "p3-b08-tomioka-silk-mill",
+        "taipei-101"
+      ],
+      "caption_zh": "两种生产建筑并置：左侧为富冈制丝厂的锯齿天窗车间与烟囱，内部是成排缫丝水槽；右侧为台北101 的八个叠层结构单元与塔内调谐质量阻尼器。此图为类型示意，不对应具体建筑、视角或比例。",
+      "caption_en": "Two buildings for production: Tomioka's sawtooth-roofed reeling shed and chimney with rows of basins inside, beside Taipei 101's stacked eight-storey modules and its tuned mass damper.",
+      "creator": "AI-generated / Seedream 5.5",
+      "license": "project-original",
+      "license_url": "",
+      "license_evidence": "assets/license-evidence/project-original.txt",
+      "commercial_use": "yes",
+      "modification": "yes",
+      "attribution_text": "AI 生成示意图（Seedream 5.5，2026-12）",
+      "rights_status": "cleared",
+      "source_file": "assets/photos/_originals/silk-mill-to-tower.png",
+      "notes": "AI-generated explanatory diagram; not a documentary photograph. The two buildings are separated by about 130 years and are not to the same scale."
+    },
+    {
+      "asset_id": "three-angkor-temples",
+      "home_shard": "docimg",
+      "domain": "docimg.zgjz.org",
+      "base_url": "https://docimg.zgjz.org",
+      "path": "photos/three-angkor-temples-1280.jpg",
+      "url": "https://docimg.zgjz.org/photos/three-angkor-temples-1280.jpg",
+      "shard_dir": "photos",
+      "widths": [
+        640,
+        1280
+      ],
+      "formats": [
+        "avif",
+        "jpg",
+        "webp"
+      ],
+      "default_width": 1280,
+      "default_format": "jpg",
+      "files": [
+        {
+          "name": "three-angkor-temples-640.avif",
+          "width": 640,
+          "format": "avif",
+          "bytes": 32781,
+          "sha256": "cd4d396d0cfac5d8e1e709571eb9e2bb6cfcaaa53f308ec1cd8c9cbe37c770c0",
+          "url": "https://docimg.zgjz.org/photos/three-angkor-temples-640.avif"
+        },
+        {
+          "name": "three-angkor-temples-640.webp",
+          "width": 640,
+          "format": "webp",
+          "bytes": 48822,
+          "sha256": "1d4c229cd887c78ebd0a72b22724bb561f1372e665281ed24ab49c4d403d92b9",
+          "url": "https://docimg.zgjz.org/photos/three-angkor-temples-640.webp"
+        },
+        {
+          "name": "three-angkor-temples-1280.avif",
+          "width": 1280,
+          "format": "avif",
+          "bytes": 119960,
+          "sha256": "f9635ba74d719087370834a95929f7b1dd080caffbd42cc632286a8ca283159b",
+          "url": "https://docimg.zgjz.org/photos/three-angkor-temples-1280.avif"
+        },
+        {
+          "name": "three-angkor-temples-1280.jpg",
+          "width": 1280,
+          "format": "jpg",
+          "bytes": 205997,
+          "sha256": "24ee2f6cfc8c4a76638f51b45c53a5bed27b91c3de6dd28d2a144553bf9d8ac9",
+          "url": "https://docimg.zgjz.org/photos/three-angkor-temples-1280.jpg"
+        },
+        {
+          "name": "three-angkor-temples-1280.webp",
+          "width": 1280,
+          "format": "webp",
+          "bytes": 185936,
+          "sha256": "c31fc113cd0d8553fe746a7caac4503f61a35161ad2173864e5d4c2f11b12ac2",
+          "url": "https://docimg.zgjz.org/photos/three-angkor-temples-1280.webp"
+        }
+      ],
+      "bytes": 593496,
+      "asset_type": "generated",
+      "asset_domain": "document",
+      "primary_subject": "document",
+      "medium": "diagram_or_illustration",
+      "item_ids": [
+        "banteay-srei",
+        "bayon-temple",
+        "ta-prohm"
+      ],
+      "caption_zh": "女王宫、巴戎寺、塔布笼寺：三种石头。类型示意，不按比例。",
+      "caption_en": "Banteay Srei, Bayon, Ta Prohm: three kinds of stone. Type diagram, not to scale.",
+      "creator": "AI-generated / Seedream 5.5",
+      "license": "project-original",
+      "license_url": "",
+      "license_evidence": "assets/license-evidence/project-original.txt",
+      "commercial_use": "yes",
+      "modification": "yes",
+      "attribution_text": "AI 生成示意图（Seedream 5.5，2026-12）",
+      "rights_status": "cleared",
+      "source_file": "assets/photos/_originals/three-angkor-temples.png",
+      "notes": "AI-generated architectural type diagram; forms simplified, not a documentary photograph and not to scale."
+    },
+    {
+      "asset_id": "three-dubai-towers",
+      "home_shard": "docimg",
+      "domain": "docimg.zgjz.org",
+      "base_url": "https://docimg.zgjz.org",
+      "path": "photos/three-dubai-towers-1280.jpg",
+      "url": "https://docimg.zgjz.org/photos/three-dubai-towers-1280.jpg",
+      "shard_dir": "photos",
+      "widths": [
+        640,
+        1280
+      ],
+      "formats": [
+        "avif",
+        "jpg",
+        "webp"
+      ],
+      "default_width": 1280,
+      "default_format": "jpg",
+      "files": [
+        {
+          "name": "three-dubai-towers-640.avif",
+          "width": 640,
+          "format": "avif",
+          "bytes": 28635,
+          "sha256": "8f662429d45ce16b72b9238205e325213f54df02526811f9f6d09924a24ce39a",
+          "url": "https://docimg.zgjz.org/photos/three-dubai-towers-640.avif"
+        },
+        {
+          "name": "three-dubai-towers-640.webp",
+          "width": 640,
+          "format": "webp",
+          "bytes": 41976,
+          "sha256": "19c74d110201b6ee22c3be9c1491cac7e1eec0eb5fa1ec931cfaf6098dea6c5c",
+          "url": "https://docimg.zgjz.org/photos/three-dubai-towers-640.webp"
+        },
+        {
+          "name": "three-dubai-towers-1280.avif",
+          "width": 1280,
+          "format": "avif",
+          "bytes": 98741,
+          "sha256": "0a6e2491e573ef1bdf3b9c5d2612f666262f0c23929bd350878318b93e8dd67e",
+          "url": "https://docimg.zgjz.org/photos/three-dubai-towers-1280.avif"
+        },
+        {
+          "name": "three-dubai-towers-1280.jpg",
+          "width": 1280,
+          "format": "jpg",
+          "bytes": 183827,
+          "sha256": "35db5bfcf4fd571d6f4c502bd87fe5c441b937e01218542db0997bef36491735",
+          "url": "https://docimg.zgjz.org/photos/three-dubai-towers-1280.jpg"
+        },
+        {
+          "name": "three-dubai-towers-1280.webp",
+          "width": 1280,
+          "format": "webp",
+          "bytes": 147908,
+          "sha256": "2d0619810dc5983cbf7b5394e1998f7c67395fc6b09ad9d8f58f1b3eb9d8053f",
+          "url": "https://docimg.zgjz.org/photos/three-dubai-towers-1280.webp"
+        }
+      ],
+      "bytes": 501087,
+      "asset_type": "generated",
+      "asset_domain": "document",
+      "primary_subject": "document",
+      "medium": "diagram_or_illustration",
+      "item_ids": [
+        "burj-al-arab",
+        "burj-khalifa",
+        "emirates-towers"
+      ],
+      "caption_zh": "帆船酒店、哈利法塔、阿联酋双塔：岛、峰、路三种城市关系。类型示意，不按比例。",
+      "caption_en": "Burj Al Arab, Burj Khalifa and Emirates Towers: island, summit and road as three urban relationships. Type diagram, not to scale.",
+      "creator": "AI-generated / Seedream 5.5",
+      "license": "project-original",
+      "license_url": "",
+      "license_evidence": "assets/license-evidence/project-original.txt",
+      "commercial_use": "yes",
+      "modification": "yes",
+      "attribution_text": "AI 生成示意图（Seedream 5.5，2026-12）",
+      "rights_status": "cleared",
+      "source_file": "assets/photos/_originals/three-dubai-towers.png",
+      "notes": "AI-generated architectural type diagram; forms simplified, not a documentary photograph and not to scale."
+    },
+    {
+      "asset_id": "three-gaudi-buildings",
+      "home_shard": "docimg",
+      "domain": "docimg.zgjz.org",
+      "base_url": "https://docimg.zgjz.org",
+      "path": "photos/three-gaudi-buildings-1280.jpg",
+      "url": "https://docimg.zgjz.org/photos/three-gaudi-buildings-1280.jpg",
+      "shard_dir": "photos",
+      "widths": [
+        640,
+        1280
+      ],
+      "formats": [
+        "avif",
+        "jpg",
+        "webp"
+      ],
+      "default_width": 1280,
+      "default_format": "jpg",
+      "files": [
+        {
+          "name": "three-gaudi-buildings-640.avif",
+          "width": 640,
+          "format": "avif",
+          "bytes": 39492,
+          "sha256": "7af29cb4764df7e8b568f1ed0c1276ea60ece5bf4edd4e4879abd51de2f3bcb6",
+          "url": "https://docimg.zgjz.org/photos/three-gaudi-buildings-640.avif"
+        },
+        {
+          "name": "three-gaudi-buildings-640.webp",
+          "width": 640,
+          "format": "webp",
+          "bytes": 59474,
+          "sha256": "aa98f82371ececa63352d9d95eb9452986da95c4e42a59946dfecd47a202dfe9",
+          "url": "https://docimg.zgjz.org/photos/three-gaudi-buildings-640.webp"
+        },
+        {
+          "name": "three-gaudi-buildings-1280.avif",
+          "width": 1280,
+          "format": "avif",
+          "bytes": 142950,
+          "sha256": "b21fae9f38add451c8658ccf5226d04a651cc4701d0353661321337463cc39e0",
+          "url": "https://docimg.zgjz.org/photos/three-gaudi-buildings-1280.avif"
+        },
+        {
+          "name": "three-gaudi-buildings-1280.jpg",
+          "width": 1280,
+          "format": "jpg",
+          "bytes": 239303,
+          "sha256": "4d72a7e713e324b6b1e5eb5d82ea5d2c95330f6f786d7f99d53d9a1807ec86ea",
+          "url": "https://docimg.zgjz.org/photos/three-gaudi-buildings-1280.jpg"
+        },
+        {
+          "name": "three-gaudi-buildings-1280.webp",
+          "width": 1280,
+          "format": "webp",
+          "bytes": 222098,
+          "sha256": "c897784d22b3da3a07c90003a020242cb31a7349253e15cf4f2ad3af711d6fe9",
+          "url": "https://docimg.zgjz.org/photos/three-gaudi-buildings-1280.webp"
+        }
+      ],
+      "bytes": 703317,
+      "asset_type": "generated",
+      "asset_domain": "document",
+      "primary_subject": "document",
+      "medium": "diagram_or_illustration",
+      "item_ids": [
+        "casa-mila",
+        "park-guell",
+        "sagrada-familia"
+      ],
+      "caption_zh": "米拉之家、古埃尔公园、圣家族大教堂：三种尺度。类型示意。",
+      "caption_en": "Casa Milà, Park Güell, Sagrada Família: three scales. Type diagram.",
+      "creator": "AI-generated / Seedream 5.5",
+      "license": "project-original",
+      "license_url": "",
+      "license_evidence": "assets/license-evidence/project-original.txt",
+      "commercial_use": "yes",
+      "modification": "yes",
+      "attribution_text": "AI 生成示意图（Seedream 5.5，2026-12）",
+      "rights_status": "cleared",
+      "source_file": "assets/photos/_originals/three-gaudi-buildings.png",
+      "notes": "AI-generated architectural type diagram; forms simplified, not a documentary photograph and not to scale."
+    },
+    {
+      "asset_id": "three-isfahan-buildings",
+      "home_shard": "docimg",
+      "domain": "docimg.zgjz.org",
+      "base_url": "https://docimg.zgjz.org",
+      "path": "photos/three-isfahan-buildings-1280.jpg",
+      "url": "https://docimg.zgjz.org/photos/three-isfahan-buildings-1280.jpg",
+      "shard_dir": "photos",
+      "widths": [
+        640,
+        1280
+      ],
+      "formats": [
+        "avif",
+        "jpg",
+        "webp"
+      ],
+      "default_width": 1280,
+      "default_format": "jpg",
+      "files": [
+        {
+          "name": "three-isfahan-buildings-640.avif",
+          "width": 640,
+          "format": "avif",
+          "bytes": 33741,
+          "sha256": "716af39905489730f9c71fde043c978841e982244fdaa8d975263adf8302598f",
+          "url": "https://docimg.zgjz.org/photos/three-isfahan-buildings-640.avif"
+        },
+        {
+          "name": "three-isfahan-buildings-640.webp",
+          "width": 640,
+          "format": "webp",
+          "bytes": 48368,
+          "sha256": "3fbbf1f92d6c185511babbc87460ab4047c71b09d844e528dd717fcc0b45fc9c",
+          "url": "https://docimg.zgjz.org/photos/three-isfahan-buildings-640.webp"
+        },
+        {
+          "name": "three-isfahan-buildings-1280.avif",
+          "width": 1280,
+          "format": "avif",
+          "bytes": 120180,
+          "sha256": "63cf96e39c6a1e0f54d8c74144a35a3c84f117eb300a860f71f9b0a661b65174",
+          "url": "https://docimg.zgjz.org/photos/three-isfahan-buildings-1280.avif"
+        },
+        {
+          "name": "three-isfahan-buildings-1280.jpg",
+          "width": 1280,
+          "format": "jpg",
+          "bytes": 200335,
+          "sha256": "40df49f7058860af96c6a69a7d075c12d62b88a549603f806ba406c15cbc4dd4",
+          "url": "https://docimg.zgjz.org/photos/three-isfahan-buildings-1280.jpg"
+        },
+        {
+          "name": "three-isfahan-buildings-1280.webp",
+          "width": 1280,
+          "format": "webp",
+          "bytes": 169884,
+          "sha256": "2ecf4f61f1dd249537a87675113715fc3c093e7a1908471059272aafcf55495b",
+          "url": "https://docimg.zgjz.org/photos/three-isfahan-buildings-1280.webp"
+        }
+      ],
+      "bytes": 572508,
+      "asset_type": "generated",
+      "asset_domain": "document",
+      "primary_subject": "document",
+      "medium": "diagram_or_illustration",
+      "item_ids": [
+        "naqsh-e-jahan-square",
+        "imam-mosque-isfahan",
+        "sheikh-lotfollah-mosque"
+      ],
+      "caption_zh": "伊斯法罕广场与两座清真寺：南侧王寺、东侧私堂、四周拱廊。类型示意，不按比例。",
+      "caption_en": "Naqsh-e Jahan Square and its two mosques: the Royal Mosque to the south, the private chapel to the east, arcades around. Type diagram, not to scale.",
+      "creator": "AI-generated / Seedream 5.5",
+      "license": "project-original",
+      "license_url": "",
+      "license_evidence": "assets/license-evidence/project-original.txt",
+      "commercial_use": "yes",
+      "modification": "yes",
+      "attribution_text": "AI 生成示意图（Seedream 5.5，2026-12）",
+      "rights_status": "cleared",
+      "source_file": "assets/photos/_originals/three-isfahan-buildings.png",
+      "notes": "AI-generated architectural type diagram; the enclosure, domes and minarets are simplified, not a documentary photograph and not to scale."
+    },
+    {
+      "asset_id": "three-kyoto-temples",
+      "home_shard": "docimg",
+      "domain": "docimg.zgjz.org",
+      "base_url": "https://docimg.zgjz.org",
+      "path": "photos/three-kyoto-temples-1280.jpg",
+      "url": "https://docimg.zgjz.org/photos/three-kyoto-temples-1280.jpg",
+      "shard_dir": "photos",
+      "widths": [
+        640,
+        1280
+      ],
+      "formats": [
+        "avif",
+        "jpg",
+        "webp"
+      ],
+      "default_width": 1280,
+      "default_format": "jpg",
+      "files": [
+        {
+          "name": "three-kyoto-temples-640.avif",
+          "width": 640,
+          "format": "avif",
+          "bytes": 31950,
+          "sha256": "9c914fcb006bdfea8fc44e7c3e7c3a956569acea7d476f8bbc7aa8bc1cfb95fb",
+          "url": "https://docimg.zgjz.org/photos/three-kyoto-temples-640.avif"
+        },
+        {
+          "name": "three-kyoto-temples-640.webp",
+          "width": 640,
+          "format": "webp",
+          "bytes": 48170,
+          "sha256": "a8e3fa1659ac502fc14d6f8b794442861765a48f2d6682b4f51811aa324935e9",
+          "url": "https://docimg.zgjz.org/photos/three-kyoto-temples-640.webp"
+        },
+        {
+          "name": "three-kyoto-temples-1280.avif",
+          "width": 1280,
+          "format": "avif",
+          "bytes": 113577,
+          "sha256": "5e95fb018c081509205711b9dc5c5963bb26d8c30632ac26f571b49c7a1a5b34",
+          "url": "https://docimg.zgjz.org/photos/three-kyoto-temples-1280.avif"
+        },
+        {
+          "name": "three-kyoto-temples-1280.jpg",
+          "width": 1280,
+          "format": "jpg",
+          "bytes": 199218,
+          "sha256": "50064a78dd07d855f08f63f69a431e3379594236ddf77adfcbf4c158238197d2",
+          "url": "https://docimg.zgjz.org/photos/three-kyoto-temples-1280.jpg"
+        },
+        {
+          "name": "three-kyoto-temples-1280.webp",
+          "width": 1280,
+          "format": "webp",
+          "bytes": 172064,
+          "sha256": "45c5845b3507e49d6b82f1c1447d175135f6c5f8afcc1fee3325639355e15b38",
+          "url": "https://docimg.zgjz.org/photos/three-kyoto-temples-1280.webp"
+        }
+      ],
+      "bytes": 564979,
+      "asset_type": "generated",
+      "asset_domain": "document",
+      "primary_subject": "document",
+      "medium": "diagram_or_illustration",
+      "item_ids": [
+        "sanjusangendo",
+        "ginkakuji",
+        "kiyomizu-dera"
+      ],
+      "caption_zh": "三十三间堂、银阁寺、清水寺：三种寺庙类型。类型示意，不按比例。",
+      "caption_en": "Sanjūsangen-dō, Ginkaku-ji, Kiyomizu-dera: three temple types. Type diagram, not to scale.",
+      "creator": "AI-generated / Seedream 5.5",
+      "license": "project-original",
+      "license_url": "",
+      "license_evidence": "assets/license-evidence/project-original.txt",
+      "commercial_use": "yes",
+      "modification": "yes",
+      "attribution_text": "AI 生成示意图（Seedream 5.5，2026-12）",
+      "rights_status": "cleared",
+      "source_file": "assets/photos/_originals/three-kyoto-temples.png",
+      "notes": "AI-generated architectural type diagram; forms simplified, not a documentary photograph and not to scale."
+    },
+    {
+      "asset_id": "three-london-towers",
+      "home_shard": "docimg",
+      "domain": "docimg.zgjz.org",
+      "base_url": "https://docimg.zgjz.org",
+      "path": "photos/three-london-towers-1280.jpg",
+      "url": "https://docimg.zgjz.org/photos/three-london-towers-1280.jpg",
+      "shard_dir": "photos",
+      "widths": [
+        640,
+        1280
+      ],
+      "formats": [
+        "avif",
+        "jpg",
+        "webp"
+      ],
+      "default_width": 1280,
+      "default_format": "jpg",
+      "files": [
+        {
+          "name": "three-london-towers-640.avif",
+          "width": 640,
+          "format": "avif",
+          "bytes": 28954,
+          "sha256": "9e735291142b89d418050f9bbb2fcce0a6f5406d9eeae0eb15fd6312c45771d6",
+          "url": "https://docimg.zgjz.org/photos/three-london-towers-640.avif"
+        },
+        {
+          "name": "three-london-towers-640.webp",
+          "width": 640,
+          "format": "webp",
+          "bytes": 43676,
+          "sha256": "4729e995cf807fc0ce79c83be66eb2ef9e9a73027b2b12a838196879997a2b6b",
+          "url": "https://docimg.zgjz.org/photos/three-london-towers-640.webp"
+        },
+        {
+          "name": "three-london-towers-1280.avif",
+          "width": 1280,
+          "format": "avif",
+          "bytes": 101633,
+          "sha256": "abadf31a946a0c6d41200963f4c79043d43c9eff123dd5c8806bb59584329c27",
+          "url": "https://docimg.zgjz.org/photos/three-london-towers-1280.avif"
+        },
+        {
+          "name": "three-london-towers-1280.jpg",
+          "width": 1280,
+          "format": "jpg",
+          "bytes": 190891,
+          "sha256": "94aeaa7ec42541eae3c4b86b772db48323c3ca1fcb887a55f73249adce9b4bb6",
+          "url": "https://docimg.zgjz.org/photos/three-london-towers-1280.jpg"
+        },
+        {
+          "name": "three-london-towers-1280.webp",
+          "width": 1280,
+          "format": "webp",
+          "bytes": 156702,
+          "sha256": "8c147836c55b476cf5c3848707963de7136fe0acdea13c32fd9bf1de27b761eb",
+          "url": "https://docimg.zgjz.org/photos/three-london-towers-1280.webp"
+        }
+      ],
+      "bytes": 521856,
+      "asset_type": "generated",
+      "asset_domain": "document",
+      "primary_subject": "document",
+      "medium": "diagram_or_illustration",
+      "item_ids": [
+        "lloyds-building",
+        "30-st-mary-axe",
+        "the-shard"
+      ],
+      "caption_zh": "劳埃德大厦、圣玛莉艾克斯30号、碎片大厦：三种塔楼类型。类型示意，不按比例。",
+      "caption_en": "Lloyd's Building, 30 St Mary Axe, The Shard: three tower types. Type diagram, not to scale.",
+      "creator": "AI-generated / Seedream 5.5",
+      "license": "project-original",
+      "license_url": "",
+      "license_evidence": "assets/license-evidence/project-original.txt",
+      "commercial_use": "yes",
+      "modification": "yes",
+      "attribution_text": "AI 生成示意图（Seedream 5.5，2026-12）",
+      "rights_status": "cleared",
+      "source_file": "assets/photos/_originals/three-london-towers.png",
+      "notes": "AI-generated architectural type diagram; forms simplified, not a documentary photograph and not to scale."
+    },
+    {
+      "asset_id": "three-philharmonics",
+      "home_shard": "docimg",
+      "domain": "docimg.zgjz.org",
+      "base_url": "https://docimg.zgjz.org",
+      "path": "photos/three-philharmonics-1280.jpg",
+      "url": "https://docimg.zgjz.org/photos/three-philharmonics-1280.jpg",
+      "shard_dir": "photos",
+      "widths": [
+        640,
+        1280
+      ],
+      "formats": [
+        "avif",
+        "jpg",
+        "webp"
+      ],
+      "default_width": 1280,
+      "default_format": "jpg",
+      "files": [
+        {
+          "name": "three-philharmonics-640.avif",
+          "width": 640,
+          "format": "avif",
+          "bytes": 28505,
+          "sha256": "c706321677016669d53350a5f59b1b5423b77148cf7114ab69fb006a07b58ae5",
+          "url": "https://docimg.zgjz.org/photos/three-philharmonics-640.avif"
+        },
+        {
+          "name": "three-philharmonics-640.webp",
+          "width": 640,
+          "format": "webp",
+          "bytes": 42646,
+          "sha256": "0eeed9500aa12776ed9df31da04ca23e032f838efe0b8381416be23a1ff32793",
+          "url": "https://docimg.zgjz.org/photos/three-philharmonics-640.webp"
+        },
+        {
+          "name": "three-philharmonics-1280.avif",
+          "width": 1280,
+          "format": "avif",
+          "bytes": 105937,
+          "sha256": "02188a1300e0abf5f1991c7722a38642c01369a081621bb2dacefd23f4d3d9c4",
+          "url": "https://docimg.zgjz.org/photos/three-philharmonics-1280.avif"
+        },
+        {
+          "name": "three-philharmonics-1280.jpg",
+          "width": 1280,
+          "format": "jpg",
+          "bytes": 187796,
+          "sha256": "64847f346d31d24e610edfb13a37880ae249407a5cbf4eecda2ac09400c7044a",
+          "url": "https://docimg.zgjz.org/photos/three-philharmonics-1280.jpg"
+        },
+        {
+          "name": "three-philharmonics-1280.webp",
+          "width": 1280,
+          "format": "webp",
+          "bytes": 158642,
+          "sha256": "5842658caa768a710f6e7e7aaccba73ab0af7800df5e632d4a8aae0b5a389b9d",
+          "url": "https://docimg.zgjz.org/photos/three-philharmonics-1280.webp"
+        }
+      ],
+      "bytes": 523526,
+      "asset_type": "generated",
+      "asset_domain": "document",
+      "primary_subject": "document",
+      "medium": "diagram_or_illustration",
+      "item_ids": [
+        "berlin-philharmonie",
+        "elbphilharmonie",
+        "philharmonie-de-paris"
+      ],
+      "caption_zh": "柏林帐篷、汉堡玻璃、巴黎山丘：三座爱乐音乐厅。类型示意。",
+      "caption_en": "Berlin tent, Hamburg glass, Paris hill: three philharmonics. Type diagram, not a site view.",
+      "creator": "AI-generated / Seedream 5.5",
+      "license": "project-original",
+      "license_url": "",
+      "license_evidence": "assets/license-evidence/project-original.txt",
+      "commercial_use": "yes",
+      "modification": "yes",
+      "attribution_text": "AI 生成示意图（Seedream 5.5，2026-12）",
+      "rights_status": "cleared",
+      "source_file": "assets/photos/_originals/three-philharmonics.png",
+      "notes": "AI-generated architectural type diagram; forms are simplified, not a documentary photograph and not to scale."
+    },
+    {
+      "asset_id": "three-spaces-in-use",
+      "home_shard": "docimg",
+      "domain": "docimg.zgjz.org",
+      "base_url": "https://docimg.zgjz.org",
+      "path": "photos/three-spaces-in-use-1280.jpg",
+      "url": "https://docimg.zgjz.org/photos/three-spaces-in-use-1280.jpg",
+      "shard_dir": "photos",
+      "widths": [
+        640,
+        1280
+      ],
+      "formats": [
+        "avif",
+        "jpg",
+        "webp"
+      ],
+      "default_width": 1280,
+      "default_format": "jpg",
+      "files": [
+        {
+          "name": "three-spaces-in-use-640.avif",
+          "width": 640,
+          "format": "avif",
+          "bytes": 17290,
+          "sha256": "3107e27edc318cbd6924547c9b40e7629adcabb1faadd6ac50fc698f96c285cf",
+          "url": "https://docimg.zgjz.org/photos/three-spaces-in-use-640.avif"
+        },
+        {
+          "name": "three-spaces-in-use-640.webp",
+          "width": 640,
+          "format": "webp",
+          "bytes": 23966,
+          "sha256": "c2399837f6fc19c08442b40f18d7b71715eea5c118d0a8cfc71442a9e6f37c4b",
+          "url": "https://docimg.zgjz.org/photos/three-spaces-in-use-640.webp"
+        },
+        {
+          "name": "three-spaces-in-use-1280.avif",
+          "width": 1280,
+          "format": "avif",
+          "bytes": 61525,
+          "sha256": "d1ac0d08e211bc4bb5dad1e2416bf2444ed0abbffb79a9688e39631d8ae329ad",
+          "url": "https://docimg.zgjz.org/photos/three-spaces-in-use-1280.avif"
+        },
+        {
+          "name": "three-spaces-in-use-1280.jpg",
+          "width": 1280,
+          "format": "jpg",
+          "bytes": 122715,
+          "sha256": "27fd31e164a9ebe086af593036763af6b4911e4465041510deed704ac5ad5393",
+          "url": "https://docimg.zgjz.org/photos/three-spaces-in-use-1280.jpg"
+        },
+        {
+          "name": "three-spaces-in-use-1280.webp",
+          "width": 1280,
+          "format": "webp",
+          "bytes": 87798,
+          "sha256": "b5746cd84887704ff3ca281d94fe83f26985fe1916a574f804b1bac862c2a289",
+          "url": "https://docimg.zgjz.org/photos/three-spaces-in-use-1280.webp"
+        }
+      ],
+      "bytes": 313294,
+      "asset_type": "generated",
+      "asset_domain": "document",
+      "primary_subject": "document",
+      "medium": "diagram_or_illustration",
+      "item_ids": [
+        "church-of-light",
+        "sendai-mediatheque",
+        "teshima-art-museum"
+      ],
+      "caption_zh": "三个空间的使用场景：光之教堂的礼拜、仙台媒体中心的阅读与检索、丰岛美术馆的静观。此图为类型示意，不对应具体人物或现场。",
+      "caption_en": "Three spaces in use: worship at the Church of the Light, reading and searching at Sendai Mediatheque, and quiet looking at Teshima Art Museum. The drawing is a type diagram, not a record of specific people or events.",
+      "creator": "AI-generated / Seedream 5.5",
+      "license": "project-original",
+      "license_url": "",
+      "license_evidence": "assets/license-evidence/project-original.txt",
+      "commercial_use": "yes",
+      "modification": "yes",
+      "attribution_text": "AI 生成示意图（Seedream 5.5，2026-12）",
+      "rights_status": "cleared",
+      "source_file": "assets/photos/_originals/three-spaces-in-use.png",
+      "notes": "AI-generated explanatory illustration; figures are generic and not portraits; not a documentary photograph."
+    },
+    {
+      "asset_id": "three-ways-living",
+      "home_shard": "docimg",
+      "domain": "docimg.zgjz.org",
+      "base_url": "https://docimg.zgjz.org",
+      "path": "photos/three-ways-living-1280.jpg",
+      "url": "https://docimg.zgjz.org/photos/three-ways-living-1280.jpg",
+      "shard_dir": "photos",
+      "widths": [
+        640,
+        1280
+      ],
+      "formats": [
+        "avif",
+        "jpg",
+        "webp"
+      ],
+      "default_width": 1280,
+      "default_format": "jpg",
+      "files": [
+        {
+          "name": "three-ways-living-640.avif",
+          "width": 640,
+          "format": "avif",
+          "bytes": 32777,
+          "sha256": "7b1bda7f49faa6b88e83566b26b1098cced59026724b232fb3dd351f2a830d2f",
+          "url": "https://docimg.zgjz.org/photos/three-ways-living-640.avif"
+        },
+        {
+          "name": "three-ways-living-640.webp",
+          "width": 640,
+          "format": "webp",
+          "bytes": 49026,
+          "sha256": "719220f6c75f75f7603c1d5c8a1970794aa9f80b49ec9f117a3e2488f3b0cddb",
+          "url": "https://docimg.zgjz.org/photos/three-ways-living-640.webp"
+        },
+        {
+          "name": "three-ways-living-1280.avif",
+          "width": 1280,
+          "format": "avif",
+          "bytes": 116716,
+          "sha256": "b728abdcae85790e3d0653bc98f1c400312d8f606a585c49fcd3d83ff0f6d080",
+          "url": "https://docimg.zgjz.org/photos/three-ways-living-1280.avif"
+        },
+        {
+          "name": "three-ways-living-1280.jpg",
+          "width": 1280,
+          "format": "jpg",
+          "bytes": 204302,
+          "sha256": "5e0862741515ac5c9066a5660ed5709cfbec5c6b044cc0bdfaa8a2dcf65a21e8",
+          "url": "https://docimg.zgjz.org/photos/three-ways-living-1280.jpg"
+        },
+        {
+          "name": "three-ways-living-1280.webp",
+          "width": 1280,
+          "format": "webp",
+          "bytes": 179072,
+          "sha256": "f5fbff6bf2e066954c6ef7fd0de095ce8b9fd783ec4fc5c3ad892cd4d09adae6",
+          "url": "https://docimg.zgjz.org/photos/three-ways-living-1280.webp"
+        }
+      ],
+      "bytes": 581893,
+      "asset_type": "generated",
+      "asset_domain": "document",
+      "primary_subject": "document",
+      "medium": "diagram_or_illustration",
+      "item_ids": [
+        "farnsworth-house",
+        "glass-house",
+        "eames-house"
+      ],
+      "caption_zh": "三种现代住宅生活场景：河岸周末住宅的清晨、坡地玻璃亭的黄昏、住宅兼工作室的白天。此图为类型示意，不对应具体人物或现场。",
+      "caption_en": "Three domestic scenes in modern houses: morning at a riverside weekend house, dusk at a hillside glass pavilion, and daytime in a live-work residence. The drawing is a type diagram, not a record of specific people or places.",
+      "creator": "AI-generated / Seedream 5.5",
+      "license": "project-original",
+      "license_url": "",
+      "license_evidence": "assets/license-evidence/project-original.txt",
+      "commercial_use": "yes",
+      "modification": "yes",
+      "attribution_text": "AI 生成示意图（Seedream 5.5，2026-12）",
+      "rights_status": "cleared",
+      "source_file": "assets/photos/_originals/three-ways-living.png",
+      "notes": "AI-generated explanatory scene; figures are generic silhouettes, not portraits; not a documentary photograph."
+    },
+    {
+      "asset_id": "tower-base-shaft-crown",
+      "home_shard": "docimg",
+      "domain": "docimg.zgjz.org",
+      "base_url": "https://docimg.zgjz.org",
+      "path": "photos/tower-base-shaft-crown-1280.jpg",
+      "url": "https://docimg.zgjz.org/photos/tower-base-shaft-crown-1280.jpg",
+      "shard_dir": "photos",
+      "widths": [
+        640,
+        1280
+      ],
+      "formats": [
+        "avif",
+        "jpg",
+        "webp"
+      ],
+      "default_width": 1280,
+      "default_format": "jpg",
+      "files": [
+        {
+          "name": "tower-base-shaft-crown-640.avif",
+          "width": 640,
+          "format": "avif",
+          "bytes": 31342,
+          "sha256": "58ed89fb0ef8fa1a1aa864ae1addce6878dc6325e961f43c0a80080dd35b8f1b",
+          "url": "https://docimg.zgjz.org/photos/tower-base-shaft-crown-640.avif"
+        },
+        {
+          "name": "tower-base-shaft-crown-640.webp",
+          "width": 640,
+          "format": "webp",
+          "bytes": 48792,
+          "sha256": "b0a1eee44d76e2a15f19a9a4fde30cb5c315c82d4882b363f30182def88c4b87",
+          "url": "https://docimg.zgjz.org/photos/tower-base-shaft-crown-640.webp"
+        },
+        {
+          "name": "tower-base-shaft-crown-1280.avif",
+          "width": 1280,
+          "format": "avif",
+          "bytes": 115757,
+          "sha256": "bcbfafeef446c7251297c8f5fd1d464c7113cd8c2f8746432f88903707a5fdb7",
+          "url": "https://docimg.zgjz.org/photos/tower-base-shaft-crown-1280.avif"
+        },
+        {
+          "name": "tower-base-shaft-crown-1280.jpg",
+          "width": 1280,
+          "format": "jpg",
+          "bytes": 209733,
+          "sha256": "c9c495f5cf5d53ff97b1e95124599db9b74f21905e90d26c06fdb29c380a7044",
+          "url": "https://docimg.zgjz.org/photos/tower-base-shaft-crown-1280.jpg"
+        },
+        {
+          "name": "tower-base-shaft-crown-1280.webp",
+          "width": 1280,
+          "format": "webp",
+          "bytes": 186172,
+          "sha256": "24395740c77ce65804f4c92853a42d835b71ee0368fe42472b878e2f04192a0c",
+          "url": "https://docimg.zgjz.org/photos/tower-base-shaft-crown-1280.webp"
+        }
+      ],
+      "bytes": 591796,
+      "asset_type": "generated",
+      "asset_domain": "document",
+      "primary_subject": "document",
+      "medium": "diagram_or_illustration",
+      "item_ids": [
+        "flatiron-building",
+        "chrysler-building",
+        "empire-state-building"
+      ],
+      "caption_zh": "摩天楼的四个阅读层次：基座、塔身、冠顶、街角。此图为类型示意，不对应具体建筑。",
+      "caption_en": "Four layers for reading a skyscraper: base, shaft, crown and street corner. The drawing is a type diagram, not a record of a specific building.",
+      "creator": "AI-generated / Seedream 5.5",
+      "license": "project-original",
+      "license_url": "",
+      "license_evidence": "assets/license-evidence/project-original.txt",
+      "commercial_use": "yes",
+      "modification": "yes",
+      "attribution_text": "AI 生成示意图（Seedream 5.5，2026-12）",
+      "rights_status": "cleared",
+      "source_file": "assets/photos/_originals/tower-base-shaft-crown.png",
+      "notes": "AI-generated explanatory diagram; not a documentary photograph and not to scale."
+    },
+    {
+      "asset_id": "tower-street-day",
+      "home_shard": "docimg",
+      "domain": "docimg.zgjz.org",
+      "base_url": "https://docimg.zgjz.org",
+      "path": "photos/tower-street-day-1280.jpg",
+      "url": "https://docimg.zgjz.org/photos/tower-street-day-1280.jpg",
+      "shard_dir": "photos",
+      "widths": [
+        640,
+        1280
+      ],
+      "formats": [
+        "avif",
+        "jpg",
+        "webp"
+      ],
+      "default_width": 1280,
+      "default_format": "jpg",
+      "files": [
+        {
+          "name": "tower-street-day-640.avif",
+          "width": 640,
+          "format": "avif",
+          "bytes": 41552,
+          "sha256": "45b195b46214138da9acacadf29490589ad811f1d69830763d54d45e49a1672f",
+          "url": "https://docimg.zgjz.org/photos/tower-street-day-640.avif"
+        },
+        {
+          "name": "tower-street-day-640.webp",
+          "width": 640,
+          "format": "webp",
+          "bytes": 63508,
+          "sha256": "7f76c241d890ce64d8286040b906224c471439dc53145ee859b8b7be8240c201",
+          "url": "https://docimg.zgjz.org/photos/tower-street-day-640.webp"
+        },
+        {
+          "name": "tower-street-day-1280.avif",
+          "width": 1280,
+          "format": "avif",
+          "bytes": 145728,
+          "sha256": "6ebde1459f29d54827d689ba4c4c0e6b5ee1e2af53453456ae06110d91f7f57d",
+          "url": "https://docimg.zgjz.org/photos/tower-street-day-1280.avif"
+        },
+        {
+          "name": "tower-street-day-1280.jpg",
+          "width": 1280,
+          "format": "jpg",
+          "bytes": 245866,
+          "sha256": "e78ebb97176cf566b3ef7f3324a21ffbeb782961b91aa98ecccd6c8200f33121",
+          "url": "https://docimg.zgjz.org/photos/tower-street-day-1280.jpg"
+        },
+        {
+          "name": "tower-street-day-1280.webp",
+          "width": 1280,
+          "format": "webp",
+          "bytes": 222972,
+          "sha256": "8e94312cd5561c32ebbd3cba6802900de4ff19343988e70ed571541011df5233",
+          "url": "https://docimg.zgjz.org/photos/tower-street-day-1280.webp"
+        }
+      ],
+      "bytes": 719626,
+      "asset_type": "generated",
+      "asset_domain": "document",
+      "primary_subject": "document",
+      "medium": "diagram_or_illustration",
+      "item_ids": [
+        "flatiron-building",
+        "chrysler-building",
+        "empire-state-building"
+      ],
+      "caption_zh": "纽约摩天楼脚下的一天：清晨通勤、午间休息、傍晚游客与下班人群。此图为类型示意，不对应具体人物。",
+      "caption_en": "A day at the foot of New York's towers: morning commute, midday break, evening tourists and departing office workers. The drawing is a type diagram, not a record of specific people.",
+      "creator": "AI-generated / Seedream 5.5",
+      "license": "project-original",
+      "license_url": "",
+      "license_evidence": "assets/license-evidence/project-original.txt",
+      "commercial_use": "yes",
+      "modification": "yes",
+      "attribution_text": "AI 生成示意图（Seedream 5.5，2026-12）",
+      "rights_status": "cleared",
+      "source_file": "assets/photos/_originals/tower-street-day.png",
+      "notes": "AI-generated explanatory diagram; not a documentary photograph and not to scale."
+    },
+    {
+      "asset_id": "tower-vertical-city",
+      "home_shard": "docimg",
+      "domain": "docimg.zgjz.org",
+      "base_url": "https://docimg.zgjz.org",
+      "path": "photos/tower-vertical-city-1280.jpg",
+      "url": "https://docimg.zgjz.org/photos/tower-vertical-city-1280.jpg",
+      "shard_dir": "photos",
+      "widths": [
+        640,
+        1280
+      ],
+      "formats": [
+        "avif",
+        "jpg",
+        "webp"
+      ],
+      "default_width": 1280,
+      "default_format": "jpg",
+      "files": [
+        {
+          "name": "tower-vertical-city-640.avif",
+          "width": 640,
+          "format": "avif",
+          "bytes": 28060,
+          "sha256": "cadb8f90dae57848c407af9345109a73ab8cb2b4571bed1f7b401ca6586668ef",
+          "url": "https://docimg.zgjz.org/photos/tower-vertical-city-640.avif"
+        },
+        {
+          "name": "tower-vertical-city-640.webp",
+          "width": 640,
+          "format": "webp",
+          "bytes": 41736,
+          "sha256": "5e5ea49062a93feebc42bbeef83564f01289b0e52e00c84f140ac7279bc56139",
+          "url": "https://docimg.zgjz.org/photos/tower-vertical-city-640.webp"
+        },
+        {
+          "name": "tower-vertical-city-1280.avif",
+          "width": 1280,
+          "format": "avif",
+          "bytes": 93064,
+          "sha256": "3d4e6952d94dcff0503646a1e98e3841ff1805a338535177bd63a76a1695949a",
+          "url": "https://docimg.zgjz.org/photos/tower-vertical-city-1280.avif"
+        },
+        {
+          "name": "tower-vertical-city-1280.jpg",
+          "width": 1280,
+          "format": "jpg",
+          "bytes": 169027,
+          "sha256": "4ca37dd375b889784eb6d6999376423fa1ab892ca5ba7ebfa5dcd0d9e13d3008",
+          "url": "https://docimg.zgjz.org/photos/tower-vertical-city-1280.jpg"
+        },
+        {
+          "name": "tower-vertical-city-1280.webp",
+          "width": 1280,
+          "format": "webp",
+          "bytes": 141094,
+          "sha256": "fa5e0a09f8070ea6d0cd6e213ce627cd9a16369218977865e8afdb1430b7380b",
+          "url": "https://docimg.zgjz.org/photos/tower-vertical-city-1280.webp"
+        }
+      ],
+      "bytes": 472981,
+      "asset_type": "generated",
+      "asset_domain": "document",
+      "primary_subject": "document",
+      "medium": "diagram_or_illustration",
+      "item_ids": [
+        "shanghai-tower",
+        "shanghai-world-financial-center",
+        "oriental-pearl-tower"
+      ],
+      "caption_zh": "高层综合体的垂直剖面示意：大堂、办公、空中大堂、酒店与观景层叠在一起，电梯井像竖向街道。此图为类型示意，不对应任何一栋真实建筑。",
+      "caption_en": "Diagrammatic section of a mixed-use tower: lobby, offices, sky lobby, hotel and observation levels stacked together, with lift shafts acting as vertical streets. The drawing is a type diagram, not a record of a specific building.",
+      "creator": "AI-generated / Seedream 5.5",
+      "license": "project-original",
+      "license_url": "",
+      "license_evidence": "assets/license-evidence/project-original.txt",
+      "commercial_use": "yes",
+      "modification": "yes",
+      "attribution_text": "AI 生成示意图（Seedream 5.5，2026-12）",
+      "rights_status": "cleared",
+      "source_file": "assets/photos/_originals/tower-vertical-city.png",
+      "notes": "AI-generated explanatory diagram; not a documentary photograph and not to scale."
+    },
+    {
+      "asset_id": "tropics-public-garden-diagram",
+      "home_shard": "docimg",
+      "domain": "docimg.zgjz.org",
+      "base_url": "https://docimg.zgjz.org",
+      "path": "photos/tropics-public-garden-diagram-1280.jpg",
+      "url": "https://docimg.zgjz.org/photos/tropics-public-garden-diagram-1280.jpg",
+      "shard_dir": "photos",
+      "widths": [
+        640,
+        1280
+      ],
+      "formats": [
+        "avif",
+        "jpg",
+        "webp"
+      ],
+      "default_width": 1280,
+      "default_format": "jpg",
+      "files": [
+        {
+          "name": "tropics-public-garden-diagram-640.avif",
+          "width": 640,
+          "format": "avif",
+          "bytes": 34819,
+          "sha256": "10921afb5ad206b1f291a845c62371c451d7af98715cc6add2f373460fa8bf9b",
+          "url": "https://docimg.zgjz.org/photos/tropics-public-garden-diagram-640.avif"
+        },
+        {
+          "name": "tropics-public-garden-diagram-640.webp",
+          "width": 640,
+          "format": "webp",
+          "bytes": 52794,
+          "sha256": "45e8351ba6b75eaef21dfc7a06be9ce7481e9b5874c11b62689358fc14144097",
+          "url": "https://docimg.zgjz.org/photos/tropics-public-garden-diagram-640.webp"
+        },
+        {
+          "name": "tropics-public-garden-diagram-1280.avif",
+          "width": 1280,
+          "format": "avif",
+          "bytes": 141157,
+          "sha256": "bb7769b736a1bcad8f930aba0b4324d496dc5b97c23003526376d707e5b01d71",
+          "url": "https://docimg.zgjz.org/photos/tropics-public-garden-diagram-1280.avif"
+        },
+        {
+          "name": "tropics-public-garden-diagram-1280.jpg",
+          "width": 1280,
+          "format": "jpg",
+          "bytes": 220995,
+          "sha256": "06fa80b50f59c97f9ef4e2404c59dd489e29e1827a50c5a5514cad7dd7bbea5f",
+          "url": "https://docimg.zgjz.org/photos/tropics-public-garden-diagram-1280.jpg"
+        },
+        {
+          "name": "tropics-public-garden-diagram-1280.webp",
+          "width": 1280,
+          "format": "webp",
+          "bytes": 211968,
+          "sha256": "9d62313ef61001a190b1d67dd1b276092752cc896bf2d99febba0de46232e78f",
+          "url": "https://docimg.zgjz.org/photos/tropics-public-garden-diagram-1280.webp"
+        }
+      ],
+      "bytes": 661733,
+      "asset_type": "generated",
+      "asset_domain": "document",
+      "primary_subject": "document",
+      "medium": "diagram_or_illustration",
+      "item_ids": [
+        "p3-b02-singapore-botanic-gardens",
+        "p3-b08-bali-subak",
+        "p3-b08-trang-an"
+      ],
+      "caption_zh": "三种热带公共景观并置：植物园的步道与音乐亭、巴厘岛梯田间的灌溉渠与水神庙、长安喀斯特河谷中的河道与村落。此图为类型示意，不对应具体建筑、视角或比例。",
+      "caption_en": "Three tropical public landscapes side by side: a botanic garden's paths and bandstand, irrigation channels and a water temple among Balinese terraces, and the karst river valley and villages of Trang An.",
+      "creator": "AI-generated / Seedream 5.5",
+      "license": "project-original",
+      "license_url": "",
+      "license_evidence": "assets/license-evidence/project-original.txt",
+      "commercial_use": "yes",
+      "modification": "yes",
+      "attribution_text": "AI 生成示意图（Seedream 5.5，2026-12）",
+      "rights_status": "cleared",
+      "source_file": "assets/photos/_originals/tropics-public-garden-diagram.png",
+      "notes": "AI-generated explanatory diagram; not a documentary photograph. Composition follows the three World Heritage properties discussed in the article, but is not a survey drawing."
+    },
+    {
+      "asset_id": "two-empire-facades",
+      "home_shard": "docimg",
+      "domain": "docimg.zgjz.org",
+      "base_url": "https://docimg.zgjz.org",
+      "path": "photos/two-empire-facades-1280.jpg",
+      "url": "https://docimg.zgjz.org/photos/two-empire-facades-1280.jpg",
+      "shard_dir": "photos",
+      "widths": [
+        640,
+        1280
+      ],
+      "formats": [
+        "avif",
+        "jpg",
+        "webp"
+      ],
+      "default_width": 1280,
+      "default_format": "jpg",
+      "files": [
+        {
+          "name": "two-empire-facades-640.avif",
+          "width": 640,
+          "format": "avif",
+          "bytes": 31814,
+          "sha256": "358f8dab8b789edea285097488aece8f9146cb100ce41d830ac080aa65f69891",
+          "url": "https://docimg.zgjz.org/photos/two-empire-facades-640.avif"
+        },
+        {
+          "name": "two-empire-facades-640.webp",
+          "width": 640,
+          "format": "webp",
+          "bytes": 49472,
+          "sha256": "c9417b2aae282306f2fd4fcab0e765fe20543b89e8b00a51dcca15856ad435a3",
+          "url": "https://docimg.zgjz.org/photos/two-empire-facades-640.webp"
+        },
+        {
+          "name": "two-empire-facades-1280.avif",
+          "width": 1280,
+          "format": "avif",
+          "bytes": 123946,
+          "sha256": "9ac9d038d59795b35497214dd82c8f2961c1e838cf06462db294a6955be83103",
+          "url": "https://docimg.zgjz.org/photos/two-empire-facades-1280.avif"
+        },
+        {
+          "name": "two-empire-facades-1280.jpg",
+          "width": 1280,
+          "format": "jpg",
+          "bytes": 214003,
+          "sha256": "be8c78dae2b4a89c86e55e62ab94b0ba8a8eb4367ac5d161b8c5398d901cb25c",
+          "url": "https://docimg.zgjz.org/photos/two-empire-facades-1280.jpg"
+        },
+        {
+          "name": "two-empire-facades-1280.webp",
+          "width": 1280,
+          "format": "webp",
+          "bytes": 197720,
+          "sha256": "3894a79819b41072e40fee6e4019b00b04b953f65d734c8af5f525bcf38fa041",
+          "url": "https://docimg.zgjz.org/photos/two-empire-facades-1280.webp"
+        }
+      ],
+      "bytes": 616955,
+      "asset_type": "generated",
+      "asset_domain": "document",
+      "primary_subject": "document",
+      "medium": "diagram_or_illustration",
+      "item_ids": [
+        "chhatrapati-shivaji-maharaj-terminus",
+        "victoria-memorial-kolkata"
+      ],
+      "caption_zh": "两座英属印度时期建筑并置：孟买贾特拉帕蒂·希瓦吉终点站的哥特复兴立面与穹顶，加尔各答维多利亚纪念堂的白色大理石穹顶与柱廊。此图为类型示意，不对应具体建筑、视角或比例。",
+      "caption_en": "Two buildings of British India side by side: the Gothic Revival front and dome of Mumbai's terminus, and the white marble dome and colonnade of Kolkata's Victoria Memorial.",
+      "creator": "AI-generated / Seedream 5.5",
+      "license": "project-original",
+      "license_url": "",
+      "license_evidence": "assets/license-evidence/project-original.txt",
+      "commercial_use": "yes",
+      "modification": "yes",
+      "attribution_text": "AI 生成示意图（Seedream 5.5，2026-12）",
+      "rights_status": "cleared",
+      "source_file": "assets/photos/_originals/two-empire-facades.png",
+      "notes": "AI-generated explanatory diagram; not a documentary photograph. Facades are shown schematically and not at true relative scale."
+    }
+  ]
+}
