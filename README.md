@@ -1,13 +1,16 @@
-# 文献与图形影像 (docimg.zgjz.org)
+# 文献、图纸与图解 (docimg.zgjz.org)
 
-图纸、地图、手稿、印刷品、图解与示意图。
+文件、图纸、地图、文字、印刷品与教学图解。示意图均明确标注，不与实景照片混用。
 
 - 资产：58
 - 文件：290
 - 体量：30.5 MB
+- 画廊：[https://docimg.zgjz.org/](https://docimg.zgjz.org/)
+- 单图档案：`/photo/<asset_id>.html`
 - 清单：[manifest.json](./manifest.json)
 - 许可台账：[rights.csv](./rights.csv)
+- Sitemap：[sitemap.xml](./sitemap.xml)
 
-本仓只存放图片，不放页面。图片 URL 形如 `https://docimg.zgjz.org/photos/<asset_id>-<width>.<ext>`。
+每张图都有独立的档案页，包含图像说明、作者、许可、署名、原始来源、来源文件与权利状态。图片文件仍在 `/photos/`，页面只引用清单中的图片 URL。
 
-每张图片的许可与署名见清单；使用前请保留 `attribution_text`。
+其中 56 张为示意图，页内均明确标注。
